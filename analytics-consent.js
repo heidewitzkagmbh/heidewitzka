@@ -34,6 +34,19 @@
     document.head.append(script);
   }
 
+  if (document.currentScript?.hasAttribute('data-existing-consent-only')) {
+    if (consent !== 'granted') return;
+
+    loadAnalytics();
+    window.addEventListener('storage', event => {
+      if ((event.key === storageKey && event.newValue !== 'granted') || event.key === null) {
+        window['ga-disable-G-F984PSQRND'] = true;
+        location.reload();
+      }
+    });
+    return;
+  }
+
   const panel = document.createElement('section');
   panel.className = 'hw-analytics-consent';
   panel.setAttribute('aria-labelledby', 'hw-analytics-consent-title');
