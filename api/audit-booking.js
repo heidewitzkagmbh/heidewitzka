@@ -1,6 +1,6 @@
 const { randomUUID } = require('node:crypto');
 const { bookingMode, siteOrigin, schedule, blockedDates } = require('./_booking/audit-config');
-const { availableSlots, database, stripe, updateBooking } = require('./_booking/audit-services');
+const { availableSlots, bookingStore, stripe, updateBooking } = require('./_booking/audit-services');
 const { listAuditSlots } = require('./_booking/audit-availability');
 
 function calendarPreview() {
@@ -24,12 +24,7 @@ async function offer() {
 }
 
 async function releaseExpiredSessions() {
-  const stale = await database('audit_bookings', {
-    status: 'eq.held',
-    select: 'stripe_session',
-    checkout_expires_at: 'lt.' + new Date().toISOString(),
-    limit: '8'
-  });
+  const stale = await bookingStore.stale(new Date().toISOString());
   await Promise.all(stale.map(async row => {
     const session = await stripe('checkout/sessions/' + row.stripe_session);
     if (session.status === 'expired') await updateBooking(session.id, ['held'], 'expired');
@@ -64,7 +59,6 @@ async function startCheckout(body, origin, mode, send) {
     'name_collection[business][enabled]': 'true',
     'name_collection[business][optional]': 'false',
     client_reference_id: id,
-    'invoice_creation[enabled]': 'true',
     'metadata[product]': 'google-ads-audit',
     'metadata[campaigns]': String(body.campaigns),
     expires_at: String(expires),
@@ -76,13 +70,8 @@ async function startCheckout(body, origin, mode, send) {
     throw new Error('Stripe created an unexpected session');
   }
 
-  const reserved = await database('rpc/reserve_audit', {}, {
-    method: 'POST',
-    body: {
-      p_id: id, p_session: session.id, p_start: slot.start, p_end: slot.end,
-      p_expires: new Date(expires * 1000).toISOString(),
-      p_buffer: schedule.bufferMinutes, p_capacity: schedule.weeklyCapacity
-    }
+  const reserved = await bookingStore.reserve({
+    id, session: session.id, start: slot.start, end: slot.end, expires: new Date(expires * 1000).toISOString()
   });
   if (!reserved) {
     await stripe('checkout/sessions/' + session.id + '/expire', {});
@@ -123,10 +112,7 @@ module.exports = async function handler(req, res) {
     const session = new URL(req.url, origin).searchParams.get('session');
     if (session !== null) {
       if (!/^cs_(test|live)_[A-Za-z0-9]+$/.test(session) || session.length > 255) return send(400, { error: 'invalid' });
-      const [booking] = await database('audit_bookings', {
-        stripe_session: 'eq.' + session,
-        select: 'status,starts_at'
-      });
+      const booking = await bookingStore.get(session);
       if (!booking) return send(404, { error: 'unknown' });
       return send(200, {
         status: booking.status,
