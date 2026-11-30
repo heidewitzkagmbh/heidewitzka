@@ -22,6 +22,15 @@
   ],
   "headers": [
     {
+      "source": "/downloads/whitepaper/:file",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment"
+        }
+      ]
+    },
+    {
       "source": "/:path*",
       "has": [
         {
