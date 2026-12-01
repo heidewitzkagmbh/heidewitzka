@@ -119,11 +119,21 @@
   // Shared public-page navigation, independent of analytics consent.
   function mountPageTools() {
     const path = location.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
-    if (['/', '/index', '/startseite-test'].includes(path) || /^\/(intern|api)(\/|$)/.test(path)) return;
+    if (/^\/(intern|api)(\/|$)/.test(path)) return;
     const header = document.querySelector('.nav-wrap');
     if (!header || document.querySelector('.hw-page-tools')) return;
+    const menu = header.querySelector('.nav-links');
+    const aiLink = menu?.querySelector('a[href="/ai.html"], a[href="/ai"]');
+    if (aiLink && !menu.querySelector('a[href="/search"]')) {
+      const searchLink = document.createElement('a');
+      searchLink.href = '/search';
+      searchLink.textContent = 'Suche & KI';
+      if (path === '/search') searchLink.setAttribute('aria-current', 'page');
+      aiLink.before(searchLink);
+    }
+    if (['/', '/index', '/startseite-test'].includes(path)) return;
     const heading = document.querySelector('main h1, h1');
-    const labels = {'/kampagnen':'Kampagnenmanagement','/ai':'KI im Marketing','/blog':'Blog','/shop':'Leistungen & Preise','/kampagnen/google-ads':'Google Ads','/kampagnen/chatgpt-ads':'ChatGPT Ads','/kampagnen/meta-ads':'Meta Ads','/kampagnen/netflix-ads':'Netflix Ads','/kampagnen/linkedin':'LinkedIn','/kampagnen/pinterest':'Pinterest','/kampagnen/display':'Display'};
+    const labels = {'/kampagnen':'Kampagnenmanagement','/ai':'KI im Marketing','/search':'Suche & KI','/blog':'Blog','/shop':'Leistungen & Preise','/kampagnen/google-ads':'Google Ads','/kampagnen/microsoft-ads':'Microsoft Ads','/kampagnen/chatgpt-ads':'ChatGPT Ads','/kampagnen/meta-ads':'Meta Ads','/kampagnen/netflix-ads':'Netflix Ads','/kampagnen/linkedin':'LinkedIn','/kampagnen/pinterest':'Pinterest','/kampagnen/display':'Display'};
     const title = labels[path] || heading?.textContent.trim() || document.title.split('|')[0].trim();
     const items = [{name:'Startseite',path:'/'}];
     const parent = ['/kampagnen', '/ai', '/blog', '/shop'].find(section => path.startsWith(section + '/'));
