@@ -13,6 +13,234 @@
 @media(min-width:901px) and (max-width:1100px){.google-contact-copy{padding-right:24px}}@media(max-width:900px){.google-contact-copy{padding-right:0}.google-contact-teaser{row-gap:26px}}
 
 
+
+.paid-search {
+  --paid-search-ink: #111111;
+  --paid-search-line: #d4d4ce;
+  --paid-search-mint: #4aefb0;
+  background: #f6f6f2;
+  color: var(--paid-search-ink);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  letter-spacing: normal;
+}
+.paid-search .paid-search-intro {
+  margin-bottom: clamp(24px, 4vw, 48px);
+}
+.paid-search-tree {
+  display: grid;
+  gap: 12px;
+}
+.paid-search-root,
+.paid-search-branch {
+  border-radius: 20px;
+}
+.paid-search-root {
+  position: relative;
+  padding: clamp(18px, 2.4vw, 30px);
+  background: var(--paid-search-ink);
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+.paid-search-root p,
+.paid-search-node p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.paid-search-root p:first-child {
+  margin-bottom: 8px;
+  color: var(--paid-search-mint);
+  font-size: clamp(22px, 2.3vw, 34px);
+  font-weight: 750;
+  line-height: 1.13;
+  letter-spacing: -.025em;
+}
+.paid-search-branches,
+.paid-search-topics {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.paid-search-branches {
+  display: grid;
+  gap: 12px;
+}
+.paid-search-branch {
+  --paid-search-branch-line: var(--paid-search-line);
+  position: relative;
+  display: grid;
+  min-width: 0;
+  border: 1px solid var(--paid-search-branch-line);
+  background: #fff;
+}
+.paid-search-branch:focus-within,
+.paid-search-branch.is-highlighted {
+  --paid-search-branch-line: #19805b;
+}
+@media (hover: hover) {
+  .paid-search-branch:hover {
+    --paid-search-branch-line: #19805b;
+  }
+}
+.paid-search-node {
+  position: relative;
+  padding: 18px 20px 10px;
+}
+.paid-search-node h3 {
+  margin: 0 0 5px;
+  font-size: clamp(18px, 1.65vw, 22px);
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+.paid-search-node p {
+  color: #494949;
+}
+.paid-search-toggle {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.paid-search-toggle::before {
+  position: absolute;
+  inset: 0;
+  border-radius: 19px;
+  content: "";
+}
+.paid-search-toggle::after {
+  flex: 0 0 9px;
+  aspect-ratio: 1;
+  border: 1px solid #676761;
+  border-radius: 50%;
+  content: "";
+}
+.paid-search-toggle[aria-pressed="true"]::after {
+  background: var(--paid-search-mint);
+  border-color: #19805b;
+}
+.paid-search-toggle:focus-visible {
+  outline: none;
+}
+.paid-search-toggle:focus-visible::before {
+  outline: 2px solid var(--paid-search-ink);
+  outline-offset: -3px;
+}
+.paid-search-topics {
+  position: relative;
+  display: grid;
+  align-content: center;
+  gap: 6px;
+  padding: 0 20px 18px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.paid-search-topics li {
+  position: relative;
+  padding-inline-start: 16px;
+}
+.paid-search-topics li::before {
+  position: absolute;
+  inset-block-start: .49em;
+  inset-inline-start: 0;
+  width: 6px;
+  height: 6px;
+  border: 1px solid var(--paid-search-branch-line);
+  border-radius: 50%;
+  content: "";
+}
+.is-highlighted .paid-search-topics li::before {
+  background: var(--paid-search-mint);
+}
+.paid-search-context {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  max-width: 76ch;
+  margin-top: clamp(26px, 4vw, 48px);
+  font-size: clamp(16px, 1.5vw, 18px);
+  line-height: 1.6;
+}
+.paid-search-context p {
+  margin: 0;
+}
+.paid-search-context .btn {
+  margin-top: 4px;
+}
+
+@media (min-width: 768px) {
+  .paid-search-tree {
+    --paid-search-gutter: clamp(17px, 2.6vw, 40px);
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 4fr);
+    gap: calc(var(--paid-search-gutter) * 2);
+    align-items: center;
+  }
+  .paid-search-root::after {
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    width: var(--paid-search-gutter);
+    border-top: 1px solid var(--paid-search-line);
+    content: "";
+  }
+  .paid-search-branch {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+    column-gap: var(--paid-search-gutter);
+    border: 0;
+    background: transparent;
+  }
+  .paid-search-branch::before,
+  .paid-search-node::after {
+    position: absolute;
+    top: 50%;
+    width: var(--paid-search-gutter);
+    border-top: 1px solid var(--paid-search-branch-line);
+    content: "";
+  }
+  .paid-search-branch::before {
+    right: 100%;
+  }
+  .paid-search-node::after {
+    left: calc(100% + 1px);
+    width: calc(var(--paid-search-gutter) - 1px);
+  }
+  .paid-search-branch::after {
+    position: absolute;
+    top: -6px;
+    right: calc(100% + var(--paid-search-gutter));
+    bottom: -6px;
+    border-left: 1px solid var(--paid-search-line);
+    content: "";
+  }
+  .paid-search-branch:first-child::after {
+    top: 50%;
+  }
+  .paid-search-branch:last-child::after {
+    bottom: 50%;
+  }
+  .paid-search-node,
+  .paid-search-topics {
+    border: 1px solid var(--paid-search-branch-line);
+    background: #fff;
+  }
+  .paid-search-node {
+    padding: clamp(14px, 1.8vw, 24px);
+    border-radius: 20px;
+  }
+  .paid-search-topics {
+    padding: clamp(12px, 1.5vw, 20px);
+    border-radius: 16px;
+  }
+}
 </style><link href="/contact-teaser.css" rel="stylesheet"/><link href="/site-refinement.css?v=20261027" rel="stylesheet"/><link rel="stylesheet" href="/analytics-consent.css"><script defer src="/analytics-consent.js"></script></head><body class="hw-refined"><div class="nav-wrap"><div class="wrap"><nav class="site-nav">
 <a class="logo" href="/">heidewitzka</a>
 <button aria-controls="site-menu" aria-expanded="false" aria-label="Menü öffnen" class="nav-toggle" type="button"><span></span><span></span><span></span></button>
@@ -25,7 +253,123 @@
 </div>
 </nav></div></div>
 <main><section class="page-hero"><div class="wrap"><p><a href="/kampagnen">Kampagnenmanagement</a> / Google Ads &amp; Microsoft Ads</p><div class="eyebrow">Kampagnenmanagement</div><h1>Nachfrage erreichen.<br/>Ergebnisse einordnen.</h1><p class="lead">Heidewitzka plant und betreut Google Ads und Microsoft Ads: von relevanten Suchanfragen über Anzeigen und Zielseiten bis zur Bewertung qualifizierter Anfragen oder Käufe.</p><a class="btn" href="/kontakt?service=google-ads#projektanfrage">Kampagne besprechen ↗</a></div></section><section class="section channel-detail-section"><div class="wrap"><article class="channel-detail" id="search"><div><div class="eyebrow">Search Engines</div><h2>Google Ads &amp; Microsoft Ads</h2></div><div><p>Search ist der Kanal für vorhandene Nachfrage und klare Intention. Struktur, Suchbegriffe, Anzeigen, Gebotslogik und Landingpage müssen auf dasselbe Ziel einzahlen.</p><ul><li>Brand, Generic und Wettbewerbsumfelder sauber trennen</li><li>Suchanfragen und negative Keywords laufend pflegen</li><li>Conversion-Signale und Gebotsstrategien kontrollieren</li></ul></div></article></div></section>
+<section class="section paid-search" id="paid-search-ecosystem" aria-labelledby="paid-search-heading">
+  <div class="wrap">
+    <div class="section-head paid-search-intro">
+      <div><h2 id="paid-search-heading">Warum Google Ads heute mehr ist als Keyword-Bidding</h2></div>
+      <p>Wer Suchkampagnen allein über Keywords und Gebote steuert, riskiert Streuverluste. Ob aus einem Klick eine qualifizierte Anfrage oder ein Kauf wird, hängt vom Zusammenspiel der Suchanfrage, der Datensignale und der Zielseite ab.</p>
+    </div>
+
+    <div class="paid-search-tree" role="group" aria-labelledby="paid-search-tree-title">
+      <div class="paid-search-root">
+        <p id="paid-search-tree-title">Paid Search Ecosystem</p>
+        <p>Wie moderne Suchkampagnen heute zusammenspielen</p>
+      </div>
+      <ul class="paid-search-branches" role="list">
+        <li class="paid-search-branch">
+          <div class="paid-search-node">
+            <h3 id="paid-search-branch-1">SEA (Klassische Suche)</h3>
+            <p>Erreichen Sie kaufbereite Nachfrage?</p>
+          </div>
+          <ul class="paid-search-topics" role="list" aria-labelledby="paid-search-branch-1">
+            <li>Brand, Generic und Wettbewerb sauber trennen</li>
+            <li>Suchintentionen auswerten und Negative Keywords pflegen</li>
+            <li>Responsive Suchanzeigen (RSA) und Asset-Gruppen in Performance Max testen</li>
+            <li>Budget nach Marge und Deckungsbeitrag verteilen</li>
+          </ul>
+        </li>
+        <li class="paid-search-branch">
+          <div class="paid-search-node">
+            <h3 id="paid-search-branch-2">AI Search &amp; Overviews</h3>
+            <p>Sind Sie in KI-Antworten präsent?</p>
+          </div>
+          <ul class="paid-search-topics" role="list" aria-labelledby="paid-search-branch-2">
+            <li>AI Max und Broad Match gezielt steuern</li>
+            <li>Anzeigen in AI Overviews und AI Mode je nach Markt berücksichtigen</li>
+            <li>Konversationelle Suchanfragen abdecken</li>
+            <li>Feeds und strukturierte Angebotsdaten nutzen</li>
+          </ul>
+        </li>
+        <li class="paid-search-branch">
+          <div class="paid-search-node">
+            <h3 id="paid-search-branch-3">Smart Bidding &amp; Signale</h3>
+            <p>Lernt der Algorithmus an den richtigen Zielen?</p>
+          </div>
+          <ul class="paid-search-topics" role="list" aria-labelledby="paid-search-branch-3">
+            <li>Offline-Conversions und Leadqualität aus dem CRM zurückspielen</li>
+            <li>Wertbasierte Gebotsstrategien (Value-Based Bidding) einsetzen</li>
+            <li>Server-Side Tracking und Enhanced Conversions nutzen</li>
+            <li>Primäre und sekundäre Conversion-Ziele klar trennen</li>
+          </ul>
+        </li>
+        <li class="paid-search-branch">
+          <div class="paid-search-node">
+            <h3 id="paid-search-branch-4">SXO (Search Experience)</h3>
+            <p>Konvertiert der Klick auf der Zielseite?</p>
+          </div>
+          <ul class="paid-search-topics" role="list" aria-labelledby="paid-search-branch-4">
+            <li>Anzeigenversprechen und Landingpage aufeinander abstimmen</li>
+            <li>Ladezeiten verkürzen und die mobile Nutzerführung verbessern</li>
+            <li>Klare Conversion-Pfade und passende Kundenstimmen einsetzen</li>
+            <li>Overlays und Handlungsaufforderungen von Drittanbietern kontrollieren</li>
+          </ul>
+        </li>
+        <li class="paid-search-branch">
+          <div class="paid-search-node">
+            <h3 id="paid-search-branch-5">Agentic &amp; Feed Readiness</h3>
+            <p>Können KI-Agenten Ihr Angebot verarbeiten?</p>
+          </div>
+          <ul class="paid-search-topics" role="list" aria-labelledby="paid-search-branch-5">
+            <li>Angebots-, Preis- und Leistungsdaten maschinenlesbar bereitstellen</li>
+            <li>Merchant Center und Service-Feeds aktuell halten</li>
+            <li>Unternehmensangaben im gesamten Web konsistent halten</li>
+            <li>Strukturierte Daten (Schema.org) auf Zielseiten pflegen</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="paid-search-context">
+      <p><strong>Sichtbarkeit in klassischer und KI-gestützter Suche.</strong> Menschen stellen immer häufiger Fragen in ganzen Sätzen. Wir berücksichtigen klassische Suchbegriffe und komplexe Suchanfragen. Bei Google kommen je nach Markt zusätzliche Anzeigenmöglichkeiten in KI-gestützten Sucherlebnissen hinzu.</p>
+      <p><strong>Leadqualität als Signal für Smart Bidding.</strong> Ein abgeschicktes Formular sagt wenig darüber aus, ob ein Kontakt zum Angebot passt. Rückmeldungen aus Ihrem CRM helfen der Gebotsstrategie, qualifizierte Anfragen und Abschlüsse gezielter zu gewichten.</p>
+      <p><strong>Zielseite und Angebotsdaten.</strong> Die Landingpage löst das Versprechen der Anzeige ein und führt zur Anfrage oder zum Kauf. Maschinenlesbare Preise und Leistungsdaten helfen KI-Systemen, Ihr Angebot richtig einzuordnen.</p>
+      <p><strong>Unser Ansatz.</strong> Wir stimmen Suchintention, Datensignale und Zielseiten in Ihrem Google-Ads- und Microsoft-Ads-Setup aufeinander ab. So lässt sich gezielter prüfen, wo Ihr Budget zu qualifizierten Anfragen oder Verkäufen beiträgt.</p>
+      <a class="btn" href="/kontakt?service=google-ads#projektanfrage">Suchkampagnen besprechen <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
 <section class="section hw-channel-scope"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Leistungen &amp; Zusammenarbeit</div><h2>Suchkampagnen mit einem klaren Ziel.</h2></div><p>Sie können ein einzelnes Werbekonto übergeben oder Ihr bestehendes Team gezielt ergänzen. Setup, laufende Betreuung und größere Tracking-Aufgaben werden getrennt vereinbart.</p></div><div class="grid-3"><article class="card"><div class="card-pad"><h3>Struktur &amp; Anzeigen</h3><p>Wir strukturieren Themen und Suchintentionen, entwickeln passende Anzeigentexte und stimmen die Zielseiten auf Ihr Angebot ab.</p></div></article><article class="card"><div class="card-pad"><h3>Laufende Steuerung</h3><p>Suchanfragen, Ausschlüsse, Budgets und Gebote werden regelmäßig geprüft. Tests erhalten eine klare Fragestellung und einen vereinbarten Rahmen.</p></div></article><article class="card"><div class="card-pad"><h3>Messung &amp; Austausch</h3><p>Sie erhalten eine Einordnung der Ergebnisse und konkrete Prioritäten. Wo verfügbar, fließen Umsatz, Leadqualität und Rückmeldungen aus dem Vertrieb ein.</p></div></article></div></div></section><section class="section hw-soft"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Der Einstieg</div><h2>Erst die Aufgabe.<br/>Dann der Kampagnenplan.</h2></div><p>Im ersten Gespräch klären wir Ziel, Budget, Daten und vorhandene Werbemittel. Anschließend erhalten Sie ein Angebot mit Zuständigkeiten, Umfang und nächsten Schritten. Mediabudget und zusätzliche Produktion werden separat ausgewiesen.</p></div><a class="btn" href="/shop.html">Einzelleistungen &amp; Preise ansehen ↗</a></div></section><section aria-label="Gespräch mit Tim Vogt" class="wrap hw-contact" id="gespraech"><img alt="Tim Vogt, Ihr Ansprechpartner bei Heidewitzka" height="170" loading="lazy" src="/assets/tim-vogt-portrait-rectangular.jpg" width="230"/><div class="hw-contact-copy"><p>Gute Suchkampagnen verbinden die richtige Suchanfrage mit einem passenden Angebot. Ich schaue deshalb auf Suchintention, Zielseite und die Qualität der Ergebnisse – zusammen mit Budget und Geboten.</p><p class="hw-contact-author">Tim Vogt – Heidewitzka GmbH</p></div><div class="hw-contact-actions"><a href="https://www.linkedin.com/in/timvgt/" rel="noopener noreferrer" target="_blank">Auf LinkedIn vernetzen <span aria-hidden="true">↗</span></a><a href="https://calendly.com/vogt-heidewitzka/30min" rel="noopener noreferrer" target="_blank">20-Min-Gespräch <span aria-hidden="true">↗</span></a></div></section>
 </main><footer class="footer"><div class="wrap"><div class="footer-grid"><div><strong>.heidewitzka</strong><p style="color:#aaa;max-width:420px">Performance Marketing + AI Operations im Marketing.</p></div><div><strong>Leistungen</strong><a href="/performance.html">Performance Marketing</a><a href="/kampagnen">Kampagnenmanagement</a><a href="/ai.html">KI im Marketing</a><a href="/agentic.html">Agentic Marketing</a></div><div><strong>Kanäle</strong><a href="/channels.html#search">Search Engines</a><a href="/channels.html#meta">Meta</a><a href="/channels.html#linkedin">LinkedIn</a><a href="/channels.html#pinterest">Pinterest</a><a href="/channels.html#youtube">YouTube</a></div><div><strong>Mehr</strong><a href="/shop.html">Leistungen &amp; Preise</a><a href="/insights.html">Blog</a><a href="/kontakt">Kontakt</a></div></div></div><div class="wrap footer-login-row"><a class="footer-login" href="/intern">Login <span aria-hidden="true">↗</span></a></div><div class="wrap footer-legal-row"><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div></footer>
 <script>(function(){const nav=document.querySelector('.site-nav'),btn=document.querySelector('.nav-toggle'),menu=document.querySelector('.nav-links');if(!nav||!btn||!menu)return;const close=()=>{nav.classList.remove('menu-open');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Menü öffnen');document.body.classList.remove('nav-open')};btn.addEventListener('click',()=>{const open=!nav.classList.contains('menu-open');nav.classList.toggle('menu-open',open);btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',open?'Menü schließen':'Menü öffnen');document.body.classList.toggle('nav-open',open)});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});window.addEventListener('resize',()=>{if(window.innerWidth>900)close()})})();</script>
-<script>(function(){const video=document.querySelector('.channel-tile-video');if(!video||matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData))return;const observe=()=>{const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){const source=video.querySelector('source');if(!source.src){source.src=source.dataset.src;video.load()}video.play().catch(()=>{})}else video.pause()})},{threshold:.2});observer.observe(video)};if(document.readyState==='complete')observe();else window.addEventListener('load',observe,{once:true})})();</script></body></html>
+<script>(function(){const video=document.querySelector('.channel-tile-video');if(!video||matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData))return;const observe=()=>{const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){const source=video.querySelector('source');if(!source.src){source.src=source.dataset.src;video.load()}video.play().catch(()=>{})}else video.pause()})},{threshold:.2});observer.observe(video)};if(document.readyState==='complete')observe();else window.addEventListener('load',observe,{once:true})})();</script>
+<script>
+(() => {
+  const tree = document.querySelector('.paid-search-tree');
+  let highlightedButton;
+  tree.querySelectorAll('.paid-search-node h3').forEach(heading => {
+    const branch = heading.closest('.paid-search-branch');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'paid-search-toggle';
+    button.textContent = heading.textContent;
+    button.title = 'Säule hervorheben';
+    button.setAttribute('aria-pressed', 'false');
+    heading.replaceChildren(button);
+
+    button.addEventListener('click', () => {
+      const wasHighlighted = highlightedButton === button;
+      if (highlightedButton) {
+        highlightedButton.setAttribute('aria-pressed', 'false');
+        highlightedButton.closest('.paid-search-branch').classList.remove('is-highlighted');
+        highlightedButton = null;
+      }
+      if (!wasHighlighted) {
+        button.setAttribute('aria-pressed', 'true');
+        branch.classList.add('is-highlighted');
+        highlightedButton = button;
+      }
+    });
+  });
+})();
+</script>
+</body></html>
