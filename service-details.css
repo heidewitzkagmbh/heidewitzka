@@ -14,4 +14,4 @@
 .hw-service-detail .product-detail-faq summary{position:relative;padding-right:32px}
 .hw-service-detail .product-detail-faq summary:after{position:absolute;right:0;top:0}
 .hw-service-detail a:focus-visible,.hw-service-detail summary:focus-visible{outline:2px solid currentColor;outline-offset:5px}
-@media(max-width:600px){.hw-service-detail .product-breadcrumb{flex-wrap:wrap}.hw-service-detail .hw-audit-summary{padding:26px}.hw-service-detail .product-detail-buy h1{font-size:44px}.hw-service-detail .product-detail-bottom-cta{gap:24px}}
+@media(max-width:600px){.hw-service-detail .hw-audit-summary{padding:26px}.hw-service-detail .product-detail-buy h1{font-size:44px}.hw-service-detail .product-detail-bottom-cta{gap:24px}}

@@ -1,5 +1,4 @@
 
-.blog-back{display:inline-block;margin-bottom:34px;font-size:15px;border-bottom:1px solid #bbb;padding-bottom:5px}
 
 .blog-body a:not(.btn){text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
 .article-table-wrap{overflow-x:auto;margin:36px 0;max-width:940px;border:1px solid var(--line);border-radius:18px;background:#fff}
