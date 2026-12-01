@@ -46,6 +46,231 @@
 .display-hero-media .hero-copy h2{font-size:clamp(28px,3.6vw,54px);line-height:1.05;letter-spacing:-.045em;margin:0 0 12px;color:#fff}
 .display-hero-media .hero-copy p{font-size:clamp(15px,1.5vw,20px);line-height:1.4;margin:0;max-width:700px;color:#fff}
 @media(max-width:620px){.display-page .display-hero-media{aspect-ratio:21/9;min-height:190px;border-radius:24px}.display-hero-media .hero-copy{left:6%;right:6%;bottom:8%}.display-hero-media .hero-copy h2{font-size:26px;margin-bottom:8px}.display-hero-media .hero-copy p{font-size:14px}.display-hero-media>img{object-position:center top}}
+ 
+.display-page .display-ecosystem {
+  --display-tree-ink: #111111;
+  --display-tree-line: #d4d4ce;
+  --display-tree-mint: #4aefb0;
+  background: #f6f6f2;
+  color: var(--display-tree-ink);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  letter-spacing: normal;
+}
+.display-ecosystem .display-tree-intro {
+  margin-bottom: clamp(24px, 4vw, 48px);
+}
+.display-tree {
+  display: grid;
+  gap: 12px;
+}
+.display-tree-root,
+.display-tree-branch {
+  border-radius: 20px;
+}
+.display-tree-root {
+  position: relative;
+  padding: clamp(18px, 2.4vw, 30px);
+  background: var(--display-tree-ink);
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+.display-tree-root p,
+.display-tree-node p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.display-tree-root p:first-child {
+  margin-bottom: 8px;
+  color: var(--display-tree-mint);
+  font-size: clamp(22px, 2.3vw, 34px);
+  font-weight: 750;
+  line-height: 1.13;
+  letter-spacing: -.025em;
+}
+.display-tree-branches,
+.display-tree-topics {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.display-tree-branches {
+  display: grid;
+  gap: 12px;
+}
+.display-tree-branch {
+  --display-tree-branch-line: var(--display-tree-line);
+  position: relative;
+  display: grid;
+  min-width: 0;
+  border: 1px solid var(--display-tree-branch-line);
+  background: #fff;
+}
+.display-tree-branch:focus-within,
+.display-tree-branch.is-highlighted {
+  --display-tree-branch-line: #19805b;
+}
+@media (hover: hover) {
+  .display-tree-branch:hover {
+    --display-tree-branch-line: #19805b;
+  }
+}
+.display-tree-node {
+  position: relative;
+  padding: 18px 20px 10px;
+}
+.display-tree-node h3 {
+  margin: 0 0 5px;
+  font-size: clamp(18px, 1.65vw, 22px);
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+.display-tree-node p {
+  color: #494949;
+}
+.display-tree-toggle {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.display-tree-toggle::before {
+  position: absolute;
+  inset: 0;
+  border-radius: 19px;
+  content: "";
+}
+.display-tree-toggle::after {
+  flex: 0 0 9px;
+  aspect-ratio: 1;
+  border: 1px solid #676761;
+  border-radius: 50%;
+  content: "";
+}
+.display-tree-toggle[aria-pressed="true"]::after {
+  background: var(--display-tree-mint);
+  border-color: #19805b;
+}
+.display-tree-toggle:focus-visible {
+  outline: none;
+}
+.display-tree-toggle:focus-visible::before {
+  outline: 2px solid var(--display-tree-ink);
+  outline-offset: -3px;
+}
+.display-tree-topics {
+  position: relative;
+  display: grid;
+  align-content: center;
+  gap: 6px;
+  padding: 0 20px 18px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.display-tree-topics li {
+  position: relative;
+  padding-inline-start: 16px;
+}
+.display-tree-topics li::before {
+  position: absolute;
+  inset-block-start: .49em;
+  inset-inline-start: 0;
+  width: 6px;
+  height: 6px;
+  border: 1px solid var(--display-tree-branch-line);
+  border-radius: 50%;
+  content: "";
+}
+.is-highlighted .display-tree-topics li::before {
+  background: var(--display-tree-mint);
+}
+.display-tree-context {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  max-width: 76ch;
+  margin-top: clamp(26px, 4vw, 48px);
+  font-size: clamp(16px, 1.5vw, 18px);
+  line-height: 1.6;
+}
+.display-tree-context p {
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .display-tree {
+    --display-tree-gutter: clamp(17px, 2.6vw, 40px);
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 4fr);
+    gap: calc(var(--display-tree-gutter) * 2);
+    align-items: center;
+  }
+  .display-tree-root::after {
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    width: var(--display-tree-gutter);
+    border-top: 1px solid var(--display-tree-line);
+    content: "";
+  }
+  .display-tree-branch {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+    column-gap: var(--display-tree-gutter);
+    border: 0;
+    background: transparent;
+  }
+  .display-tree-branch::before,
+  .display-tree-node::after {
+    position: absolute;
+    top: 50%;
+    width: var(--display-tree-gutter);
+    border-top: 1px solid var(--display-tree-branch-line);
+    content: "";
+  }
+  .display-tree-branch::before {
+    right: 100%;
+  }
+  .display-tree-node::after {
+    left: calc(100% + 1px);
+    width: calc(var(--display-tree-gutter) - 1px);
+  }
+  .display-tree-branch::after {
+    position: absolute;
+    top: -6px;
+    right: calc(100% + var(--display-tree-gutter));
+    bottom: -6px;
+    border-left: 1px solid var(--display-tree-line);
+    content: "";
+  }
+  .display-tree-branch:first-child::after {
+    top: 50%;
+  }
+  .display-tree-branch:last-child::after {
+    bottom: 50%;
+  }
+  .display-tree-node,
+  .display-tree-topics {
+    border: 1px solid var(--display-tree-branch-line);
+    background: #fff;
+  }
+  .display-tree-node {
+    padding: clamp(14px, 1.8vw, 24px);
+    border-radius: 20px;
+  }
+  .display-tree-topics {
+    padding: clamp(12px, 1.5vw, 20px);
+    border-radius: 16px;
+  }
+}
 </style><link href="/site-refinement.css?v=20261027" rel="stylesheet"/><link rel="stylesheet" href="/analytics-consent.css"><script defer src="/analytics-consent.js"></script></head><body class="display-page hw-refined"><div class="nav-wrap"><div class="wrap"><nav class="site-nav">
 <a class="logo" href="/">heidewitzka</a>
 <button aria-controls="site-menu" aria-expanded="false" aria-label="Menü öffnen" class="nav-toggle" type="button"><span></span><span></span><span></span></button>
@@ -65,12 +290,63 @@
 <a class="btn" href="/kontakt?service=display-retargeting#projektanfrage">Kampagne besprechen</a>
 <div class="hero-media display-hero-media"><img alt="Sechs Smartphone-Mockups zeigen unterschiedliche Display-Anzeigen zur Gira KNX Akademie" decoding="async" fetchpriority="high" height="720" src="/assets/display-retargeting-hero-v1.webp" width="1680"/><div class="hero-copy"><h2>Sichtbar bleiben. Interesse zurückholen.</h2><p>Display und Retargeting verbinden Reichweite mit gezielter Wiederansprache.</p></div></div>
 </div></section>
-<section class="section display-soft"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Drei Aufgaben</div><h2>Reichweite braucht<br/>eine Richtung.</h2></div><p>Display und Native beschreiben Anzeigenformate und Umfelder. Retargeting beschreibt, welche Personen erneut angesprochen werden. Daraus entsteht ein Kampagnenkonzept mit klaren Aufgaben.</p></div>
-<div class="display-grid">
-<article class="display-card"><div class="eyebrow">01 / Display</div><h3>Das Angebot sichtbar machen.</h3><p>Visuelle Anzeigen schaffen Kontakt zu Menschen, die noch nicht aktiv nach Ihrem Angebot suchen. Botschaft, Zielgruppe und Platzierung müssen zusammenpassen.</p><p>Geeignet für Produkteinführungen, regionale Angebote oder erklärungsbedürftige Leistungen mit einem verständlichen ersten Nutzen.</p></article>
-<article class="display-card"><div class="eyebrow">02 / Native Advertising</div><h3>Über ein Thema Interesse wecken.</h3><p>Eine gekennzeichnete Anzeige führt aus einem redaktionellen Umfeld zu einem passenden Inhalt oder Angebot. Outbrain ist eine mögliche Plattform für diesen Einstieg.</p><p>Geeignet für Ratgeber, Vergleiche, Whitepaper und Angebote, bei denen Menschen zunächst verstehen möchten, warum eine Lösung relevant ist.</p></article>
-<article class="display-card"><div class="eyebrow">03 / Retargeting</div><h3>Am Interesse anknüpfen.</h3><p>Wer bereits eine Leistung oder ein Produkt angesehen hat, braucht oft eine andere Botschaft als beim ersten Kontakt. Heidewitzka richtet die Wiederansprache am bisherigen Verhalten aus.</p><p>Geeignet für längere Entscheidungen, offene Fragen und konkrete nächste Schritte wie Beratung, Angebot oder Kauf.</p></article>
-</div></div></section>
+<section class="section display-ecosystem" id="display-ecosystem" aria-labelledby="display-ecosystem-heading">
+  <div class="wrap">
+    <div class="section-head display-tree-intro">
+      <div><h2 id="display-ecosystem-heading">Drei Wege, Ihr Angebot sichtbar zu machen</h2></div>
+      <p>Mit Google Demand Gen wecken Sie Interesse auf Google-Kanälen, mit Native Ads führen Sie Interessierte zu passenden Inhalten und mit Programmatic Display steuern Sie den Einkauf digitaler Werbeflächen. Welche Lösung zu Ihnen passt, hängt vom Angebot, von den verfügbaren Werbemitteln und vom Kampagnenziel ab.</p>
+    </div>
+
+    <div class="display-tree" role="group" aria-labelledby="display-tree-title">
+      <div class="display-tree-root">
+        <p id="display-tree-title">Display Ecosystem</p>
+        <p>Von der ersten Aufmerksamkeit bis zur Wiederansprache</p>
+      </div>
+      <ul class="display-tree-branches" role="list">
+        <li class="display-tree-branch">
+          <div class="display-tree-node">
+            <h3 id="display-tree-branch-1">Google Demand Gen</h3>
+            <p>Möchten Sie mit Bildern und Videos auf Google neue Nachfrage wecken?</p>
+          </div>
+          <ul class="display-tree-topics" role="list" aria-labelledby="display-tree-branch-1">
+            <li><strong>Umfelder.</strong> YouTube, Discover und Gmail. Je nach Einstellung kommen weitere Flächen wie das Google Displaynetzwerk hinzu.</li>
+            <li><strong>Ansprache.</strong> Bild- und Videoanzeigen für neue Interessenten testen. Bei passenden Shops kann ein Produktfeed die Anzeigen ergänzen.</li>
+            <li><strong>Steuerung.</strong> Kanäle je Anzeigengruppe auswählen und Anzeigenmotive auf Flächen und Zielgruppen abstimmen.</li>
+            <li><strong>Bewertung.</strong> Je nach Ziel qualifizierte Anfragen, Käufe oder andere vorab definierte Conversions auswerten.</li>
+          </ul>
+        </li>
+        <li class="display-tree-branch">
+          <div class="display-tree-node">
+            <h3 id="display-tree-branch-2">Native Ads</h3>
+            <p>Braucht Ihr Angebot zuerst einen hilfreichen inhaltlichen Einstieg?</p>
+          </div>
+          <ul class="display-tree-topics" role="list" aria-labelledby="display-tree-branch-2">
+            <li><strong>Umfelder.</strong> Als Werbung gekennzeichnete Empfehlungen in Publisher-Feeds und redaktionellen Umfeldern.</li>
+            <li><strong>Ansprache.</strong> Mit einer konkreten Frage zu einem Ratgeber, Vergleich, Whitepaper oder Fallbeispiel führen.</li>
+            <li><strong>Steuerung.</strong> Überschrift, Bild und Zielseite gemeinsam testen. Schwache Umfelder nach Möglichkeit ausschließen.</li>
+            <li><strong>Bewertung.</strong> Engagierte Besuche und spätere qualifizierte Anfragen betrachten. Klickzahlen zeigen zunächst, ob der Einstieg Aufmerksamkeit weckt.</li>
+          </ul>
+        </li>
+        <li class="display-tree-branch">
+          <div class="display-tree-node">
+            <h3 id="display-tree-branch-3">Programmatic Display</h3>
+            <p>Möchten Sie Werbeplätze, Umfelder und Kontaktfrequenz gezielt steuern?</p>
+          </div>
+          <ul class="display-tree-topics" role="list" aria-labelledby="display-tree-branch-3">
+            <li><strong>Umfelder.</strong> Visuelle Anzeigen auf Websites und in Apps über eine Einkaufsplattform (DSP) buchen.</li>
+            <li><strong>Ansprache.</strong> Reichweite in passenden Themenumfeldern aufbauen oder vorhandenes Interesse mit einer Folgeanzeige vertiefen.</li>
+            <li><strong>Steuerung.</strong> Offene Auktionen oder Deals mit Publishern nutzen. Je nach Plattform Umfelder, Sichtbarkeit und Kontaktfrequenz prüfen.</li>
+            <li><strong>Bewertung.</strong> Reichweite und sichtbare Kontakte für den Erstkontakt messen. Bei Wiederansprache zusätzlich qualifizierte Anfragen oder Käufe betrachten.</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="display-tree-context">
+      <p><strong>So greifen die Ansätze ineinander.</strong> Demand Gen ist ein Google-Kampagnentyp, Native ein Anzeigenformat und Programmatic eine Einkaufsart. Native Ads können auch programmatisch eingekauft werden. Retargeting kann in mehreren Ansätzen eingesetzt werden, wenn genügend nutzbare Zielgruppensignale vorliegen.</p>
+    </div>
+  </div>
+</section>
 <section class="section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">So kann es aussehen</div><h2>Vom ersten Kontakt<br/>zur konkreten Entscheidung.</h2></div><p>Ein fiktives Beispiel aus Solar und Wärmepumpe. Die Anzeigen illustrieren unterschiedliche Aufgaben; sie zeigen keine echten Platzierungen oder Kampagnenergebnisse.</p></div>
 <div class="display-grid">
 <article class="display-example"><div class="example-label">Display / Aufmerksamkeit</div><div class="example-ad"><img alt="Beispielmotiv eines Solaranbieters" loading="lazy" src="/assets/case-solar-teaser.webp"/><div class="example-ad-copy"><small>ANZEIGE · SOLAR-ANBIETER</small><strong>Was kann Ihr Dach leisten?</strong><p>Entdecken Sie die Möglichkeiten einer eigenen Solaranlage.</p><span>Möglichkeiten entdecken</span></div></div><p class="example-caption">Ein verständlicher Nutzen schafft den Einstieg. Die Zielseite erklärt das Angebot und führt zum nächsten Schritt.</p></article>
@@ -128,4 +404,34 @@
 </div>
 </div><div class="wrap footer-login-row"><a class="footer-login" href="/intern">Login <span aria-hidden="true">↗</span></a></div><div class="wrap footer-legal-row"><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div></footer>
 <script>(function(){const nav=document.querySelector('.site-nav'),btn=document.querySelector('.nav-toggle'),menu=document.querySelector('.nav-links');if(!nav||!btn||!menu)return;const close=()=>{nav.classList.remove('menu-open');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Menü öffnen');document.body.classList.remove('nav-open')};btn.addEventListener('click',()=>{const open=!nav.classList.contains('menu-open');nav.classList.toggle('menu-open',open);btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',open?'Menü schließen':'Menü öffnen');document.body.classList.toggle('nav-open',open)});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});window.addEventListener('resize',()=>{if(window.innerWidth>900)close()})})();</script>
+<script>
+(() => {
+  const tree = document.querySelector('.display-tree');
+  let highlightedButton;
+  tree.querySelectorAll('.display-tree-node h3').forEach(heading => {
+    const branch = heading.closest('.display-tree-branch');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'display-tree-toggle';
+    button.textContent = heading.textContent;
+    button.title = 'Kampagnenansatz hervorheben';
+    button.setAttribute('aria-pressed', 'false');
+    heading.replaceChildren(button);
+
+    button.addEventListener('click', () => {
+      const wasHighlighted = highlightedButton === button;
+      if (highlightedButton) {
+        highlightedButton.setAttribute('aria-pressed', 'false');
+        highlightedButton.closest('.display-tree-branch').classList.remove('is-highlighted');
+        highlightedButton = null;
+      }
+      if (!wasHighlighted) {
+        button.setAttribute('aria-pressed', 'true');
+        branch.classList.add('is-highlighted');
+        highlightedButton = button;
+      }
+    });
+  });
+})();
+</script>
 </body></html>
