@@ -123,10 +123,10 @@
     const header = document.querySelector('.nav-wrap');
     if (!header || document.querySelector('.hw-page-tools')) return;
     const heading = document.querySelector('main h1, h1');
-    const labels = {'/kampagnen':'Kampagnenmanagement','/ai':'KI im Marketing','/insights':'Blog','/shop':'Leistungen & Preise','/kampagnen/google-ads':'Google Ads','/kampagnen/chatgpt-ads':'ChatGPT Ads','/kampagnen/meta-ads':'Meta Ads','/kampagnen/netflix-ads':'Netflix Ads','/kampagnen/linkedin':'LinkedIn','/kampagnen/pinterest':'Pinterest','/kampagnen/display':'Display'};
+    const labels = {'/kampagnen':'Kampagnenmanagement','/ai':'KI im Marketing','/blog':'Blog','/shop':'Leistungen & Preise','/kampagnen/google-ads':'Google Ads','/kampagnen/chatgpt-ads':'ChatGPT Ads','/kampagnen/meta-ads':'Meta Ads','/kampagnen/netflix-ads':'Netflix Ads','/kampagnen/linkedin':'LinkedIn','/kampagnen/pinterest':'Pinterest','/kampagnen/display':'Display'};
     const title = labels[path] || heading?.textContent.trim() || document.title.split('|')[0].trim();
     const items = [{name:'Startseite',path:'/'}];
-    const parent = path.startsWith('/kampagnen/') ? '/kampagnen' : path.startsWith('/ai/') ? '/ai' : document.querySelector('.article-hero, .article-content') ? '/insights' : /^\/(google-ads-audit|meta-ads-audit|tracking-check|strategie-sparring|second-opinion-agenturreport)$/.test(path) ? '/shop' : null;
+    const parent = ['/kampagnen', '/ai', '/blog', '/shop'].find(section => path.startsWith(section + '/'));
     if (parent && parent !== path) items.push({name:labels[parent],path:parent});
     items.push({name:title,path});
     const bar = document.createElement('div');

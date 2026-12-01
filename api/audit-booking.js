@@ -68,8 +68,8 @@ async function startCheckout(body, origin, mode, send) {
     'metadata[product]': 'google-ads-audit',
     'metadata[campaigns]': String(body.campaigns),
     expires_at: String(expires),
-    success_url: origin + '/google-ads-audit?checkout={CHECKOUT_SESSION_ID}#audit-buchung',
-    cancel_url: origin + '/google-ads-audit#audit-buchung'
+    success_url: origin + '/shop/google-ads-audit?checkout={CHECKOUT_SESSION_ID}#audit-buchung',
+    cancel_url: origin + '/shop/google-ads-audit#audit-buchung'
   });
   if (session.livemode !== (mode === 'live') || session.amount_total !== price.total || !session.url) {
     await stripe('checkout/sessions/' + session.id + '/expire', {});

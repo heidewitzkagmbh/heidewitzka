@@ -69,8 +69,228 @@
   ],
   "redirects": [
     {
-      "source": "/chatgpt-ads-leitfaden",
-      "destination": "/chatgpt-ads-praxisbeispiele",
+      "source": "/:legacy(insights(?:\\.html)?)",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(crawl-walk-run-tatortreiniger(?:\\.html)?)",
+      "destination": "/blog/crawl-walk-run-tatortreiniger",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(chatgpt-ads-praxisbeispiele(?:\\.html)?)",
+      "destination": "/blog/chatgpt-ads-praxisbeispiele",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(chatgpt-ads-nach-der-antwort(?:\\.html)?)",
+      "destination": "/blog/chatgpt-ads-nach-der-antwort",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(minto-prinzip(?:\\.html)?)",
+      "destination": "/blog/minto-prinzip",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(google-ads-strategie-sechs-ebenen(?:\\.html)?)",
+      "destination": "/blog/google-ads-strategie-sechs-ebenen",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(oekonomie-der-suchmaschinen(?:\\.html)?)",
+      "destination": "/blog/oekonomie-der-suchmaschinen",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(google-kampagnenarten-im-vergleich(?:\\.html)?)",
+      "destination": "/blog/google-kampagnenarten-im-vergleich",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(kampagnenarten-im-vergleich(?:\\.html)?)",
+      "destination": "/blog/kampagnenarten-im-vergleich",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(perfekte-youtube-kampagne(?:\\.html)?)",
+      "destination": "/blog/perfekte-youtube-kampagne",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(perfekte-demand-gen-kampagne(?:\\.html)?)",
+      "destination": "/blog/perfekte-demand-gen-kampagne",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(perfekte-pmax-kampagne(?:\\.html)?)",
+      "destination": "/blog/perfekte-pmax-kampagne",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(meta-creative-auslieferung(?:\\.html)?)",
+      "destination": "/blog/meta-creative-auslieferung",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(search-video(?:\\.html)?)",
+      "destination": "/blog/search-video",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(linkedin-dokument-landingpage(?:\\.html)?)",
+      "destination": "/blog/linkedin-dokument-landingpage",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(google-ads-faq(?:\\.html)?)",
+      "destination": "/blog/google-ads-faq",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(ga4-kohorten(?:\\.html)?)",
+      "destination": "/blog/ga4-kohorten",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(meta-search(?:\\.html)?)",
+      "destination": "/blog/meta-search",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(linkedin-meta(?:\\.html)?)",
+      "destination": "/blog/linkedin-meta",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(leadqualitaet(?:\\.html)?)",
+      "destination": "/blog/leadqualitaet",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(meta-ads-faq(?:\\.html)?)",
+      "destination": "/blog/meta-ads-faq",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(tag-manager-engagement(?:\\.html)?)",
+      "destination": "/blog/tag-manager-engagement",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(linkedin-zielgruppe-budget(?:\\.html)?)",
+      "destination": "/blog/linkedin-zielgruppe-budget",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(roas-inkrementalitaet(?:\\.html)?)",
+      "destination": "/blog/roas-inkrementalitaet",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(meta-google-zeitversetzt(?:\\.html)?)",
+      "destination": "/blog/meta-google-zeitversetzt",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(kampagnen-faq(?:\\.html)?)",
+      "destination": "/blog/kampagnen-faq",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(lokale-werbung(?:\\.html)?)",
+      "destination": "/blog/lokale-werbung",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(plattform-attribution(?:\\.html)?)",
+      "destination": "/blog/plattform-attribution",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(zweistufiger-funnel(?:\\.html)?)",
+      "destination": "/blog/zweistufiger-funnel",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(ki-motive-testen(?:\\.html)?)",
+      "destination": "/blog/ki-motive-testen",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(grenz-roas(?:\\.html)?)",
+      "destination": "/blog/grenz-roas",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(google-ads-beginnt-nicht-im-konto(?:\\.html)?)",
+      "destination": "/blog/google-ads-beginnt-nicht-im-konto",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(google-ads-audit(?:\\.html)?)",
+      "destination": "/shop/google-ads-audit",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(google-shopping-css(?:\\.html)?)",
+      "destination": "/shop/google-shopping-css",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(meta-ads-audit(?:\\.html)?)",
+      "destination": "/shop/meta-ads-audit",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(tracking-check(?:\\.html)?)",
+      "destination": "/shop/tracking-check",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(kampagnenaufbau(?:\\.html)?)",
+      "destination": "/shop/kampagnenaufbau",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(strategie-sparring(?:\\.html)?)",
+      "destination": "/shop/strategie-sparring",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(marketing-unterstuetzung(?:\\.html)?)",
+      "destination": "/shop/marketing-unterstuetzung",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(chatgpt-ads-pilot(?:\\.html)?)",
+      "destination": "/shop/chatgpt-ads-pilot",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(google-analytics-4-einrichten(?:\\.html)?)",
+      "destination": "/shop/google-analytics-4-einrichten",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(search-console-einrichten(?:\\.html)?)",
+      "destination": "/shop/search-console-einrichten",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(tag-manager-einrichten(?:\\.html)?)",
+      "destination": "/shop/tag-manager-einrichten",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(second-opinion-agenturreport(?:\\.html)?)",
+      "destination": "/shop/second-opinion-agenturreport",
+      "permanent": true
+    },
+    {
+      "source": "/:legacy(chatgpt-ads-leitfaden(?:\\.html)?)",
+      "destination": "/blog/chatgpt-ads-praxisbeispiele",
       "permanent": true
     },
     {
@@ -261,11 +481,6 @@
     {
       "source": "/services-shop",
       "destination": "/shop",
-      "permanent": true
-    },
-    {
-      "source": "/blog",
-      "destination": "/insights",
       "permanent": true
     },
     {
