@@ -16,26 +16,14 @@
 @media(max-width:520px){#marketing-systeme .ai-system-explainer{padding:22px 24px}}
 
 /* Task areas bridge the AI positioning and the operational systems. */
-.ai-use-cases .card{min-width:0;border-color:var(--teaser-border)}
-.ai-use-cases .card-pad{height:100%;display:flex;flex-direction:column}
-.ai-use-case-number{display:block;align-self:flex-start;padding:8px 12px;border:1px solid var(--line);border-radius:999px;font-variant-numeric:tabular-nums;margin-bottom:24px}
-.ai-use-cases h3{font-size:28px;line-height:1.1;max-width:18ch}
-.ai-use-cases .card p{font-size:16px;line-height:1.5;margin-bottom:24px}
-.ai-use-cases ul{margin:auto 0 0;padding:20px 0 0 18px;border-top:1px solid var(--line);font-size:16px;line-height:1.5;color:#505050}
-.ai-use-cases li+li{margin-top:8px}
-.ai-use-cases li::marker{color:var(--muted)}
-@media(min-width:901px) and (max-width:1150px){.ai-use-cases .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.ai-use-cases .card-pad{padding:24px}}
-.ai-use-case-link{align-self:flex-start;margin-top:24px;font-size:15px}.ai-use-case-link:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
-.ai-use-cases .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
-.ai-use-cases h3,.ai-process a{overflow-wrap:anywhere;hyphens:auto}
+.ai-process a{overflow-wrap:anywhere;hyphens:auto}
 .ai-process{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .ai-process li{min-width:0;border-top:1px solid var(--line);padding:20px 0;font-size:18px;line-height:1.4}
 .ai-process a{display:block}.ai-process span{display:block;color:var(--muted);font-size:14px;margin-bottom:12px}
 .ai-process li:not(:last-child) a:after{content:" →"}.ai-process a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 .ai-process-note{font-size:16px;line-height:1.5;color:var(--muted);margin:4px 0 36px;max-width:760px}
 @media(max-width:900px){.ai-process{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.ai-use-cases .grid-3,.ai-process{grid-template-columns:1fr}.ai-process li{padding:14px 0}.ai-process span{display:inline;margin-right:12px}}
+@media(max-width:620px){.ai-process{grid-template-columns:1fr}.ai-process li{padding:14px 0}.ai-process span{display:inline;margin-right:12px}}
 </style><style>
 .google-contact-teaser{margin:32px auto 0;padding:18px;display:grid;grid-template-columns:230px minmax(0,1fr) 258px;align-items:center;gap:30px;background:#f4f5f7;border:1px solid #cec7b8;border-radius:20px}
 .google-contact-teaser>img{display:block;width:230px;height:144px;object-fit:cover;object-position:center 25%;border-radius:14px}
@@ -99,7 +87,188 @@
     gap: 16px;
   }
 }
-</style><link rel="stylesheet" href="/analytics-consent.css"><script defer src="/analytics-consent.js"></script></head><body class="hw-refined hw-ai"><div class="nav-wrap"><div class="wrap"><nav class="site-nav">
+</style><link rel="stylesheet" href="/analytics-consent.css"><script defer src="/analytics-consent.js"></script><style>
+.ai-tree {
+  --ai-tree-ink: #111111;
+  --ai-tree-line: #d4d4ce;
+  --ai-tree-mint: #4aefb0;
+  display: grid;
+  gap: 12px;
+  color: var(--ai-tree-ink);
+  letter-spacing: normal;
+}
+.ai-tree-root {
+  position: relative;
+  padding: clamp(18px, 2.2vw, 28px);
+  border-radius: 20px;
+  background: var(--ai-tree-ink);
+  color: #fff;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.ai-tree-root p,
+.ai-tree-node p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.ai-tree-root p:first-child {
+  margin-bottom: 8px;
+  color: var(--ai-tree-mint);
+  font-size: clamp(22px, 2.3vw, 32px);
+  font-weight: 750;
+  line-height: 1.14;
+  letter-spacing: -.025em;
+}
+.ai-tree-branches,
+.ai-tree-topics {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ai-tree-branches {
+  display: grid;
+  gap: 12px;
+}
+.ai-tree-branch {
+  --ai-tree-branch-line: var(--ai-tree-line);
+  position: relative;
+  display: grid;
+  min-width: 0;
+  border: 1px solid var(--ai-tree-branch-line);
+  border-radius: 20px;
+  background: #fff;
+}
+.ai-tree-branch:focus-within {
+  --ai-tree-branch-line: #19805b;
+}
+@media (hover: hover) {
+  .ai-tree-branch:hover {
+    --ai-tree-branch-line: #19805b;
+  }
+}
+.ai-tree-node {
+  position: relative;
+  min-width: 0;
+  padding: 18px 20px 14px;
+}
+.ai-tree-node h3 {
+  margin: 0 0 8px;
+  font-size: clamp(18px, 1.7vw, 23px);
+  line-height: 1.2;
+  letter-spacing: -.02em;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.ai-tree-node p,
+.ai-tree-topics {
+  color: #494949;
+}
+.ai-tree-link {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 5px 0;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.ai-tree-link:focus-visible {
+  outline: 2px solid var(--ai-tree-ink);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.ai-tree-topics {
+  display: grid;
+  align-content: center;
+  gap: 6px;
+  padding: 0 20px 18px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.ai-tree-topics li {
+  position: relative;
+  padding-inline-start: 16px;
+  overflow-wrap: break-word;
+}
+.ai-tree-topics li::before {
+  position: absolute;
+  inset-block-start: .49em;
+  inset-inline-start: 0;
+  width: 7px;
+  height: 7px;
+  border: 1px solid var(--ai-tree-branch-line);
+  border-radius: 50%;
+  content: "";
+}
+.ai-tree-branch:focus-within .ai-tree-topics li::before {
+  background: var(--ai-tree-mint);
+}
+@media (hover: hover) {
+  .ai-tree-branch:hover .ai-tree-topics li::before {
+    background: var(--ai-tree-mint);
+  }
+}
+
+@media (min-width: 768px) {
+  .ai-tree {
+    --ai-tree-gutter: clamp(17px, 2.4vw, 36px);
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 4fr);
+    gap: calc(var(--ai-tree-gutter) * 2);
+    align-items: center;
+  }
+  .ai-tree-root::after,
+  .ai-tree-branch::before,
+  .ai-tree-node::after {
+    position: absolute;
+    top: 50%;
+    width: var(--ai-tree-gutter);
+    border-top: 1px solid var(--ai-tree-line);
+    content: "";
+  }
+  .ai-tree-root::after {
+    left: 100%;
+  }
+  .ai-tree-branch {
+    grid-template-columns: minmax(0, 9fr) minmax(0, 11fr);
+    align-items: center;
+    column-gap: var(--ai-tree-gutter);
+    border: 0;
+    background: transparent;
+  }
+  .ai-tree-branch::before {
+    right: 100%;
+    border-color: var(--ai-tree-branch-line);
+  }
+  .ai-tree-node::after {
+    left: calc(100% + 1px);
+    width: calc(var(--ai-tree-gutter) - 1px);
+    border-color: var(--ai-tree-branch-line);
+  }
+  .ai-tree-branch::after {
+    position: absolute;
+    top: -6px;
+    right: calc(100% + var(--ai-tree-gutter));
+    bottom: -6px;
+    border-left: 1px solid var(--ai-tree-line);
+    content: "";
+  }
+  .ai-tree-branch:first-child::after {
+    top: 50%;
+  }
+  .ai-tree-branch:last-child::after {
+    bottom: 50%;
+  }
+  .ai-tree-node,
+  .ai-tree-topics {
+    padding: clamp(13px, 1.6vw, 23px);
+    border: 1px solid var(--ai-tree-branch-line);
+    border-radius: 20px;
+    background: #fff;
+  }
+}
+</style>
+</head><body class="hw-refined hw-ai"><div class="nav-wrap"><div class="wrap"><nav class="site-nav">
 <a class="logo" href="/">heidewitzka</a>
 <button aria-controls="site-menu" aria-expanded="false" aria-label="Menü öffnen" class="nav-toggle" type="button"><span></span><span></span><span></span></button>
 <div class="nav-links" id="site-menu">
@@ -113,9 +282,77 @@
 <main>
 <section class="page-hero ai-page-hero"><div class="wrap"><div class="eyebrow">KI im Marketing</div><h1>Standing on the Shoulders of AI.</h1><p class="lead">KI unterstützt Recherche, Werbemittel und Auswertung. Heidewitzka entwickelt passende Abläufe für Ihre Kampagnen – mit klaren Aufgaben, fachlicher Prüfung und messbarem Nutzen für Ihr Team.</p><div class="hero-media campaign-hero-media campaign-hero-wide ai-hero-media"><video aria-hidden="true" autoplay="" loop="" muted="" playsinline="" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3BonWUjPR6MWFNzvbZ78ajaHQL4/b3c729c4-5472-44c1-93d3-1400977aad35.png" preload="metadata"><source src="https://d8j0ntlcm91z4.cloudfront.net/user_3BonWUjPR6MWFNzvbZ78ajaHQL4/hf_20260925_104715_8f8bcdb9-d3a0-4bd2-ab9a-c390d4abb465.mp4" type="video/mp4"/></video><div class="hero-copy campaign-hero-overlay"><h3>Kampagnen, die nicht nur laufen. Sondern weiterlernen.</h3><p>Strategie, Betrieb und Optimierung aus einer Hand.</p></div></div></div></section>
 <section aria-labelledby="ai-use-cases-title" class="section ai-use-cases" id="ai-use-cases"><div class="wrap">
-<div class="section-head"><div><div class="eyebrow">Vier Bereiche. Ein Kampagnenprozess.</div><h2 id="ai-use-cases-title">KI für Ihre Kampagnen</h2></div><p>Heidewitzka setzt KI ein, um Ihre Kampagnen intelligenter weiterzuentwickeln: von der Nachfrageforschung über Steuerung und Werbemittel bis zur Auswertung tatsächlicher Ergebnisqualität.</p></div>
-<div class="grid-3"><article class="card" id="analysieren"><div class="card-pad"><span class="eyebrow ai-use-case-number">01</span><h3>Research &amp; Opportunities</h3><p>KI-gestützte Kampagnen- und Nachfrageforschung: Heidewitzka erkennt relevante Suchthemen und übersetzt sie in konkrete neue Kampagnenchancen.</p><ul><li>Neue relevante Suchbegriffe und Longtails erkennen</li><li>Keyword- und Themen-Gaps identifizieren</li><li>Veränderungen bei Suchintentionen erkennen</li><li>SERP- und Google-Ads-Entwicklungen beobachten</li><li>Fehlende oder unzureichende Landingpages identifizieren</li><li>Neue Keywords, Anzeigengruppen und Kampagnen ableiten</li></ul><a aria-label="Research &amp; Opportunities: Details ansehen" class="btn ai-use-case-link" href="/ai/research-opportunities">Details ansehen ↗</a></div></article><article class="card"><div class="card-pad"><span class="eyebrow ai-use-case-number">02</span><h3>Targeting &amp; Kampagnensteuerung</h3><p>KI unterstützt die Analyse und Steuerung laufender Kampagnen. Heidewitzka verdichtet Zielgruppen-, Standort- und Performance-Signale zu nachvollziehbaren Optimierungsvorschlägen.</p><ul><li>Zielgruppen und Audiences analysieren</li><li>Regionen und PLZ-Gebiete bewerten</li><li>Relevante Signale erkennen</li><li>Targeting gezielt verbessern</li><li>Budget- und Performance-Entscheidungen unterstützen</li><li>Optimierungspotenziale frühzeitig erkennen</li></ul><a aria-label="Targeting &amp; Kampagnensteuerung: Details ansehen" class="btn ai-use-case-link" href="/ai/targeting-kampagnensteuerung">Details ansehen ↗</a></div></article><article class="card" id="produzieren"><div class="card-pad"><span class="eyebrow ai-use-case-number">03</span><h3>Content &amp; Creatives</h3><p>KI unterstützt die Produktion und Weiterentwicklung Ihrer Werbemittel. So entstehen schneller mehr relevante Varianten, die systematisch in Ihren Kampagnen getestet werden.</p><ul><li>Anzeigentexte und Responsive Search Ads entwickeln</li><li>Social Ads und Botschaftsvarianten erstellen</li><li>Bilder und Creatives produzieren</li><li>Videos und Clips entwickeln</li><li>Passende Landingpage-Inhalte erarbeiten</li><li>Varianten für Tests und Experimente vorbereiten</li></ul><a aria-label="Content &amp; Creatives: Details ansehen" class="btn ai-use-case-link" href="/ai/content-creatives">Details ansehen ↗</a></div></article><article class="card" id="automatisieren"><div class="card-pad"><span class="eyebrow ai-use-case-number">04</span><h3>Tracking, Analyse &amp; Automation</h3><p>Heidewitzka führt Kampagnen-, Website- und Funnel-Daten zusammen. KI unterstützt die Auswertung; automatisierte Reports und Checks machen Qualität, Abweichungen und nächste Schritte sichtbar.</p><ul><li>Google-Ads- und GA4-Daten gemeinsam analysieren</li><li>Funnel-Verhalten und Leadqualität berücksichtigen</li><li>Kampagnen nach tatsächlicher Ergebnisqualität beurteilen</li><li>Reporting automatisieren</li><li>Performance- und Budget-Alerts einrichten</li><li>QA, Anomalieerkennung und Kampagnenchecks automatisieren</li></ul><a aria-label="Tracking, Analyse &amp; Automation: Details ansehen" class="btn ai-use-case-link" href="/ai/tracking-analyse-automation">Details ansehen ↗</a></div></article></div>
-</div></section>
+<div class="section-head"><div><h2 id="ai-use-cases-title">KI für Ihre Kampagnen</h2></div><p>Heidewitzka setzt KI ein, um Ihre Kampagnen intelligenter weiterzuentwickeln: von der Nachfrageforschung über Steuerung und Werbemittel bis zur Auswertung tatsächlicher Ergebnisqualität.</p></div>
+    <div class="ai-tree" role="group" aria-labelledby="ai-tree-title">
+      <div class="ai-tree-root">
+        <p id="ai-tree-title">KI im Kampagnenprozess</p>
+        <p>Vier Bereiche von der Recherche bis zur Auswertung.</p>
+      </div>
+      <ul class="ai-tree-branches" role="list">
+        <li class="ai-tree-branch" id="analysieren">
+          <div class="ai-tree-node">
+            <h3 id="ai-tree-branch-1">Research &amp; Opportunities</h3>
+            <p>KI-gestützte Kampagnen- und Nachfrageforschung: Heidewitzka erkennt relevante Suchthemen und übersetzt sie in konkrete neue Kampagnenchancen.</p>
+            <a class="ai-tree-link" aria-label="Research &amp; Opportunities: Details ansehen" href="/ai/research-opportunities">Details ansehen <span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="ai-tree-topics" role="list" aria-labelledby="ai-tree-branch-1">
+            <li>Neue relevante Suchbegriffe und Longtails erkennen</li>
+            <li>Keyword- und Themen-Gaps identifizieren</li>
+            <li>Veränderungen bei Suchintentionen erkennen</li>
+            <li>SERP- und Google-Ads-Entwicklungen beobachten</li>
+            <li>Fehlende oder unzureichende Landingpages identifizieren</li>
+            <li>Neue Keywords, Anzeigengruppen und Kampagnen ableiten</li>
+          </ul>
+        </li>
+        <li class="ai-tree-branch">
+          <div class="ai-tree-node">
+            <h3 id="ai-tree-branch-2">Targeting &amp; Kampagnensteuerung</h3>
+            <p>KI unterstützt die Analyse und Steuerung laufender Kampagnen. Heidewitzka verdichtet Zielgruppen-, Standort- und Performance-Signale zu nachvollziehbaren Optimierungsvorschlägen.</p>
+            <a class="ai-tree-link" aria-label="Targeting &amp; Kampagnensteuerung: Details ansehen" href="/ai/targeting-kampagnensteuerung">Details ansehen <span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="ai-tree-topics" role="list" aria-labelledby="ai-tree-branch-2">
+            <li>Zielgruppen und Audiences analysieren</li>
+            <li>Regionen und PLZ-Gebiete bewerten</li>
+            <li>Relevante Signale erkennen</li>
+            <li>Targeting gezielt verbessern</li>
+            <li>Budget- und Performance-Entscheidungen unterstützen</li>
+            <li>Optimierungspotenziale frühzeitig erkennen</li>
+          </ul>
+        </li>
+        <li class="ai-tree-branch" id="produzieren">
+          <div class="ai-tree-node">
+            <h3 id="ai-tree-branch-3">Content &amp; Creatives</h3>
+            <p>KI unterstützt die Produktion und Weiterentwicklung Ihrer Werbemittel. So entstehen schneller mehr relevante Varianten, die systematisch in Ihren Kampagnen getestet werden.</p>
+            <a class="ai-tree-link" aria-label="Content &amp; Creatives: Details ansehen" href="/ai/content-creatives">Details ansehen <span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="ai-tree-topics" role="list" aria-labelledby="ai-tree-branch-3">
+            <li>Anzeigentexte und Responsive Search Ads entwickeln</li>
+            <li>Social Ads und Botschaftsvarianten erstellen</li>
+            <li>Bilder und Creatives produzieren</li>
+            <li>Videos und Clips entwickeln</li>
+            <li>Passende Landingpage-Inhalte erarbeiten</li>
+            <li>Varianten für Tests und Experimente vorbereiten</li>
+          </ul>
+        </li>
+        <li class="ai-tree-branch" id="automatisieren">
+          <div class="ai-tree-node">
+            <h3 id="ai-tree-branch-4">Tracking, Analyse &amp; Automation</h3>
+            <p>Heidewitzka führt Kampagnen-, Website- und Funnel-Daten zusammen. KI unterstützt die Auswertung; automatisierte Reports und Checks machen Qualität, Abweichungen und nächste Schritte sichtbar.</p>
+            <a class="ai-tree-link" aria-label="Tracking, Analyse &amp; Automation: Details ansehen" href="/ai/tracking-analyse-automation">Details ansehen <span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="ai-tree-topics" role="list" aria-labelledby="ai-tree-branch-4">
+            <li>Google-Ads- und GA4-Daten gemeinsam analysieren</li>
+            <li>Funnel-Verhalten und Leadqualität berücksichtigen</li>
+            <li>Kampagnen nach tatsächlicher Ergebnisqualität beurteilen</li>
+            <li>Reporting automatisieren</li>
+            <li>Performance- und Budget-Alerts einrichten</li>
+            <li>QA, Anomalieerkennung und Kampagnenchecks automatisieren</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
 <section class="section" id="plattform-ki"><div class="wrap"><div class="section-head"><div><div class="eyebrow">KI in den Werbeplattformen</div><h2>Die KI Ihrer Werbeplattformen. Gezielt für Sie eingesetzt.</h2></div><p>Heidewitzka verfolgt neue KI-Funktionen von Google, Meta, Microsoft, LinkedIn und Pinterest, prüft ihren Nutzen und integriert passende Optionen in Ihre Kampagnen – von der Einrichtung bis zur Auswertung.</p></div><div class="keyword-row"><span>Google AI Max</span><span>Meta Advantage+</span><span>Microsoft Performance Max</span><span>LinkedIn Accelerate</span><span>Pinterest Performance+</span></div><p class="lead" style="font-size:20px;margin-top:28px">Welche Funktion zum Einsatz kommt, entscheiden Kampagnenziel, Datenqualität und Verfügbarkeit im jeweiligen Werbekonto.</p><a class="btn" href="/ai/plattform-ki">Plattform-KI im Kampagnenmanagement ↗</a></div></section>
 <section class="section product-section" id="marketing-systeme"><div class="wrap"><span aria-hidden="true" id="agentic"></span>
 <div class="section-head"><div><div class="eyebrow">Marketing-Systeme von Heidewitzka</div><h2>Drei Aufgaben. Passende Workflows.</h2></div><p>Individuell eingerichtete KI-Workflows für Kampagnenkontrolle, relevante Landingpages und neue Werbeideen. Jedes System unterstützt eine konkrete Aufgabe im Kampagnenprozess.</p></div>
