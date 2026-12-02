@@ -122,15 +122,6 @@
     if (/^\/(intern|api)(\/|$)/.test(path)) return;
     const header = document.querySelector('.nav-wrap');
     if (!header || document.querySelector('.hw-page-tools')) return;
-    const menu = header.querySelector('.nav-links');
-    const aiLink = menu?.querySelector('a[href="/ai.html"], a[href="/ai"]');
-    if (aiLink && !menu.querySelector('a[href="/search"]')) {
-      const searchLink = document.createElement('a');
-      searchLink.href = '/search';
-      searchLink.textContent = 'Suche & KI';
-      if (path === '/search') searchLink.setAttribute('aria-current', 'page');
-      aiLink.before(searchLink);
-    }
     if (['/', '/index', '/startseite-test'].includes(path)) return;
     const heading = document.querySelector('main h1, h1');
     const labels = {'/kampagnen':'Kampagnenmanagement','/ai':'KI im Marketing','/search':'Suche & KI','/blog':'Blog','/shop':'Leistungen & Preise','/kampagnen/google-ads':'Google Ads','/kampagnen/microsoft-ads':'Microsoft Ads','/kampagnen/chatgpt-ads':'ChatGPT Ads','/kampagnen/meta-ads':'Meta Ads','/kampagnen/netflix-ads':'Netflix Ads','/kampagnen/linkedin':'LinkedIn','/kampagnen/pinterest':'Pinterest','/kampagnen/display':'Display'};

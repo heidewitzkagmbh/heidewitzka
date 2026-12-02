@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ordner statt Framework: KI-Workflows mit ICM | Heidewitzka</title>
+  <title>Steuerung von KI Workflows durch Ordnerstruktur: Interpretable Context Methodology nach Jake Van Clief | Heidewitzka</title>
   <meta name="description" content="Wie die Interpretable Context Methodology KI-Workflows mit Ordnern, Markdown und menschlichen Prüfpunkten steuert. Mit Google-Ads-Reporting als Beispiel.">
   <link rel="canonical" href="https://www.heidewitzka.io/blog/ordner-statt-framework">
   <link rel="stylesheet" href="/styles.css">
@@ -13,19 +13,22 @@
   <link rel="stylesheet" href="/analytics-consent.css">
   <script defer src="/analytics-consent.js"></script>
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Ordner statt Framework: Wie eine Ordnerstruktur KI-Workflows steuert">
+  <meta property="og:title" content="Steuerung von KI Workflows durch Ordnerstruktur: Interpretable Context Methodology nach Jake Van Clief">
   <meta property="og:description" content="Wie die Interpretable Context Methodology KI-Workflows mit Ordnern, Markdown und menschlichen Prüfpunkten steuert. Mit Google-Ads-Reporting als Beispiel.">
   <meta property="og:url" content="https://www.heidewitzka.io/blog/ordner-statt-framework">
   <meta property="og:image" content="https://www.heidewitzka.io/assets/blog-ordner-statt-framework.jpg">
   <meta property="og:image:alt" content="Schwarz-Weiß-Porträt einer Person mit einer Mappe in der Form eines Computer-Ordners">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Ordner statt Framework: Wie eine Ordnerstruktur KI-Workflows steuert", "description": "Wie die Interpretable Context Methodology KI-Workflows mit Ordnern, Markdown und menschlichen Prüfpunkten steuert. Mit Google-Ads-Reporting als Beispiel.", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "Heidewitzka"}, "image": "https://www.heidewitzka.io/assets/blog-ordner-statt-framework.jpg", "mainEntityOfPage": "https://www.heidewitzka.io/blog/ordner-statt-framework"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Steuerung von KI Workflows durch Ordnerstruktur: Interpretable Context Methodology nach Jake Van Clief", "description": "Wie die Interpretable Context Methodology KI-Workflows mit Ordnern, Markdown und menschlichen Prüfpunkten steuert. Mit Google-Ads-Reporting als Beispiel.", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "Heidewitzka"}, "image": "https://www.heidewitzka.io/assets/blog-ordner-statt-framework.jpg", "mainEntityOfPage": "https://www.heidewitzka.io/blog/ordner-statt-framework"}</script>
   <style>
     .icm-article .blog-header h1{overflow-wrap:break-word;hyphens:auto}
     .icm-article .icm-list{max-width:76ch;padding-inline-start:24px;font-size:clamp(17px,1.8vw,20px);line-height:1.55}
     .icm-article .icm-list li+li{margin-top:12px}
     .icm-article .icm-code{max-width:76ch;padding:clamp(16px,3vw,28px);border:1px solid var(--line);border-radius:16px;background:#f4f5f7;overflow-x:auto;font-size:clamp(13px,1.5vw,16px);line-height:1.55}
-    .icm-article .icm-note{border-left:3px solid #111;padding-left:18px}
+    .icm-article .icm-figure{margin:clamp(24px,4vw,48px) 0}
+    .icm-article .icm-figure img{display:block;width:100%;height:auto}
+    .icm-article .icm-figure figcaption{margin-top:12px;color:#555}
+    .icm-article .blog-body h2{margin-top:clamp(38px,6vw,72px)}
   </style>
 </head>
 <body class="hw-refined hw-blog">
@@ -44,83 +47,110 @@
 <article class="blog-article icm-article">
   <header class="blog-header">
     <div class="wrap blog-narrow">
-      <h1>Ordner statt Framework: Wie eine Ordnerstruktur KI-Workflows steuert</h1>
-      <p class="blog-deck">Die Interpretable Context Methodology organisiert wiederkehrende KI-Aufgaben mit Ordnern und Markdown-Dateien. Ein Google-Ads-Monatsbericht zeigt, wie das im Agenturalltag aussehen kann.</p>
-      <div class="blog-meta">Heidewitzka · <time datetime="2026-12-01">1. Dezember 2026</time> · ca. 5 Min. Lesezeit</div>
+      <h1>Steuerung von KI Workflows durch Ordnerstruktur: Interpretable Context Methodology nach Jake Van Clief</h1>
+      <p class="blog-meta">Dec 1, 2026 · @Tim</p>
     </div>
   </header>
-  <figure class="wrap blog-narrow blog-cover">
-    <img src="/assets/blog-ordner-statt-framework.jpg" width="1200" height="800" alt="Schwarz-Weiß-Porträt einer Person mit einer Mappe in der Form eines Computer-Ordners" fetchpriority="high" decoding="async">
-  </figure>
-  <section class="blog-body">
+  <div class="blog-body">
     <div class="wrap blog-narrow">
-      <p class="blog-intro">Jeden Monat soll die KI einen Google-Ads-Bericht schreiben. Im Chat stehen das Briefing, die KPI-Definitionen, zwei CSV-Exporte und die Rückfragen aus dem letzten Durchlauf. Wenn ein Fehler im Bericht auftaucht, ist schwer zu erkennen, ob er beim Einlesen der Daten, bei der Analyse oder beim Schreiben entstanden ist.</p>
-      <p class="icm-note"><strong>Die Kernaussage.</strong> Für einen wiederkehrenden Ablauf mit klarer Reihenfolge können Ordner und Markdown-Dateien die Arbeit steuern. Jeder Schritt bekommt eigene Anweisungen. Zwischenergebnisse liegen als Dateien vor und lassen sich vor der Übergabe prüfen.</p>
-      <p>Jake Van Clief und David McDermott beschreiben diesen Ansatz in ihrer <em>Interpretable Context Methodology</em>, kurz ICM. Ein KI-Agent arbeitet sich durch nummerierte Ordner. Das Verfahren ist vor allem für Aufgaben gedacht, die regelmäßig in derselben Reihenfolge ablaufen und bei denen ein Mensch die Ergebnisse beurteilt. <a href="https://arxiv.org/abs/2603.16021">Preprint von Van Clief und McDermott</a></p>
-
-      <h2>1. Der Ordner gibt die Reihenfolge vor</h2>
-      <p>Jeder Arbeitsschritt bekommt einen nummerierten Ordner. In seiner <code>CONTEXT.md</code> steht, welche Dateien der Agent einliest, was er damit tut und wo er das Ergebnis ablegt. Ein Ordner <code>references/</code> enthält bei Bedarf feste Vorlagen für den jeweiligen Schritt. In <code>output/</code> landet das Ergebnis, mit dem der nächste Schritt weiterarbeitet.</p>
-      <p>Die <code>CONTEXT.md</code> auf oberster Ebene dient als Wegweiser. Übergreifende Regeln wie die Markenstimme oder KPI-Definitionen liegen in <code>_config/</code>. Wer einen Schritt ändern möchte, kann seine Anleitung bearbeiten und die Änderung beim nächsten Durchlauf prüfen.</p>
-
-      <h2>2. Die KI liest den Kontext, den der Schritt braucht</h2>
-      <p>ICM unterscheidet fünf Schichten. Die ersten drei erklären dem Agenten, wo er sich befindet, welcher Schritt zuständig ist und wie er die Aufgabe bearbeitet. Die letzten beiden trennen dauerhafte Regeln vom Material des aktuellen Durchlaufs.</p>
-      <div class="article-table-wrap" role="region" aria-label="Die fünf Kontextschichten von ICM" tabindex="0">
-        <table>
-          <thead><tr><th scope="col">Schicht</th><th scope="col">Aufgabe im Workflow</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">0 · Orientierung</th><td>Benennen, in welchem Arbeitsbereich der Agent ist und wo die wichtigsten Dateien liegen.</td></tr>
-            <tr><th scope="row">1 · Zuordnung</th><td>Festlegen, welcher Schritt für die gewünschte Aufgabe zuständig ist.</td></tr>
-            <tr><th scope="row">2 · Anleitung</th><td>Eingaben, Vorgehen und Ausgabe des aktuellen Schritts beschreiben.</td></tr>
-            <tr><th scope="row">3 · Referenzen</th><td>Stabile Vorgaben wie Tonalität, KPI-Definitionen und Berichtsvorlagen bereitstellen.</td></tr>
-            <tr><th scope="row">4 · Arbeitsmaterial</th><td>Daten und Zwischenergebnisse des aktuellen Durchlaufs bearbeiten.</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>Im Monatsreport bleiben etwa die Definition eines qualifizierten Leads und die Berichtsvorlage stabil. Der aktuelle CSV-Export und die Notizen zur Analyse wechseln jeden Monat. Durch die Trennung kann die KI die Regeln als Vorgabe anwenden und die Monatsdaten als Arbeitsmaterial behandeln.</p>
-
-      <h2>3. Menschen prüfen die Übergaben</h2>
-      <p>Die Prüfung findet dort statt, wo eine Entscheidung ansteht. Beim Monatsbericht lohnt sich ein Blick auf Daten und Zielsetzung am Anfang. Vor der Weitergabe an den Kunden prüfen Sie, ob der fertige Text die Zahlen korrekt wiedergibt und ob sich die Empfehlungen daraus ableiten lassen.</p>
-      <p>Die Autoren berichten, dass 30 von 33 befragten Anwendern ein ähnliches Muster beobachteten. Sie griffen vor allem am Anfang und am Ende ein. Die Angaben stammen aus einer kleinen Anwendergruppe. Für den eigenen Ablauf ergibt sich daraus eine prüfbare Frage. An welchen Übergaben lohnt sich die meiste Aufmerksamkeit? <a href="https://arxiv.org/html/2603.16021v2">Beobachtungen und Grenzen der Untersuchung</a></p>
-
-      <h2>Ein Google-Ads-Report als Ordnerstruktur</h2>
-      <p>Beginnen Sie mit einem Ablauf, den Ihr Team bereits kennt. Für einen Monatsbericht reichen als erster Entwurf drei Schritte.</p>
-      <pre class="icm-code" aria-label="Beispiel für die Ordnerstruktur eines Google-Ads-Reports" tabindex="0"><code>google-ads-report/
-  CONTEXT.md
-  _config/
-    tonalitaet.md
-    kpi-definitionen.md
-  01_daten/
-    CONTEXT.md
-    output/
-  02_analyse/
-    CONTEXT.md
-    output/
-  03_bericht/
-    CONTEXT.md
-    references/
-      berichtsaufbau.md
-    output/</code></pre>
+      <h2>Die Kernaussage vorab</h2>
+      <p><strong>Für wiederkehrende KI-Aufgaben brauchen Sie kein kompliziertes Multi-Agenten-Framework. Eine durchdachte Ordnerstruktur mit klaren Textdateien reicht – sie </strong><strong><em>ist</em></strong><strong> die Architektur.</strong></p>
+      <p>Das ist die These eines Papers von Jake Van Clief und David McDermott (Eduba / University of Edinburgh) aus dem Jahr 2026. Die Autoren nennen ihren Ansatz <em>Interpretable Context Methodology</em>, kurz ICM. Drei Gründe tragen die These:<br></p>
       <ol class="icm-list">
-        <li><strong>Daten prüfen.</strong> Stimmen Zeitraum, Conversion-Definitionen und Vollständigkeit des Exports? Auffälligkeiten und offene Datenfragen landen in einer Datei.</li>
-        <li><strong>Entwicklung analysieren.</strong> Der Agent liest die geprüften Daten und ordnet ein, welche Veränderungen sich aus dem Material ableiten lassen. Annahmen bleiben als solche erkennbar.</li>
-        <li><strong>Bericht schreiben und freigeben.</strong> Die KI übernimmt geprüfte Befunde in die Berichtsvorlage. Vor der Weitergabe prüfen Sie Zahlen, Aussagen und nächste Schritte.</li>
+        <li><strong>Der Ordner ist der Ablauf.</strong> Nummerierte Unterordner legen die Reihenfolge der Arbeitsschritte fest. Jeder Schritt hat eine kurze Anleitung als Textdatei.</li>
+        <li><strong>Die KI liest nur, was sie gerade braucht.</strong> Kontext wird in fünf Schichten geladen statt als riesiger Prompt. Das spart Tokens und verbessert die Ergebnisse.</li>
+        <li><strong>Der Mensch bleibt am Steuer.</strong> Jedes Zwischenergebnis liegt als Datei vor. Sie können es lesen, korrigieren und erst dann den nächsten Schritt starten.<br></li>
       </ol>
-      <p>Wenn Sie jeden Monat dieselbe Aussage nachbessern, prüfen Sie zuerst die Anleitung oder KPI-Definition. Eine Korrektur dort wirkt beim nächsten Durchlauf weiter. Änderungen an Anleitungen und Vorlagen lassen sich mit Git versionieren.</p>
-
-      <h2>Wo der Ordner an Grenzen stößt</h2>
-      <p>Die Autoren berichten vor allem aus der Content-Produktion. Ihre Fallbeispiele nutzten Modelle der Claude-Familie. Ein kontrollierter Vergleich mit einem einzigen großen Prompt fehlt. Ob der Ansatz in Ihrem Team Zeit spart oder Ergebnisse verbessert, können Sie an einem bestehenden Workflow prüfen.</p>
-      <p>Wenn viele Nutzer gleichzeitig arbeiten, automatische Verzweigungen nötig sind oder Fehler ohne manuelles Eingreifen behandelt werden sollen, braucht der Ablauf zusätzliche Technik. Für einen regelmäßig erstellten Bericht mit festen Prüfpunkten können die Ordner schon ausreichen, um die Arbeitsteilung sichtbar und leicht änderbar zu machen.</p>
-
-      <h2>Der erste Schritt für Ihr Team</h2>
-      <p>Wählen Sie eine Aufgabe, die Sie ohnehin wiederholen. Schreiben Sie für jeden Schritt drei Dinge auf: Eingaben, Vorgehen und Ergebnis. Starten Sie mit einer kleinen Version und vergleichen Sie nach dem ersten Durchlauf, wo Sie eingreifen mussten und welche Übergaben klarer geworden sind.</p>
-
-      <div class="article-related">
-        <h2>Weiterlesen</h2>
-        <a href="/ai/tracking-analyse-automation">KI für Kampagnenanalyse, Reporting und Automatisierung <span aria-hidden="true">↗</span></a>
-        <a href="/ai">Wie Heidewitzka KI im Marketing einsetzt <span aria-hidden="true">↗</span></a>
-      </div>
+      <p>Im Folgenden erklären wir jeden der drei Punkte – mit Grafiken, Grenzen des Ansatzes und einer Anleitung für den eigenen Start.</p>
+      <h2>Das Problem: Warum KI-Workflows oft hängen bleiben</h2>
+      <p>Wer KI regelmäßig für mehrstufige Aufgaben nutzt, landet meist bei einer von zwei Lösungen. Beide haben Schwächen.</p>
+      <p><strong>Variante A: der Mega-Prompt.</strong> Alles kommt in ein einziges Gespräch – Briefing, Tonalität, Beispiele, Vorarbeiten. Laut Paper kommen so schnell 30.000 bis 50.000 Tokens zusammen. Das Problem: Sprachmodelle übersehen Informationen, die mitten in langen Texten stehen. Die Forschung nennt das „Lost in the Middle“. Mehr Kontext heißt also nicht automatisch bessere Ergebnisse.</p>
+      <p><strong>Variante B: das Agenten-Framework.</strong> Mehrere KI-Agenten werden per Code verkettet. Das funktioniert, ist aber schwerfällig. Wer einen Schritt tauschen oder einen Prompt anpassen will, muss Code ändern und neu ausrollen. Und was zwischen den Agenten passiert, sieht meist niemand.</p>
+      <p>Das Paper schlägt einen dritten Weg vor: Ein einzelner KI-Agent arbeitet sich durch eine Ordnerstruktur. Das Dateisystem übernimmt Reihenfolge, Kontext und Zwischenstände. Das gilt für Abläufe, die Schritt für Schritt laufen und bei denen ein Mensch zwischendurch prüft.</p>
+      <h2>Grund 1: Der Ordner ist der Ablauf</h2>
+      <p><strong>Jeder Arbeitsschritt bekommt einen eigenen, nummerierten Ordner. Die Nummer bestimmt die Reihenfolge – mehr „Programmierung“ braucht es nicht.</strong></p>
+      <figure class="icm-figure">
+        <img src="/assets/blog-ordner-statt-framework-grafik-1.png" width="1344" height="544" alt="Aufbau eines ICM-Arbeitsbereichs · 3 Schritte, gemeinsame Vorgaben" loading="lazy" decoding="async">
+        <figcaption>Aufbau eines ICM-Arbeitsbereichs · 3 Schritte, gemeinsame Vorgaben</figcaption>
+      </figure>
+      <p>In jedem Schritt-Ordner liegen immer dieselben Bausteine:</p>
+      <ul class="icm-list">
+        <li><strong>CONTEXT.md</strong> – die Anleitung für diesen Schritt. Das Paper nennt sie einen „Vertrag“ mit drei Teilen: <em>Eingaben</em> (welche Dateien lesen), <em>Vorgehen</em> (was tun) und <em>Ausgaben</em> (was wohin schreiben).</li>
+        <li><strong>references/</strong> – feste Vorlagen nur für diesen Schritt, etwa ein Gliederungsschema.</li>
+        <li><strong>output/</strong> – das Ergebnis. Es ist gleichzeitig die Übergabe an den nächsten Schritt.</li>
+      </ul>
+      <p>Dazu kommt ein gemeinsamer Ordner <strong>_config/</strong> für Vorgaben, die überall gelten – zum Beispiel Ihre Markenstimme. Auch auf oberster Ebene liegt eine CONTEXT.md. Sie sagt der KI, wo sie ist und welcher Schritt für welche Aufgabe zuständig ist.</p>
+      <p>Der Vorteil: Einen Schritt einfügen heißt einen Ordner anlegen. Einen Prompt ändern heißt eine Textdatei bearbeiten. Das kann jeder im Team – ohne Entwickler. Das Prinzip ist alt und bewährt: „Ein Programm, eine Aufgabe“ stammt aus der Unix-Welt der 1970er-Jahre.</p>
+      <h2>Grund 2: Die KI liest nur, was sie gerade braucht</h2>
+      <p><strong>ICM ordnet den Kontext in fünf Schichten. Pro Schritt kommen so 2.000 bis 8.000 Tokens zusammen – statt 30.000 bis 50.000 im Mega-Prompt.</strong></p>
+      <figure class="icm-figure">
+        <img src="/assets/blog-ordner-statt-framework-grafik-2.png" width="1344" height="720" alt="Fünf Kontext-Schichten nach ICM · Schicht 0 bis 4" loading="lazy" decoding="async">
+        <figcaption>Fünf Kontext-Schichten nach ICM · Schicht 0 bis 4</figcaption>
+      </figure>
+      <p>Die ersten drei Schichten sind klein. Sie sagen der KI, wo sie ist, welcher Schritt dran ist und was dort zu tun ist. Laut Paper machen sie zusammen nur rund 1.300 bis 1.600 Tokens aus.</p>
+      <p>Entscheidend ist die Trennung von Schicht 3 und 4:</p>
+      <ul class="icm-list">
+        <li><strong>Schicht 3, die „Fabrik“:</strong> Material, das das Verhalten der KI steuert. Etwa Ihre Tonalität oder Ihr Designsystem. Die KI soll es befolgen, nicht verändern.</li>
+        <li><strong>Schicht 4, das „Produkt“:</strong> Material, das bearbeitet wird. Etwa der Rohtext aus dem vorigen Schritt.</li>
+      </ul>
+      <p>Liegen beide getrennt, verwechselt die KI nicht Regel und Rohstoff. Ein Leitsatz des Papers bringt es auf den Punkt: Richten Sie die Fabrik einmal ein – und lassen Sie sie dann immer wieder laufen.</p>
+      <p>Warum das wirkt: Je weniger irrelevanter Text im Kontext steht, desto weniger kann untergehen. Das Paper beugt dem Problem vor, statt es später durch Zusammenfassungen zu reparieren. Nebeneffekt: Auch Werkzeuge und Schnittstellen werden nur dort geladen, wo ein Schritt sie wirklich braucht.</p>
+      <h2>Grund 3: Der Mensch bleibt am Steuer</h2>
+      <p><strong>Jedes Zwischenergebnis ist eine normale Datei. Sie können es lesen und korrigieren, bevor der nächste Schritt startet.</strong></p>
+      <figure class="icm-figure">
+        <img src="/assets/blog-ordner-statt-framework-grafik-3.png" width="1344" height="618" alt="Prüfpunkte zwischen den Schritten · U-förmiges Korrekturmuster" loading="lazy" decoding="async">
+        <figcaption>Prüfpunkte zwischen den Schritten · U-förmiges Korrekturmuster</figcaption>
+      </figure>
+      <p>Bei Agenten-Frameworks bleibt oft unsichtbar, was zwischen den Schritten passiert. Bei ICM liegt alles als Markdown- oder JSON-Datei im output/-Ordner. Das schafft Vertrauen, weil Sie jederzeit nachvollziehen können, wie ein Ergebnis entstanden ist.</p>
+      <p>Interessant ist, <em>wo</em> Menschen eingreifen. 30 von 33 befragten Anwendern berichten das gleiche Muster:</p>
+      <ul class="icm-list">
+        <li><strong>Am Anfang viel:</strong> Im ersten Schritt wird die Richtung festgelegt. Hier lohnt sich jede Minute.</li>
+        <li><strong>In der Mitte wenig:</strong> Ist die Richtung klar, laufen die mittleren Schritte meist sauber durch.</li>
+        <li><strong>Am Ende wieder viel:</strong> Zum Schluss wird geprüft, ob alles zusammenpasst.</li>
+      </ul>
+      <p>Daraus folgt ein praktischer Tipp: Setzen Sie Ihre Prüfpunkte genau dort. Und wenn Sie immer wieder dieselbe Stelle korrigieren, liegt der Fehler nicht im Ergebnis, sondern in der Anleitung. Passen Sie dann die CONTEXT.md oder die Referenzdatei an – so lernt der Arbeitsbereich mit jedem Durchlauf dazu.</p>
+      <h2>Wo der Ansatz an Grenzen stößt</h2>
+      <p>Die Autoren sind selbst vorsichtig – und das sollten Sie auch sein. Die wichtigsten Einschränkungen:</p>
+      <ul class="icm-list">
+        <li><strong>Dünne Datenbasis.</strong> Die Erfahrungen stammen aus einer kleinen, selbst gewählten Community (52 Mitglieder) und informellen Gesprächen. Einen kontrollierten Vergleich mit dem Mega-Prompt gibt es nicht.</li>
+        <li><strong>Nur ein Modellanbieter getestet.</strong> Gearbeitet wurde mit Claude Opus 4.6 und Sonnet 4.6. Ob es mit anderen Modellen genauso gut klappt, ist offen.</li>
+        <li><strong>Nicht für alles geeignet.</strong> Echtzeit-Zusammenarbeit mehrerer Agenten, viele gleichzeitige Nutzer oder komplexe automatische Verzweigungen kann ein Ordner nicht abbilden. Auch automatische Wiederholung bei Fehlern fehlt – hier sind Frameworks stärker.</li>
+        <li><strong>Schwerpunkt Content.</strong> Die meisten Anwendungen kommen aus der Content-Produktion, etwa Videos oder Kursfolien.</li>
+      </ul>
+      <p>Unsere Einschätzung: ICM ist kein wissenschaftlich bewiesenes Verfahren, sondern ein gut begründetes Arbeitsmuster. Es lohnt sich für wiederkehrende Abläufe, bei denen Sie die Qualität ohnehin prüfen.</p>
+      <h2>So starten Sie: ein Beispiel aus dem Agenturalltag</h2>
+      <p>Nehmen wir einen Ablauf, den jede Performance-Agentur kennt: den monatlichen Google-Ads-Kundenbericht. So könnte der Arbeitsbereich aussehen:</p>
+      <pre class="icm-code"><code>google-ads-report/
+├── CONTEXT.md            ← Wegweiser: welcher Schritt wofür
+├── _config/
+│   ├── tonalitaet.md     ← wie wir mit Kunden sprechen
+│   └── kpi-definitionen.md
+├── 01_daten/
+│   ├── CONTEXT.md        ← Export prüfen, Auffälligkeiten notieren
+│   └── output/
+├── 02_analyse/
+│   ├── CONTEXT.md        ← Ursachen und Empfehlungen ableiten
+│   └── output/
+└── 03_bericht/
+    ├── CONTEXT.md        ← Kundenbericht schreiben
+    ├── references/
+    │   └── berichtsaufbau.md
+    └── output/</code></pre>
+      <p>In fünf Schritten zum eigenen Arbeitsbereich:</p>
+      <ol class="icm-list">
+        <li><strong>Ablauf zerlegen.</strong> Schreiben Sie die Schritte auf, die Sie heute ohnehin machen. Jeder Schritt mit einem klaren Ergebnis wird ein Ordner.</li>
+        <li><strong>Pro Schritt eine CONTEXT.md schreiben.</strong> Drei Abschnitte: Was lese ich ein? Was tue ich? Was schreibe ich wohin?</li>
+        <li><strong>Dauerhaftes Wissen auslagern.</strong> Tonalität, Definitionen, Vorlagen gehören in <code>_config/</code> oder <code>references/</code> – nicht in den Arbeitsordner.</li>
+        <li><strong>Prüfpunkte setzen.</strong> Mindestens nach dem ersten und vor dem letzten Schritt schauen Sie selbst drauf.</li>
+        <li><strong>Aus Korrekturen lernen.</strong> Korrigieren Sie immer wieder dasselbe, ändern Sie die Anleitung statt das Ergebnis. So wird der Ablauf mit jedem Durchlauf besser.</li>
+      </ol>
+      <p>Zwei Tipps aus dem Paper: Versionieren Sie den Ordner mit Git, damit jeder Stand nachvollziehbar bleibt. Und kopieren Sie einen funktionierenden Arbeitsbereich für neue Aufgaben, statt bei null anzufangen. Werkzeuge wie Claude Code können so einen Ordner direkt lesen und abarbeiten.</p>
+      <h2>Fazit</h2>
+      <p>ICM überträgt ein altes Prinzip der Softwareentwicklung auf die Arbeit mit KI: Zerlege eine Aufgabe in kleine Schritte, gib jedem Schritt nur das Nötige mit und mach die Übergaben sichtbar. Statt Code brauchen Sie dafür nur Ordner und Textdateien. Das macht den Ansatz auch für Teams ohne Entwickler zugänglich – laut Paper haben drei Community-Mitglieder ohne Programmierkenntnisse damit zehnminütige Animationsvideos produziert.</p>
+      <p>Wer KI heute vor allem über lange Chats nutzt, findet hier einen einfachen nächsten Schritt: Bauen Sie einen wiederkehrenden Ablauf als Ordner nach und vergleichen Sie die Ergebnisse.</p>
+      <p><strong>Quelle:</strong> Jake Van Clief, David McDermott: <a href="https://arxiv.org/html/2603.16021v2">Interpretable Context Methodology: Folder Structure as Agent Architecture</a>, arXiv 2603.16021, 2026. Das Protokoll ist Open Source (MIT-Lizenz).</p>
     </div>
-  </section>
+  </div>
 </article>
 </main><aside class="preferred-source-strip" aria-label="Heidewitzka bei Google folgen"><div class="wrap preferred-source-row"><p>Heidewitzka-Insights öfter bei Google entdecken.</p><a class="preferred-source-badge" href="https://www.google.com/preferences/source?q=www.heidewitzka.io" target="_blank" rel="noopener noreferrer" aria-label="Heidewitzka bei Google als bevorzugte Quelle hinzufügen (öffnet einen neuen Tab)">
 <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M21.6 12.23c0-.71-.06-1.39-.18-2.05H12v3.88h5.38a4.6 4.6 0 0 1-1.99 3.02v2.51h3.23c1.89-1.74 2.98-4.31 2.98-7.36z"/><path fill="#34A853" d="M12 22c2.7 0 4.96-.9 6.62-2.41l-3.23-2.51c-.9.6-2.05.96-3.39.96-2.6 0-4.81-1.76-5.6-4.12H3.06v2.59A10 10 0 0 0 12 22z"/><path fill="#FBBC05" d="M6.4 13.92a6 6 0 0 1 0-3.84V7.49H3.06a10 10 0 0 0 0 9.02l3.34-2.59z"/><path fill="#EA4335" d="M12 5.96c1.47 0 2.79.5 3.82 1.49l2.87-2.87A9.6 9.6 0 0 0 12 2a10 10 0 0 0-8.94 5.49l3.34 2.59C7.19 7.72 9.4 5.96 12 5.96z"/></svg>
