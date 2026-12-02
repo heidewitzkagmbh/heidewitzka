@@ -124,11 +124,19 @@
     if (!header || document.querySelector('.hw-page-tools')) return;
     if (['/', '/index', '/startseite-test'].includes(path)) return;
     const heading = document.querySelector('main h1, h1');
-    const labels = {'/kampagnen':'Kampagnenmanagement','/ai':'KI im Marketing','/search':'Suche & KI','/blog':'Blog','/shop':'Leistungen & Preise','/kampagnen/google-ads':'Google Ads','/kampagnen/microsoft-ads':'Microsoft Ads','/kampagnen/chatgpt-ads':'ChatGPT Ads','/kampagnen/meta-ads':'Meta Ads','/kampagnen/netflix-ads':'Netflix Ads','/kampagnen/linkedin':'LinkedIn','/kampagnen/pinterest':'Pinterest','/kampagnen/tiktok-ads':'TikTok Ads','/kampagnen/display':'Display'};
+    const labels = {'/kampagnen':'Kampagnenmanagement','/ai':'KI im Marketing','/search':'Suche & KI','/blog':'Blog','/shop':'Leistungen & Preise','/kampagnen/google-ads':'Google Ads','/kampagnen/google-ads/werbemittel':'Werbemittel','/kampagnen/microsoft-ads':'Microsoft Ads','/kampagnen/chatgpt-ads':'ChatGPT Ads','/kampagnen/meta-ads':'Meta Ads','/kampagnen/netflix-ads':'Netflix Ads','/kampagnen/linkedin':'LinkedIn','/kampagnen/pinterest':'Pinterest','/kampagnen/tiktok-ads':'TikTok Ads','/kampagnen/display':'Display'};
     const title = labels[path] || heading?.textContent.trim() || document.title.split('|')[0].trim();
     const items = [{name:'Startseite',path:'/'}];
     const parent = ['/kampagnen', '/ai', '/blog', '/shop'].find(section => path.startsWith(section + '/'));
-    if (parent && parent !== path) items.push({name:labels[parent],path:parent});
+    if (parent && parent !== path) {
+      const segments = path.slice(parent.length + 1).split('/');
+      let ancestor = parent;
+      items.push({name:labels[parent],path:parent});
+      for (const segment of segments.slice(0, -1)) {
+        ancestor += '/' + segment;
+        if (labels[ancestor]) items.push({name:labels[ancestor],path:ancestor});
+      }
+    }
     items.push({name:title,path});
     const bar = document.createElement('div');
     bar.className = 'hw-page-tools';

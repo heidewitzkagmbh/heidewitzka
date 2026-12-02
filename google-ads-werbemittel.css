@@ -1,0 +1,28 @@
+.hw-refined .google-formats { background: #f6f6f2; font-family: Inter, system-ui, -apple-system, sans-serif; }
+.google-formats .page-hero { padding-bottom: 32px; }
+.hw-refined .google-formats .page-hero h1 { font-size: clamp(40px, 6vw, 88px); text-wrap: balance; overflow-wrap: anywhere; }
+.google-formats .page-hero .lead { max-width: 760px; }
+.google-formats .format-jumps { display: block; height: auto; padding: 12px 0 36px; }
+.format-jumps ul { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 0; }
+.format-jumps a { display: block; padding: 10px 16px; border: 1px solid #d5dad4; border-radius: 999px; background: #fff; font-weight: 650; }
+.format-jumps a:hover, .format-jumps a:focus-visible { background: #4aefb0; }
+.google-formats .ad-formats { scroll-margin-top: 105px; }
+.google-formats .ad-format-art { aspect-ratio: 16 / 10; }
+.google-formats .ad-format-art .blue { fill: #1a56b0; }
+.google-formats .ad-format-art .dark { fill: #171717; }
+.google-formats .format-transition { padding: clamp(24px, 4vw, 44px); border-left: 4px solid #4aefb0; background: #fff; margin-block: 0 32px; }
+.format-transition h3 { font-size: clamp(22px, 3vw, 34px); max-width: 900px; margin: 0 0 12px; }
+.format-transition p, .format-next-box p { max-width: 76ch; color: #555; line-height: 1.6; margin: 0; }
+.format-next-box { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: clamp(22px, 4vw, 48px); }
+.format-next-box h2 { font-size: clamp(28px, 4vw, 52px); margin: 0 0 14px; }
+.format-next-box .btn { margin-top: 24px; background: #4aefb0; color: #111; white-space: normal; }
+@media (min-width: 1080px) {
+  .google-formats .ad-format-grid:not(.format-pair) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.google-formats #search { --format-art: #1a73e8; }
+.google-formats #shopping { --format-art: #137333; }
+.google-formats #youtube { --format-art: #cc0000; }
+.google-formats #discover-gmail { --format-art: #1967d2; }
+.google-formats #displaynetzwerk { --format-art: #111111; }
+.google-formats #maps-apps { --format-art: #185abc; }
+.google-formats #displaynetzwerk { --format-accent: #fbbc04; }
