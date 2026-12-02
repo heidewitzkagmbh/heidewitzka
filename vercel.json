@@ -498,5 +498,6 @@
       "destination": "/",
       "permanent": true
     }
-  ]
+  ],
+  "buildCommand": "node scripts/generate-sitemap.mjs"
 }
