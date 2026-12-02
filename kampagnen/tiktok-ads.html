@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/site-refinement.css?v=20261027">
   <link rel="stylesheet" href="/analytics-consent.css">
+  <link rel="stylesheet" href="/ad-format-overviews.css">
   <script defer src="/analytics-consent.js"></script>
   <style>
     .tiktok-page { --tiktok-cyan: #25f4ee; }
@@ -22,16 +23,18 @@
     .tiktok-hero-image { margin: 0; padding: 8px; background: var(--tiktok-cyan); border-radius: 26px; }
     .tiktok-hero-image img { display: block; width: 100%; height: auto; border-radius: 18px; }
     .tiktok-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
-    .hw-refined .tiktok-page .tiktok-formats { background: #e9fcfa; }
+    .tiktok-formats { --format-art: var(--tiktok-cyan); scroll-margin-top: 105px; }
+    .tiktok-formats .ad-format-art { aspect-ratio: 16 / 10; }
     .tiktok-page .tiktok-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
-    .tiktok-card { padding: clamp(20px, 3vw, 32px); background: #fff; border: 1px solid var(--line); border-radius: 20px; }
-    .tiktok-card .eyebrow { color: #333; margin: 0 0 10px; }
     .tiktok-grid h3 { font-size: clamp(23px, 2.4vw, 34px); line-height: 1.15; margin: 0 0 14px; }
     .tiktok-grid p { margin: 0; color: #555; line-height: 1.55; }
     .tiktok-steps { list-style-position: inside; padding: 0; margin: 0; }
     .tiktok-steps li { padding-top: 20px; border-top: 3px solid var(--tiktok-cyan); }
     .tiktok-steps li::marker { font-weight: 700; }
     @media (min-width: 720px) { .tiktok-page .tiktok-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 1080px) {
+      .tiktok-formats .ad-format-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
     @media (min-width: 1000px) {
       .tiktok-hero-grid { grid-template-columns: 1.1fr .9fr; }
       .tiktok-page .tiktok-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -67,30 +70,65 @@
     </div>
   </section>
 
-  <section class="section tiktok-formats" id="tiktok-anzeigenformate" aria-labelledby="tiktok-formate-title">
+  <section class="section ad-formats tiktok-formats" id="tiktok-anzeigenformate" aria-labelledby="tiktok-formate-title">
     <div class="wrap">
       <div class="section-head">
         <h2 id="tiktok-formate-title">TikTok-Anzeigenformate im Überblick</h2>
         <p>Wählen Sie, was Ihr Publikum sehen und als Nächstes tun soll. Ein Kurzvideo eignet sich für eine Demonstration, ein Karussell für mehrere Ansichten und ein Formular für eine direkte Anfrage.</p>
       </div>
-      <div class="tiktok-grid">
-        <article class="tiktok-card">
-          <p class="eyebrow">Kurzvideo</p>
+      <div class="ad-format-grid">
+        <article class="ad-format-card">
+          <svg class="ad-format-art" viewBox="0 0 280 175" aria-hidden="true" focusable="false">
+            <rect class="paper" x="92" y="12" width="96" height="151" rx="14"/>
+            <rect class="dark" x="100" y="22" width="80" height="106" rx="7"/>
+            <path class="paper" d="M130 57l22 12-22 12z"/>
+            <circle class="paper" cx="169" cy="91" r="3"/>
+            <circle class="paper" cx="169" cy="102" r="3"/>
+            <rect class="accent" x="108" y="111" width="48" height="9" rx="4"/>
+            <path d="M108 138h55m-55 8h38" stroke="#53565e" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <span class="ad-format-tag">Kurzvideo</span>
           <h3>In-Feed Ads</h3>
           <p>Zeigen Sie Ihr Produkt oder Angebot in einem kurzen Video im Feed. Starten Sie mit einer konkreten Situation, zeigen Sie den Nutzen und geben Sie einen passenden nächsten Schritt vor.</p>
         </article>
-        <article class="tiktok-card">
-          <p class="eyebrow">Organische Beiträge</p>
+        <article class="ad-format-card">
+          <svg class="ad-format-art" viewBox="0 0 280 175" aria-hidden="true" focusable="false">
+            <rect class="paper" x="50" y="17" width="180" height="141" rx="13"/>
+            <circle class="accent" cx="72" cy="40" r="10"/>
+            <path d="M88 37h46m-46 8h29" stroke="#53565e" stroke-width="3" stroke-linecap="round"/>
+            <rect class="surface" x="63" y="58" width="154" height="68" rx="7"/>
+            <path class="dark" d="M130 75l23 13-23 13z"/>
+            <path d="M66 140h76" stroke="#53565e" stroke-width="3" stroke-linecap="round"/>
+            <rect class="accent" x="156" y="132" width="61" height="13" rx="6"/>
+          </svg>
+          <span class="ad-format-tag">Organische Beiträge</span>
           <h3>Spark Ads</h3>
           <p>Bewerben Sie einen geeigneten TikTok-Beitrag Ihrer Marke oder einen Beitrag eines Creators. Für Inhalte von Dritten brauchen Sie die Freigabe zur Bewerbung.</p>
         </article>
-        <article class="tiktok-card">
-          <p class="eyebrow">Mehrere Motive</p>
+        <article class="ad-format-card">
+          <svg class="ad-format-art" viewBox="0 0 280 175" aria-hidden="true" focusable="false">
+            <rect class="paper" x="35" y="27" width="210" height="121" rx="13"/>
+            <rect class="surface" x="47" y="41" width="83" height="72" rx="7"/>
+            <rect class="surface" x="137" y="41" width="96" height="72" rx="7"/>
+            <path class="line" d="M54 102l23-26 13 14 15-10 18 22zm91 0 23-22 14 11 19-17 24 28z"/>
+            <circle class="dark" cx="130" cy="130" r="3"/>
+            <circle class="line" cx="140" cy="130" r="3"/>
+            <circle class="line" cx="150" cy="130" r="3"/>
+          </svg>
+          <span class="ad-format-tag">Mehrere Motive</span>
           <h3>Carousel Ads</h3>
           <p>Zeigen Sie mehrere Bilder in einer wischbaren Anzeige. So können Sie Produktvarianten vorstellen oder eine Anwendung Schritt für Schritt erklären.</p>
         </article>
-        <article class="tiktok-card">
-          <p class="eyebrow">Leadgewinnung</p>
+        <article class="ad-format-card">
+          <svg class="ad-format-art" viewBox="0 0 280 175" aria-hidden="true" focusable="false">
+            <rect class="paper" x="83" y="13" width="114" height="149" rx="13"/>
+            <text class="dark" x="96" y="40" font-family="system-ui, sans-serif" font-size="12">Kontakt</text>
+            <rect class="surface" x="95" y="52" width="90" height="17" rx="5"/>
+            <rect class="surface" x="95" y="76" width="90" height="17" rx="5"/>
+            <rect class="surface" x="95" y="100" width="90" height="17" rx="5"/>
+            <rect class="accent" x="95" y="128" width="90" height="17" rx="8"/>
+          </svg>
+          <span class="ad-format-tag">Leadgewinnung</span>
           <h3>Instant Forms</h3>
           <p>Erfassen Sie Anfragen über ein Formular direkt in TikTok. Stimmen Sie die Fragen auf Ihren Vertrieb ab und prüfen Sie, welche Kontakte tatsächlich zum Angebot passen.</p>
         </article>
