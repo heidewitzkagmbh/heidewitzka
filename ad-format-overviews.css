@@ -1,0 +1,66 @@
+.hw-refined .ad-formats {
+  background: #f6f6f2;
+  color: #111;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+.ad-formats .section-head h2 { font-size: clamp(32px, 4vw, 58px); margin: 0; }
+.ad-formats .eyebrow { margin-bottom: 12px; }
+.ad-format-grid { display: grid; gap: 20px; }
+.ad-format-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: clamp(18px, 2.45vw, 28px);
+  border: 1px solid rgba(17, 17, 17, .08);
+  border-radius: 20px;
+  background: #fff;
+}
+.ad-format-art {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  background: var(--format-art);
+}
+.ad-format-art .paper { fill: #fff; }
+.ad-format-art .surface { fill: #e8eaf0; }
+.ad-format-art .line { fill: #53565e; }
+.ad-format-art .accent { fill: var(--format-accent, #4aefb0); }
+.ad-format-art .dark { fill: #171717; }
+.ad-format-card h3 {
+  margin: 0;
+  font-size: clamp(22px, 2vw, 28px);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.ad-format-card p, .ad-format-card li, .ad-format-note {
+  margin: 0;
+  color: #555;
+  line-height: 1.55;
+}
+.ad-format-card ul { margin: auto 0 0; padding: 8px 0 0 20px; }
+.ad-format-tag {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #4aefb0;
+  font-size: 13px;
+  font-weight: 700;
+}
+.ad-format-note { max-width: 92ch; margin-top: 24px; }
+.ad-format-note a { text-decoration: underline; text-underline-offset: .15em; }
+.ad-formats-chatgpt { --format-art: #10a37f; --format-accent: #10a37f; }
+.ad-format-test { --format-art: #171717; }
+.ad-formats-facebook { --format-art: #1877f2; }
+.ad-formats-instagram { --format-art: linear-gradient(135deg, #833ab4, #c13584); }
+.ad-format-threads { --format-art: #111; }
+.ad-format-whatsapp { --format-art: #128c7e; }
+.ad-format-messenger { --format-art: #0084ff; }
+.ad-format-network { --format-art: #0064e0; }
+@media (min-width: 768px) {
+  .ad-format-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+}
+@media (min-width: 1080px) {
+  .ad-formats-meta .ad-format-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
