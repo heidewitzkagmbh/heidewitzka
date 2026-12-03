@@ -499,6 +499,6 @@
       "permanent": true
     }
   ],
-  "buildCommand": "node scripts/generate-sitemap.mjs",
+  "buildCommand": "node scripts/render-news.mjs && node scripts/generate-sitemap.mjs",
   "outputDirectory": "."
 }

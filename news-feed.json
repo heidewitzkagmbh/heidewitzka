@@ -17,7 +17,10 @@
         "label": "The PPC Times",
         "url": "https://ppctimes.com/news/youtube-masthead-content-shelf-tv"
       }
-    ]
+    ],
+    "audience": "TV-Branding und Produkteinführungen",
+    "detail": "Ordnen Sie die Zusatzvideos nach Fragen, die der Hauptspot offenlässt.",
+    "impact": "Messen Sie, ob ergänzende Inhalte mehr vertiefte Videokontakte erzielen."
   },
   {
     "id": "chatgpt-ads-reichweite-frequenz-reporting",
@@ -33,7 +36,10 @@
         "label": "Search Engine Land",
         "url": "https://searchengineland.com/chatgpt-ads-adds-audience-metrics-and-expands-business-agents-503051"
       }
-    ]
+    ],
+    "audience": "Teams mit ChatGPT-Reichweitenkampagnen",
+    "detail": "Vergleichen Sie pro Zeitraum, wie viele Menschen erreicht werden und wie oft sie die Anzeige sehen.",
+    "impact": "So lässt sich entscheiden, ob zusätzliches Budget mehr Personen erreichen oder bestehende Kontakte wiederholen soll."
   },
   {
     "id": "pinterest-inventar-fur-microsoft-ads",
@@ -49,7 +55,10 @@
         "label": "Pinterest Newsroom",
         "url": "https://newsroom.pinterest.com/en-au/news/pinterest-microsoft-advertising-integration-2026/"
       }
-    ]
+    ],
+    "audience": "Retailer mit Microsoft Ads in den Startmärkten",
+    "detail": "Produkte aus visuellen Kategorien wie Einrichtung bieten sich für einen ersten Test an.",
+    "impact": "Prüfen Sie, ob Pinterest zusätzliche Käufe zu tragbaren Kosten liefert."
   },
   {
     "id": "microsoft-ads-bing-ai-uebersichten",
@@ -65,7 +74,10 @@
         "label": "Microsoft Advertising",
         "url": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november#show-up-next-to-ai-powered-answers-with-ads-in-ai-overviews-on-bing"
       }
-    ]
+    ],
+    "audience": "Search-Teams mit AI Max oder Performance Max",
+    "detail": "Bereiten Sie Zielseiten vor, die auch für erklärungsbedürftige Suchanfragen eine klare Antwort liefern.",
+    "impact": "Bewerten Sie zusätzliche qualifizierte Anfragen anhand der verfügbaren Berichte."
   },
   {
     "id": "microsoft-ai-max-url-inclusions",
@@ -81,7 +93,10 @@
         "label": "Microsoft Advertising",
         "url": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november#steer-ai-max-to-the-right-pages-with-new-url-inclusion-controls"
       }
-    ]
+    ],
+    "audience": "Anbieter mit vielen Leistungs- oder Kategorieseiten",
+    "detail": "Gruppieren Sie thematisch passende URLs und kontrollieren Sie nach dem Start, welche Seiten tatsächlich verwendet werden.",
+    "impact": "Passendere Einstiegsseiten können die Conversion-Rate verbessern."
   },
   {
     "id": "mehr-platzierungen-und-formate-im-tiktok-brand-safety-monitoring",
@@ -97,7 +112,10 @@
         "label": "Integral Ad Science",
         "url": "https://integralads.com/news/ias-brings-total-media-quality-coverage-to-capcut-and-tiktoks-advertising-experiences/"
       }
-    ]
+    ],
+    "audience": "Marken mit festen Vorgaben zur Werbeumgebung",
+    "detail": "Gleichen Sie den Mediaplan mit der Abdeckung des Messpartners ab.",
+    "impact": "Erschließen Sie zusätzliche Platzierungen mit nachvollziehbarer Qualitätskontrolle."
   },
   {
     "id": "google-demand-gen-display-anzeigengruppe",
@@ -113,7 +131,10 @@
         "label": "Google for Developers",
         "url": "https://developers.google.com/ads/blog/posts/2026/11/display-targeting-changes-in-demand-gen"
       }
-    ]
+    ],
+    "audience": "Demand-Gen-Teams mit kanalgetrennten Tests",
+    "detail": "Dokumentieren Sie vor und nach der Umstellung, welche Anzeigengruppen Display einschließen.",
+    "impact": "So bleiben Ergebnisse je Kanal besser interpretierbar und Budgets gezielter steuerbar."
   },
   {
     "id": "chatgpt-ads-ziel-cpa-cpc",
@@ -129,7 +150,10 @@
         "label": "OpenAI Help Center",
         "url": "https://help.openai.com/en/articles/20001634-bidding-strategies-and-how-pricing-works-in-chatgpt-ads"
       }
-    ]
+    ],
+    "audience": "ChatGPT-Werbetreibende mit verwertbaren Conversion-Daten",
+    "detail": "Leiten Sie den Startwert aus einer vergleichbaren Phase mit ausgereiften Conversions ab.",
+    "impact": "Bewerten Sie Kosten je Ergebnis gemeinsam mit der Zahl der erzielten Ergebnisse."
   },
   {
     "id": "tiktok-symphony-generiert-anzeigenvideos-bis-30-sekunden",
@@ -145,7 +169,10 @@
         "label": "TikTok for Business",
         "url": "https://ads.tiktok.com/business/en-GB/blog/tiktok-symphony-ai-creative-suite"
       }
-    ]
+    ],
+    "audience": "Creative-Teams mit erklärungsbedürftigen Angeboten",
+    "detail": "Nutzen Sie zusätzliche Sekunden für eine Demo oder einen konkreten Beleg.",
+    "impact": "Vergleichen Sie, ob das längere Motiv mehr qualifizierte Besuche oder Käufe auslöst."
   },
   {
     "id": "tiktok-dokumentiert-split-tests-fur-zielgruppen-und-platzierungen",
@@ -161,7 +188,10 @@
         "label": "TikTok Ads Manager Help Center",
         "url": "https://ads.tiktok.com/resources/help/article/split-testing-variables"
       }
-    ]
+    ],
+    "audience": "TikTok-Teams mit ausreichendem Testvolumen",
+    "detail": "Entscheiden Sie vorab, welche Kennzahl die Testfrage beantwortet.",
+    "impact": "Ein sauberer Vergleich kann günstigere qualifizierte Conversions sichtbar machen."
   },
   {
     "id": "tiktok-prazisiert-welche-kampagnen-in-suchergebnissen-erscheinen-konnen",
@@ -177,7 +207,10 @@
         "label": "TikTok Ads Manager Help Center",
         "url": "https://ads.tiktok.com/resources/help/article/tiktok-placement"
       }
-    ]
+    ],
+    "audience": "Teams mit suchnahen Produkten oder Dienstleistungen",
+    "detail": "Stimmen Sie Einstieg und Zielseite auf eine konkrete Frage ab, die Menschen auf TikTok stellen.",
+    "impact": "So lässt sich testen, ob Suchkontakte häufiger kaufen oder anfragen."
   },
   {
     "id": "pinterest-bestatigt-visual-search-ads-in-der-beta",
@@ -197,7 +230,10 @@
         "label": "Termin des Quartalsberichts",
         "url": "https://investor.pinterestinc.com/overview/default.aspx"
       }
-    ]
+    ],
+    "audience": "Einrichtung, Mode und andere visuelle Sortimente",
+    "detail": "Nutzen Sie Motive, auf denen die relevanten Produkteigenschaften sofort erkennbar sind.",
+    "impact": "Vergleichen Sie Käufe und Umsatz pro eingesetztem Euro mit dem bisherigen Inventar."
   },
   {
     "id": "google-ai-mode-zehn-weitere-maerkte",
@@ -213,7 +249,10 @@
         "label": "Google Ads & Commerce",
         "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/"
       }
-    ]
+    ],
+    "audience": "Internationale Search-Teams in den angekündigten Märkten",
+    "detail": "Prüfen Sie die Werbewirkung getrennt nach Markt und verfügbarem Auslieferungsbericht.",
+    "impact": "Zusätzliche Reichweite ist wertvoll, wenn Kontakte zu tragbaren Kosten konvertieren."
   },
   {
     "id": "microsoft-pmax-ausrichtung-ausschluesse",
@@ -229,7 +268,10 @@
         "label": "Microsoft Advertising",
         "url": "https://learningcenter.about.ads.microsoft.com/en/blog/post/october-2026/build-steer-and-measure-your-campaigns-with-ai-whats-new-in-microsoft-advertising-this-october"
       }
-    ]
+    ],
+    "audience": "Microsoft-Ads-Teams mit klaren Zielgruppenhypothesen",
+    "detail": "Leiten Sie Einschränkungen aus belastbaren CRM- oder Kaufdaten ab.",
+    "impact": "Prüfen Sie, ob der Anteil passender Anfragen steigt und das Volumen ausreicht."
   },
   {
     "id": "meta-stellt-manuelle-platzierungsausschlusse-bei-performance-kampagnen-um",
@@ -249,7 +291,10 @@
         "label": "Einordnung zum Rollout",
         "url": "https://admakeai.com/blog/meta-ads-updates-november-2026#sep-29-to-nov-2-placement-controls-leave-sales-leads-and-app-promotion-ad-sets-and-five-smaller-changes"
       }
-    ]
+    ],
+    "audience": "Meta-Teams mit verbindlichen Platzierungsvorgaben",
+    "detail": "Prüfen Sie vor der Freigabe, auf welcher Ebene Ihre Vorgaben tatsächlich greifen.",
+    "impact": "Bewerten Sie die Ausgaben je Umfeld gemeinsam mit qualifizierten Leads oder Käufen."
   },
   {
     "id": "chatgpt-ads-multi-image-beta",
@@ -265,7 +310,10 @@
         "label": "OpenAI Help Center",
         "url": "https://help.openai.com/en/articles/20001212-creating-ads-for-chatgpt-ads"
       }
-    ]
+    ],
+    "audience": "Anbieter mit mehreren Produktansichten oder Anwendungsfällen",
+    "detail": "Zeigen Sie verschiedene Argumente für dasselbe Angebot und führen Sie auf eine passende gemeinsame Seite.",
+    "impact": "Ein Vergleich mit dem Einzelbild zeigt, ob die zusätzlichen Ansichten bessere Conversions bringen."
   },
   {
     "id": "meta-erganzt-alter-und-geschlecht-als-signale-pro-werbemittel",
@@ -285,7 +333,10 @@
         "label": "Fachbericht",
         "url": "https://www.socialmediatoday.com/news/meta-offers-creative-targeting-for-ads/833672/"
       }
-    ]
+    ],
+    "audience": "Teams mit unterschiedlichen Motiven für Teilzielgruppen",
+    "detail": "Dokumentieren Sie je Motiv, für wen es gedacht ist, und prüfen Sie die tatsächliche Verteilung.",
+    "impact": "Relevantere Motive können mehr Anfragen aus den gewünschten Segmenten bringen."
   },
   {
     "id": "google-ads-kanalpriorisierung",
@@ -301,7 +352,10 @@
         "label": "Google Ads Help",
         "url": "https://support.google.com/google-ads/answer/18385152"
       }
-    ]
+    ],
+    "audience": "Konten mit unterschiedlichen Kosten und Leadqualitäten je Kanal",
+    "detail": "Stützen Sie Prioritäten auf ausgereifte Ergebnisse pro Kanal und prüfen Sie die Ausgaben danach erneut.",
+    "impact": "Eine bessere Verteilung kann die Kosten pro qualifiziertem Ergebnis senken."
   },
   {
     "id": "reels-trending-ads-bekommen-mehr-themen-und-geplante-zielgruppenausschlusse",
@@ -317,7 +371,10 @@
         "label": "Meta for Business",
         "url": "https://en-gb.facebook.com/business/news/meta-brand-building-summit-2026"
       }
-    ]
+    ],
+    "audience": "Marken mit thematisch passenden Reels-Motiven",
+    "detail": "Passen Sie die ersten Sekunden an das gewählte Themenumfeld an.",
+    "impact": "Vergleichen Sie Reichweite in der Zielgruppe und Kosten pro qualifiziertem Videokontakt."
   },
   {
     "id": "meta-kundigt-zielgruppenvorschlage-per-freitext-an",
@@ -333,7 +390,10 @@
         "label": "Meta for Business",
         "url": "https://en-gb.facebook.com/business/news/advertising-week-new-york-2026"
       }
-    ]
+    ],
+    "audience": "Meta-Teams beim Einstieg in neue Zielmärkte",
+    "detail": "Nutzen Sie die Vorschläge als Ausgangspunkt für eine überprüfbare Zielgruppenhypothese.",
+    "impact": "Prüfen Sie im Test, ob die Auswahl mehr passende Kontakte pro Euro liefert."
   },
   {
     "id": "tiktok-verbindet-keyword-kampagnen-mit-smart",
@@ -353,7 +413,10 @@
         "label": "Verfügbarkeit: TikTok for Business",
         "url": "https://ads.tiktok.com/business/en-US/blog/introducing-search-ads-campaign"
       }
-    ]
+    ],
+    "audience": "TikTok-Teams mit wiederkehrenden Suchanfragen",
+    "detail": "Bündeln Sie Keywords nach Suchabsicht und erstellen Sie dazu passende Videoeinstiege.",
+    "impact": "Vergleichen Sie Kosten und Qualität der Conversions mit den bisherigen Kampagnen."
   },
   {
     "id": "tiktok-bundelt-manuelles-und-automatisches-smart-setup",
@@ -369,6 +432,9 @@
         "label": "TikTok Ads Manager Help Center",
         "url": "https://ads.tiktok.com/resources/help/article/about-updates-to-smart-plus"
       }
-    ]
+    ],
+    "audience": "TikTok-Teams, die regelmäßig Kampagnen duplizieren",
+    "detail": "Halten Sie die Einstellungen der Ausgangskampagne fest und gleichen Sie sie beim Duplikat ab.",
+    "impact": "Weniger unbeabsichtigte Änderungen erleichtern den Vergleich von Kosten und Ergebnissen."
   }
 ]
