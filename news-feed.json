@@ -1,0 +1,210 @@
+[
+  {
+    "id": "pinterest-inventar-fur-microsoft-ads",
+    "date": "2026-11-23",
+    "platform": "Pinterest",
+    "topic": "Platzierungen",
+    "status": "Regionaler Start",
+    "title": "Pinterest-Inventar für Microsoft Ads",
+    "summary": "Berechtigte Microsoft-Kampagnen erhalten über eine neue Integration Zugang zum Pinterest-Startfeed, zur Suche und zu ähnlichen Pins. Die Auswahl der Platzierungen stützt sich auf Suchanfragen, Kontext und Pinterest-Signale. Der Start ist für Nordamerika, Australien und Neuseeland angekündigt.",
+    "action": "Bei Kampagnen in den Startmärkten prüfen, ob Pinterest als Auslieferungsumfeld erkennbar ist. Für Deutschland ist in der Meldung kein Starttermin ausgewiesen.",
+    "sources": [
+      {
+        "label": "Pinterest Newsroom",
+        "url": "https://newsroom.pinterest.com/en-au/news/pinterest-microsoft-advertising-integration-2026/"
+      }
+    ]
+  },
+  {
+    "id": "mehr-platzierungen-und-formate-im-tiktok-brand-safety-monitoring",
+    "date": "2026-11-11",
+    "platform": "TikTok",
+    "topic": "Platzierungen und Messung",
+    "status": "Partner-Update",
+    "title": "Mehr Platzierungen und Formate im TikTok-Brand-Safety-Monitoring",
+    "summary": "Der Messpartner Integral Ad Science erweitert seine Abdeckung unter anderem auf CapCut, Lemon8, TopView, Global GMV Max, Bild- und Karussellanzeigen sowie Search for Brand Auction. TikTok Lite wird für den asiatisch-pazifischen Raum genannt.",
+    "action": "Mit dem Messpartner klären, welche der tatsächlich gebuchten Platzierungen im eigenen Markt erfasst werden.",
+    "sources": [
+      {
+        "label": "Integral Ad Science",
+        "url": "https://integralads.com/news/ias-brings-total-media-quality-coverage-to-capcut-and-tiktoks-advertising-experiences/"
+      }
+    ]
+  },
+  {
+    "id": "tiktok-symphony-generiert-anzeigenvideos-bis-30-sekunden",
+    "date": "2026-11-08",
+    "platform": "TikTok",
+    "topic": "Werbemittel",
+    "status": "Produktupdate",
+    "title": "TikTok Symphony generiert Anzeigenvideos bis 30 Sekunden",
+    "summary": "Mit Dreamina Seedance 2.5 steigt die maximale Länge generierter Videos von 15 auf 30 Sekunden. Mehrere Bilder, Clips und Audioelemente können als Vorgaben dienen. TikTok nennt bis zu 50 Referenzen pro Erstellung.",
+    "action": "Eine kurze und eine längere Fassung aus demselben Briefing erstellen. Die Auslieferung separat auswerten, damit sich Unterschiede im Creative nachvollziehen lassen.",
+    "sources": [
+      {
+        "label": "TikTok for Business",
+        "url": "https://ads.tiktok.com/business/en-GB/blog/tiktok-symphony-ai-creative-suite"
+      }
+    ]
+  },
+  {
+    "id": "tiktok-dokumentiert-split-tests-fur-zielgruppen-und-platzierungen",
+    "date": "2026-11",
+    "platform": "TikTok",
+    "topic": "Zielgruppen und Platzierungen",
+    "status": "Hilfeartikel aktualisiert",
+    "title": "TikTok dokumentiert Split-Tests für Zielgruppen und Platzierungen",
+    "summary": "TikTok führt unter anderem breites gegen enges Targeting, Custom Audiences gegen kriteriumsbasierte Ausrichtung und automatische gegen manuelle Platzierungen auf. Pro Test lässt sich im regulären Split-Testing-Setup eine Variable auswählen. Die Kompatibilität hängt von Einstellungen wie Ziel und Budgetstrategie ab.",
+    "action": "Breite Zielgruppe gegen ein Interessen- oder Verhaltenssegment testen und Werbemittel, Optimierungsziel und Laufzeit gleich halten.",
+    "sources": [
+      {
+        "label": "TikTok Ads Manager Help Center",
+        "url": "https://ads.tiktok.com/resources/help/article/split-testing-variables"
+      }
+    ]
+  },
+  {
+    "id": "tiktok-prazisiert-welche-kampagnen-in-suchergebnissen-erscheinen-konnen",
+    "date": "2026-11",
+    "platform": "TikTok",
+    "topic": "Platzierungen",
+    "status": "Hilfeartikel aktualisiert",
+    "title": "TikTok präzisiert, welche Kampagnen in Suchergebnissen erscheinen können",
+    "summary": "TikTok führt den Suchfeed und die Suchergebnisseite als eigene Auslieferungsumfelder auf. Für die Suchergebnisseite nennt TikTok bestimmte Ziele, darunter Traffic, Leadgenerierung, App-Promotion und Sales.",
+    "action": "Bei einer neuen Anzeigengruppe prüfen, ob sich die Suchergebnisse mit dem gewählten Ziel einbeziehen lassen. Für einen Test mit eigenen Keywordlisten die separate Search Ads Campaign prüfen.",
+    "sources": [
+      {
+        "label": "TikTok Ads Manager Help Center",
+        "url": "https://ads.tiktok.com/resources/help/article/tiktok-placement"
+      }
+    ]
+  },
+  {
+    "id": "pinterest-bestatigt-visual-search-ads-in-der-beta",
+    "date": "2026-10-29",
+    "platform": "Pinterest",
+    "topic": "Suche und Platzierungen",
+    "status": "Beta",
+    "title": "Pinterest bestätigt Visual Search Ads in der Beta",
+    "summary": "Im Quartalsupdate führt Pinterest Visual Search Ads als Beta. Anzeigen können in Suchergebnissen und in der Detailansicht eines Pins erscheinen. Die im September angekündigte Beta richtet sich an berechtigte Werbetreibende.",
+    "action": "Klären, ob das eigene Konto für die Beta freigeschaltet ist. Bei Zugang Ergebnisse für die neuen Suchplatzierungen gesondert auswerten, soweit das Reporting dies ermöglicht.",
+    "sources": [
+      {
+        "label": "Pinterest-Quartalspräsentation",
+        "url": "https://s204.q4cdn.com/369458543/files/content_files/Q3-2026-Pinterest-Earnings-Presentation.pdf#page=6"
+      },
+      {
+        "label": "Termin des Quartalsberichts",
+        "url": "https://investor.pinterestinc.com/overview/default.aspx"
+      }
+    ]
+  },
+  {
+    "id": "meta-stellt-manuelle-platzierungsausschlusse-bei-performance-kampagnen-um",
+    "date": "2026-10-27",
+    "platform": "Meta",
+    "topic": "Platzierungen",
+    "status": "Schrittweiser Rollout",
+    "title": "Meta stellt manuelle Platzierungsausschlüsse bei Performance-Kampagnen um",
+    "summary": "Meta schränkt die manuelle Platzierungswahl auf Anzeigengruppenebene ein. Die begleitende Dokumentation wurde während des Rollouts geändert. Wiederholt genannt werden Sales, Leads und App-Promotion. Je nach Konto kommen Ausschlüsse auf Kontoebene oder Gebotsanpassungen über Value Rules infrage.",
+    "action": "Bei neuen Sales- und Lead-Anzeigengruppen die verfügbaren Platzierungsoptionen dokumentieren. Eine Value Rule als Gebotsanpassung behandeln und für verbindliche Ausschlüsse die Kontoeinstellungen prüfen.",
+    "sources": [
+      {
+        "label": "Meta Business Help Center",
+        "url": "https://www.facebook.com/business/help/1546753450586085"
+      },
+      {
+        "label": "Einordnung zum Rollout",
+        "url": "https://admakeai.com/blog/meta-ads-updates-november-2026#sep-29-to-nov-2-placement-controls-leave-sales-leads-and-app-promotion-ad-sets-and-five-smaller-changes"
+      }
+    ]
+  },
+  {
+    "id": "meta-erganzt-alter-und-geschlecht-als-signale-pro-werbemittel",
+    "date": "2026-10-19",
+    "platform": "Meta",
+    "topic": "Zielgruppen",
+    "status": "Für Marketing-API-Partner angekündigt",
+    "title": "Meta ergänzt Alter und Geschlecht als Signale pro Werbemittel",
+    "summary": "Innerhalb einer Anzeigengruppe lassen sich Altersbereiche und Geschlecht einzelnen Werbemitteln zuordnen. Damit kann ein Motiv innerhalb derselben Anzeigengruppe auf eine andere Teilgruppe ausgerichtet werden als ein zweites. Die Zuordnung ist ein Signal für die Auslieferung, ein harter Ausschluss ist damit nicht belegt.",
+    "action": "Bei einem API-gestützten Setup prüfen, ob Creative Audience Pairing verfügbar ist. Die tatsächliche Auslieferung nach Altersgruppen und Geschlecht auswerten.",
+    "sources": [
+      {
+        "label": "Meta for Developers",
+        "url": "https://developers.facebook.com/blog/post/2026/10/19/choose-an-audience-for-each-ad-creative/"
+      },
+      {
+        "label": "Fachbericht",
+        "url": "https://www.socialmediatoday.com/news/meta-offers-creative-targeting-for-ads/833672/"
+      }
+    ]
+  },
+  {
+    "id": "reels-trending-ads-bekommen-mehr-themen-und-geplante-zielgruppenausschlusse",
+    "date": "2026-10-15",
+    "platform": "Meta",
+    "topic": "Zielgruppen und Platzierungen",
+    "status": "Teilweise verfügbar",
+    "title": "Reels Trending Ads bekommen mehr Themen und geplante Zielgruppenausschlüsse",
+    "summary": "Meta nennt 15 dauerhaft wählbare Themen, darunter neu Haus und Garten sowie spanischsprachige Inhalte. Die Anzeigen laufen im Umfeld populärer Reels. Ausschlüsse von Custom Audiences kündigte Meta für später im Jahr an.",
+    "action": "Nachsehen, welche Themen für das eigene Briefing verfügbar sind und ob ein Kundenlisten-Ausschluss im Konto schon angeboten wird.",
+    "sources": [
+      {
+        "label": "Meta for Business",
+        "url": "https://en-gb.facebook.com/business/news/meta-brand-building-summit-2026"
+      }
+    ]
+  },
+  {
+    "id": "meta-kundigt-zielgruppenvorschlage-per-freitext-an",
+    "date": "2026-10-06",
+    "platform": "Meta",
+    "topic": "Zielgruppen",
+    "status": "Angekündigt",
+    "title": "Meta kündigt Zielgruppenvorschläge per Freitext an",
+    "summary": "Werbetreibende sollen ihre Wunschzielgruppe in eigenen Worten beschreiben können. Meta schlägt dazu passende Merkmale im Detailed Targeting vor. Die Ankündigung nennt Ende 2026 als Zeitrahmen.",
+    "action": "Falls das Eingabefeld sichtbar ist, die vorgeschlagenen Merkmale mit einer manuell erstellten Auswahl vergleichen. Aus der Ankündigung allein lässt sich keine Freischaltung für deutsche Konten ableiten.",
+    "sources": [
+      {
+        "label": "Meta for Business",
+        "url": "https://en-gb.facebook.com/business/news/advertising-week-new-york-2026"
+      }
+    ]
+  },
+  {
+    "id": "tiktok-verbindet-keyword-kampagnen-mit-smart",
+    "date": "2026-10-06",
+    "platform": "TikTok",
+    "topic": "Keywords und Ausrichtung",
+    "status": "US-Verfügbarkeit und Tests in weiteren Märkten",
+    "title": "TikTok verbindet Keyword-Kampagnen mit Smart+",
+    "summary": "TikTok verbindet seine Search Ads Campaign mit Smart+. Die Automatisierung unterstützt Keywords und Werbemittel. In der separaten Suchkampagne können Werbetreibende weiterhin Keywords, Negativkeywords und ein Suchbudget festlegen.",
+    "action": "Prüfen, ob die eigenständige Suchkampagne im Zielmarkt verfügbar ist. Bei Zugang eine thematisch enge Keyword-Gruppe mit passenden Anzeigen und Negativkeywords testen.",
+    "sources": [
+      {
+        "label": "TikTok Newsroom Europa",
+        "url": "https://newsroom.tiktok.com/tiktok-unveils-ai-powered-updates-for-advertisers-driving-discovery-action-and-measurable-business-outcomes-EU?lang=en-150"
+      },
+      {
+        "label": "Verfügbarkeit: TikTok for Business",
+        "url": "https://ads.tiktok.com/business/en-US/blog/introducing-search-ads-campaign"
+      }
+    ]
+  },
+  {
+    "id": "tiktok-bundelt-manuelles-und-automatisches-smart-setup",
+    "date": "2026-10",
+    "platform": "TikTok",
+    "topic": "Zielgruppen und Platzierungen",
+    "status": "Kontoweiser Rollout",
+    "title": "TikTok bündelt manuelles und automatisches Smart+-Setup",
+    "summary": "Manuelle Einrichtung und Smart+ teilen sich einen Kampagnenablauf. Für Traffic, Sales, Leadgenerierung und App-Promotion lassen sich je nach Setup Zielgruppenkontrollen nutzen oder Zielgruppen manuell einstellen. Automatische Platzierungen sind die Voreinstellung. Wenn die Auswahl im Konto verfügbar ist, lassen sich Platzierungen einzeln festlegen.",
+    "action": "Beim Duplizieren einer Kampagne kontrollieren, welche Zielgruppen- und Platzierungseinstellungen übernommen werden.",
+    "sources": [
+      {
+        "label": "TikTok Ads Manager Help Center",
+        "url": "https://ads.tiktok.com/resources/help/article/about-updates-to-smart-plus"
+      }
+    ]
+  }
+]

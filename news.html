@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kurze Paid-Social-News zu Zielgruppen, Platzierungen und Kampagneneinstellungen bei Meta, Pinterest und TikTok.">
+  <link rel="canonical" href="https://www.heidewitzka.io/news">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/news.css">
+  <script defer src="/news.js"></script>
+  <title>Paid Social News | Heidewitzka</title>
+</head>
+<body class="paid-social-news">
+  <header class="news-header">
+    <div class="news-wrap"><a class="logo" href="/">heidewitzka</a></div>
+  </header>
+  <main class="news-wrap">
+    <section class="news-intro" aria-labelledby="news-title">
+      <h1 id="news-title">Paid Social News</h1>
+      <p>Was sich bei Facebook, Instagram, Pinterest und TikTok ändert und was Sie im Werbekonto prüfen können.</p>
+    </section>
+    <div class="news-controls">
+      <label for="news-platform">Plattform</label>
+      <select id="news-platform">
+        <option value="">Alle Plattformen</option>
+        <option value="Meta">Facebook &amp; Instagram</option>
+        <option value="Pinterest">Pinterest</option>
+        <option value="TikTok">TikTok</option>
+      </select>
+    </div>
+    <div id="news-entries"></div>
+    <p id="news-status" role="status">Die Meldungen werden geladen.</p>
+    <noscript><p>Bitte aktivieren Sie JavaScript, um die Meldungen zu lesen.</p></noscript>
+  </main>
+  <footer class="news-footer">
+    <div class="news-wrap"><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div>
+  </footer>
+</body>
+</html>
