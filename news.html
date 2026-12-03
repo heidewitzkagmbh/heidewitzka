@@ -6,34 +6,45 @@
   <meta name="description" content="Kurze Ads-News zu Zielgruppen, Platzierungen und Kampagnen bei Google, Microsoft, ChatGPT, Meta, Pinterest und TikTok.">
   <link rel="canonical" href="https://www.heidewitzka.io/news">
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/site-refinement.css?v=20261027">
   <link rel="stylesheet" href="/news.css">
   <script defer src="/news.js"></script>
   <title>Ads News | Heidewitzka</title>
 </head>
-<body class="paid-social-news">
+<body class="hw-refined paid-social-news">
   <header class="news-header">
-    <div class="news-wrap"><a class="logo" href="/">heidewitzka</a></div>
+    <div class="wrap"><a class="logo" href="/">heidewitzka</a></div>
   </header>
-  <main class="news-wrap">
-    <section class="news-intro" aria-labelledby="news-title">
-      <h1 id="news-title">Ads News</h1>
-      <p>Was sich bei Google Ads, Microsoft Ads, ChatGPT Ads, Facebook, Instagram, Pinterest und TikTok ändert und was Sie im Werbekonto prüfen können.</p>
+  <main>
+    <section class="page-hero news-intro" aria-labelledby="news-title">
+      <div class="wrap">
+        <h1 id="news-title">Ads News</h1>
+        <p class="lead">Was sich bei Google Ads, Microsoft Ads, ChatGPT Ads, Facebook, Instagram, Pinterest und TikTok ändert und was Sie im Werbekonto prüfen können.</p>
+        <div class="hero-media campaign-hero-media campaign-hero-wide news-hero-media">
+          <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3BonWUjPR6MWFNzvbZ78ajaHQL4/b3c729c4-5472-44c1-93d3-1400977aad35.png" width="2048" height="868" alt="" fetchpriority="high">
+          <div class="hero-copy campaign-hero-overlay">
+            <h2>Was sich im Werbekonto ändert.</h2>
+          </div>
+        </div>
+      </div>
     </section>
-    <div class="news-controls">
-      <label for="news-platform">Plattform</label>
-      <select id="news-platform">
-        <option value="">Alle Plattformen</option>
-        <option value="Google Ads">Google Ads</option>
-        <option value="Microsoft Ads">Microsoft Ads</option>
-        <option value="ChatGPT Ads">ChatGPT Ads</option>
-        <option value="Meta">Facebook &amp; Instagram</option>
-        <option value="Pinterest">Pinterest</option>
-        <option value="TikTok">TikTok</option>
-      </select>
+    <div class="news-wrap">
+      <div class="news-controls">
+        <label for="news-platform">Plattform</label>
+        <select id="news-platform">
+          <option value="">Alle Plattformen</option>
+          <option value="Google Ads">Google Ads</option>
+          <option value="Microsoft Ads">Microsoft Ads</option>
+          <option value="ChatGPT Ads">ChatGPT Ads</option>
+          <option value="Meta">Facebook &amp; Instagram</option>
+          <option value="Pinterest">Pinterest</option>
+          <option value="TikTok">TikTok</option>
+        </select>
+      </div>
+      <div id="news-entries"></div>
+      <p id="news-status" role="status">Die Meldungen werden geladen.</p>
+      <noscript><p>Bitte aktivieren Sie JavaScript, um die Meldungen zu lesen.</p></noscript>
     </div>
-    <div id="news-entries"></div>
-    <p id="news-status" role="status">Die Meldungen werden geladen.</p>
-    <noscript><p>Bitte aktivieren Sie JavaScript, um die Meldungen zu lesen.</p></noscript>
   </main>
   <footer class="news-footer">
     <div class="news-wrap"><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div>

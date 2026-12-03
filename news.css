@@ -13,22 +13,37 @@
   border-block-end: 1px solid #deded8;
 }
 
-.news-intro {
-  padding-block: clamp(40px, 8vw, 104px) 28px;
+.news-header, .news-intro {
+  background: #fff;
 }
 
-.news-intro h1 {
-  margin: 0 0 12px;
-  font-size: clamp(2.8rem, 8vw, 5.3rem);
-  line-height: 1;
-  letter-spacing: -.075em;
+.news-hero-media {
+  margin-top: 32px;
 }
 
-.news-intro p {
-  max-width: 39rem;
-  margin: 0;
-  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
-  line-height: 1.5;
+.news-hero-media .hero-copy h2 {
+  max-width: 13ch;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.news-intro + .news-wrap {
+  padding-top: 24px;
+}
+
+@media (max-width: 620px) {
+  .news-hero-media {
+    height: clamp(360px, 72vw, 460px);
+    min-height: 0;
+    margin-top: 28px;
+  }
+
+  .news-hero-media > img {
+    object-position: 44% center;
+  }
+
+  .news-hero-media::after {
+    background: linear-gradient(0deg, rgb(0 0 0 / 72%), transparent 58%);
+  }
 }
 
 .news-controls {
