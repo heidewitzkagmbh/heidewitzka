@@ -1,5 +1,25 @@
 [
   {
+    "id": "meta-app-kaufwert-28-tage",
+    "date": "2026-12-02",
+    "platform": "Meta",
+    "topic": "App-Kampagnen und Wertoptimierung",
+    "status": "Für berechtigte Android-App-Kampagnen verfügbar · iOS im Test",
+    "title": "Meta erweitert die Wertoptimierung für App-Käufe auf 28 Tage",
+    "summary": "Meta führt ein 28-Tage-Fenster ein, mit dem App-Kampagnen auch spätere In-App-Käufe bei der Optimierung auf Kaufwert berücksichtigen können. Das 7-Tage-Fenster bleibt wählbar.",
+    "action": "Im Meta Ads Manager bei einer Android-App-Kampagne mit Wertoptimierung prüfen, ob 28 Tage auswählbar sind. Für einen A/B-Test beide Varianten anhand desselben 28-Tage-ROAS vergleichen.",
+    "sources": [
+      {
+        "label": "Meta for Business",
+        "url": "https://ku-tr.facebook.com/business/news/28d-app-value-optimzation"
+      },
+      {
+        "label": "Search Engine Land",
+        "url": "https://searchengineland.com/meta-introduces-28-day-value-optimization-for-app-advertisers-503524"
+      }
+    ]
+  },
+  {
     "id": "youtube-masthead-content-shelf",
     "date": "2026-12-02",
     "platform": "Google Ads",
