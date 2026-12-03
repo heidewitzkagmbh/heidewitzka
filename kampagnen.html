@@ -185,6 +185,32 @@
 .hw-campaigns main > .section :is(.grid-3, .channel-link-grid, .case-study-grid, .blog-preview-grid) {
   gap: var(--campaign-card-gap);
 }
+.campaign-news-teaser {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: clamp(24px, 4vw, 48px);
+  border: 1px solid #aebfa9;
+  border-radius: 24px;
+  background: #edf4eb;
+  color: #172719;
+}
+.campaign-news-teaser h2 {
+  font-size: clamp(32px, 4vw, 52px);
+}
+.campaign-news-teaser p {
+  margin: 10px 0 0;
+  font-size: 17px;
+}
+.campaign-news-teaser:hover .btn {
+  text-decoration: underline;
+}
+.campaign-news-teaser:focus-visible {
+  outline: 2px solid #172719;
+  outline-offset: 4px;
+}
 .hw-campaigns .blog-preview .section-head > .blog-preview-intro { font-size: 16px; }
 .hw-campaigns .blog-preview-cta { justify-self: start; }
 .hw-campaigns main > .hw-contact {
@@ -424,6 +450,15 @@
     <div class="service-card-actions"><a class="btn" href="/shop/tag-manager-einrichten">Im Shop direkt buchen <span aria-hidden="true">↗</span></a> <a class="btn service-card-inquiry" href="/kontakt?service=tag-manager-einrichtung#projektanfrage">Unverbindliche Anfrage stellen <span aria-hidden="true">↗</span></a></div>
   </article>
 </div></div></section>
+<div class="wrap">
+  <a class="campaign-news-teaser" href="/news">
+    <div>
+      <h2>Ads News</h2>
+      <p>Aktuelle Änderungen bei Google Ads, Meta und weiteren Werbeplattformen.</p>
+    </div>
+    <span class="btn">Zu den Ads News</span>
+  </a>
+</div>
 <section class="section campaign-faq-section"><div class="wrap">
 <div class="section-head campaign-faq-head">
 <div>
