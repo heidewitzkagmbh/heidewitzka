@@ -1,5 +1,41 @@
 [
   {
+    "id": "youtube-masthead-content-shelf",
+    "date": "2026-12-02",
+    "platform": "Google Ads",
+    "topic": "YouTube-Platzierungen",
+    "status": "Am 2. Dezember berichtet · von Google dokumentiert",
+    "title": "YouTube-Masthead auf TV-Geräten bekommt eine Videoleiste",
+    "summary": "Beim Masthead mit Content Shelf kann auf TV-Geräten neben dem Hauptvideo eine Leiste mit zwei bis fünf ergänzenden Videos erscheinen. Google beschreibt dafür verschiedene Einsatzvarianten, etwa begleitende Videos rund um einen Markenmoment.",
+    "action": "Bei einer geplanten Masthead-Buchung prüfen, ob der Content Shelf für die gewünschte TV-Auslieferung buchbar ist und welche Videos den Hauptspot sinnvoll ergänzen.",
+    "sources": [
+      {
+        "label": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/9709826"
+      },
+      {
+        "label": "The PPC Times",
+        "url": "https://ppctimes.com/news/youtube-masthead-content-shelf-tv"
+      }
+    ]
+  },
+  {
+    "id": "chatgpt-ads-reichweite-frequenz-reporting",
+    "date": "2026-11-26",
+    "platform": "ChatGPT Ads",
+    "topic": "Reporting",
+    "status": "Fachbericht zur OpenAI-Ankündigung",
+    "title": "ChatGPT Ads ergänzt Reichweite und Frequenz im Reporting",
+    "summary": "Laut Search Engine Land hat OpenAI für Ads Manager und Ads API zusätzliche Reichweitenmetriken angekündigt, darunter Reichweite, Frequenz und Kennzahlen für eindeutige Klickende.",
+    "action": "Nachsehen, ob die zusätzlichen Spalten schon sichtbar sind. Bei Reichweitenkampagnen Frequenz und Impressionen gemeinsam auswerten.",
+    "sources": [
+      {
+        "label": "Search Engine Land",
+        "url": "https://searchengineland.com/chatgpt-ads-adds-audience-metrics-and-expands-business-agents-503051"
+      }
+    ]
+  },
+  {
     "id": "pinterest-inventar-fur-microsoft-ads",
     "date": "2026-11-23",
     "platform": "Pinterest",
@@ -16,6 +52,38 @@
     ]
   },
   {
+    "id": "microsoft-ads-bing-ai-uebersichten",
+    "date": "2026-11-19",
+    "platform": "Microsoft Ads",
+    "topic": "Suchplatzierungen",
+    "status": "Laut Microsoft verfügbar · außer China",
+    "title": "Microsoft Ads können neben KI-Antworten auf Bing erscheinen",
+    "summary": "Bing kann Anzeigen neben seinen KI-generierten Übersichten ausspielen. Microsoft nennt dafür bestehende Kampagnen, darunter Performance Max und Suchkampagnen mit AI Max. Eine separate Kampagne für die Platzierung ist nicht erforderlich.",
+    "action": "Bei aktiven Performance-Max- und AI-Max-Kampagnen prüfen, welche Segmentierung die Berichte für diese Auslieferung anbieten.",
+    "sources": [
+      {
+        "label": "Microsoft Advertising",
+        "url": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november#show-up-next-to-ai-powered-answers-with-ads-in-ai-overviews-on-bing"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-ai-max-url-inclusions",
+    "date": "2026-11-19",
+    "platform": "Microsoft Ads",
+    "topic": "Suchausrichtung und Zielseiten",
+    "status": "Im Rollout",
+    "title": "Microsoft AI Max bekommt URL-Einschlüsse",
+    "summary": "URL-Einschlüsse geben AI Max für Search vor, welche Teile einer Website es für Zielseiten, automatisierte Anzeigentexte und die Zuordnung zu Suchanfragen heranziehen kann. Die Einstellung gehört zur Erweiterung der finalen URL.",
+    "action": "Wenn die Option sichtbar ist, die für eine Kampagne relevanten Angebotsseiten hinterlegen und die tatsächlichen Zielseiten im Bericht kontrollieren.",
+    "sources": [
+      {
+        "label": "Microsoft Advertising",
+        "url": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november#steer-ai-max-to-the-right-pages-with-new-url-inclusion-controls"
+      }
+    ]
+  },
+  {
     "id": "mehr-platzierungen-und-formate-im-tiktok-brand-safety-monitoring",
     "date": "2026-11-11",
     "platform": "TikTok",
@@ -28,6 +96,38 @@
       {
         "label": "Integral Ad Science",
         "url": "https://integralads.com/news/ias-brings-total-media-quality-coverage-to-capcut-and-tiktoks-advertising-experiences/"
+      }
+    ]
+  },
+  {
+    "id": "google-demand-gen-display-anzeigengruppe",
+    "date": "2026-11-09",
+    "platform": "Google Ads",
+    "topic": "Demand Gen und Display",
+    "status": "Umstellung ab der Woche des 1. Dezember",
+    "title": "Demand Gen steuert Display auf Anzeigengruppenebene",
+    "summary": "Google verlagert die Display-Steuerung bei Demand Gen auf die Kanaloptionen der Anzeigengruppe. Bei der API ändert sich der Standardwert auf Kampagnenebene, die reguläre Standardauslieferung bleibt laut Google gleich.",
+    "action": "In bestehenden Kampagnen und Vorlagen die Kanalsteuerung jeder Anzeigengruppe prüfen. Automatisierte Kampagnenerstellung auf die neue Einstellung umstellen.",
+    "sources": [
+      {
+        "label": "Google for Developers",
+        "url": "https://developers.google.com/ads/blog/posts/2026/11/display-targeting-changes-in-demand-gen"
+      }
+    ]
+  },
+  {
+    "id": "chatgpt-ads-ziel-cpa-cpc",
+    "date": "2026-11-09",
+    "platform": "ChatGPT Ads",
+    "topic": "Gebotsstrategien",
+    "status": "Für neue passende Kampagnen verfügbar",
+    "title": "ChatGPT Ads führt Ziel-CPA und Ziel-CPC ein",
+    "summary": "Seit dem 9. November steht in neuen Conversion-Kampagnen ein Ziel-CPA und in neuen Klickkampagnen ein Ziel-CPC zur Verfügung. Beide geben durchschnittliche Zielkosten vor. OpenAI nennt den 1. Januar 2027 als Ablösetermin der bisherigen Höchstgebote für bestehende Kampagnen.",
+    "action": "Kampagnen mit Max Bid oder Max CPC identifizieren und realistische Startziele aus bisher gemessenen Kosten ableiten.",
+    "sources": [
+      {
+        "label": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001634-bidding-strategies-and-how-pricing-works-in-chatgpt-ads"
       }
     ]
   },
@@ -100,6 +200,38 @@
     ]
   },
   {
+    "id": "google-ai-mode-zehn-weitere-maerkte",
+    "date": "2026-10-28",
+    "platform": "Google Ads",
+    "topic": "Suchplatzierungen",
+    "status": "Ausweitung auf weitere Märkte",
+    "title": "Google erweitert Anzeigen im KI-Modus auf zehn Märkte",
+    "summary": "Google kündigte die Ausweitung unter anderem auf Australien, Kanada, Indien und Singapur an. Für die USA nannte Google zusätzlich Anzeigen bei Folgefragen im KI-Modus. Deutschland steht in dieser Ausweitungsliste nicht.",
+    "action": "Bei Kampagnen für die genannten Märkte die aktuelle Verfügbarkeit und vorhandene Berichtsmöglichkeiten prüfen.",
+    "sources": [
+      {
+        "label": "Google Ads & Commerce",
+        "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-pmax-ausrichtung-ausschluesse",
+    "date": "2026-10-28",
+    "platform": "Microsoft Ads",
+    "topic": "Zielgruppen und Ausschlüsse",
+    "status": "Teilweise allgemein verfügbar · teils Pilot",
+    "title": "Microsoft Performance Max bekommt mehr Targeting-Kontrollen",
+    "summary": "Alter und Geschlecht lassen sich laut Microsoft allgemein ein- und ausschließen. Geräte-Targeting wurde für die Folgewochen angekündigt. Zielgruppenausschlüsse und feinere Markenausschlüsse befanden sich zum Zeitpunkt der Meldung in Pilotphasen.",
+    "action": "In Performance Max prüfen, welche demografischen Filter und Geräteoptionen sichtbar sind. Zielgruppenausschlüsse nur einplanen, wenn sie im Konto freigeschaltet sind.",
+    "sources": [
+      {
+        "label": "Microsoft Advertising",
+        "url": "https://learningcenter.about.ads.microsoft.com/en/blog/post/october-2026/build-steer-and-measure-your-campaigns-with-ai-whats-new-in-microsoft-advertising-this-october"
+      }
+    ]
+  },
+  {
     "id": "meta-stellt-manuelle-platzierungsausschlusse-bei-performance-kampagnen-um",
     "date": "2026-10-27",
     "platform": "Meta",
@@ -120,6 +252,22 @@
     ]
   },
   {
+    "id": "chatgpt-ads-multi-image-beta",
+    "date": "2026-10-26",
+    "platform": "ChatGPT Ads",
+    "topic": "Werbemittel",
+    "status": "Offene Beta",
+    "title": "ChatGPT Ads testet Anzeigen mit mehreren Bildern",
+    "summary": "OpenAI hat das Mehrbildformat im Ads Manager in die offene Beta gebracht. Standardkampagnen mit Reichweiten-, Klick- oder Conversion-Ziel können vier bis sechs quadratische Bilder in einer Anzeige nutzen. Alle Bilder führen zur selben Zielseite.",
+    "action": "Wenn die Option sichtbar ist, eine Einzelbildanzeige und eine Mehrbildanzeige mit derselben Botschaft und Zielseite vergleichen.",
+    "sources": [
+      {
+        "label": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001212-creating-ads-for-chatgpt-ads"
+      }
+    ]
+  },
+  {
     "id": "meta-erganzt-alter-und-geschlecht-als-signale-pro-werbemittel",
     "date": "2026-10-19",
     "platform": "Meta",
@@ -136,6 +284,22 @@
       {
         "label": "Fachbericht",
         "url": "https://www.socialmediatoday.com/news/meta-offers-creative-targeting-for-ads/833672/"
+      }
+    ]
+  },
+  {
+    "id": "google-ads-kanalpriorisierung",
+    "date": "2026-10-15",
+    "platform": "Google Ads",
+    "topic": "Kanäle und Budget",
+    "status": "Schrittweiser Rollout",
+    "title": "Google Ads lässt Kanäle unterschiedlich priorisieren",
+    "summary": "Google rollt Kanalprioritäten für Search, Shopping, Performance Max und Demand Gen aus. Für niedrig priorisierte Kanäle gibt es in unterstützten Kampagnentypen eine angestrebte tägliche Budgetobergrenze. Demand Gen unterstützt die Priorisierung ohne diese Budgetzuteilung.",
+    "action": "Bei Search und Performance Max prüfen, ob sich Suchpartner oder das Displaynetzwerk niedriger priorisieren lassen. Die tatsächliche Ausgabenverteilung danach im Blick behalten.",
+    "sources": [
+      {
+        "label": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/18385152"
       }
     ]
   },
