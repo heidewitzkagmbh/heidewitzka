@@ -1,5 +1,25 @@
 [
   {
+    "id": "google-shopping-ads-pause-italien-dezember-2026",
+    "date": "2026-12-03",
+    "platform": "Google Ads",
+    "topic": "Shopping-Platzierungen und Länder-Targeting",
+    "status": "Angekündigte Pause in Italien ab 16. Dezember",
+    "title": "Google pausiert Shopping-Anzeigen in Italien ab 16. Dezember",
+    "summary": "Google setzt in Italien ab dem Morgen des 16. Dezember 2026 Shopping-Anzeigen von Händlern und Preisvergleichsdiensten (CSS) sowie Anzeigen mit lokalem Inventar aus. Betroffen sind die Google-Suche, die Bildersuche und Google Lens. Kostenlose Einträge in der Google-Suche bleiben verfügbar. Ein Enddatum nennt Google noch nicht.",
+    "action": "In Shopping- und Performance-Max-Kampagnen mit Produktfeed die Länderberichte nach Italien filtern und den Anteil von Kosten und Umsatz prüfen. Bei Kampagnen für mehrere Märkte das Italien-Budget separat bewerten.",
+    "sources": [
+      {
+        "label": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/2454022?hl=en"
+      },
+      {
+        "label": "The PPC Times · Originalmitteilung von Google",
+        "url": "https://ppctimes.com/news/google-shopping-ads-italy-removed-interim-injunction"
+      }
+    ]
+  },
+  {
     "id": "meta-app-kaufwert-28-tage",
     "date": "2026-12-02",
     "platform": "Meta",
