@@ -1,5 +1,25 @@
 [
   {
+    "id": "google-pmax-zielseitenbilder-standard",
+    "date": "2026-12-04",
+    "platform": "Google Ads",
+    "topic": "Performance Max und Asset-Optimierung",
+    "status": "Neuer Standard für neue Kampagnen laut Google",
+    "title": "Neue Performance-Max-Kampagnen übernehmen standardmäßig Bilder von Zielseiten",
+    "summary": "Laut Google gilt ab dem 4. Dezember 2026 für neu erstellte Performance-Max-Kampagnen standardmäßig die automatische Übernahme von Zielseitenbildern. Das betrifft die Google-Ads-Oberfläche, den Editor und die API und gilt auch bei deaktivierten dynamischen Bildern auf Kontoebene.",
+    "action": "Bei neu angelegten Performance-Max-Kampagnen in der Asset-Optimierung die Einstellung für Zielseitenbilder prüfen und bei Bedarf auf Kampagnenebene deaktivieren.",
+    "sources": [
+      {
+        "label": "Google Advertising and Measurement Developer Blog",
+        "url": "https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in"
+      },
+      {
+        "label": "PPC Land",
+        "url": "https://ppc.land/google-turns-on-pmax-image-extraction-by-default-from-december-4/"
+      }
+    ]
+  },
+  {
     "id": "google-shopping-ads-pause-italien-dezember-2026",
     "date": "2026-12-03",
     "platform": "Google Ads",
