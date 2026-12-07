@@ -101,7 +101,66 @@
   }
 }
 
-.linkedin-target-grid{display:grid;gap:24px;align-items:start}.linkedin-target-grid .card{min-width:0}.linkedin-target-table{width:100%;border-collapse:collapse;font-size:clamp(18px,1.5vw,20px);line-height:1.6;text-align:left}.linkedin-target-table td,.linkedin-target-table th{padding:10px 0;border-bottom:1px solid #e2e2dc;vertical-align:top}.linkedin-target-table td:last-child,.linkedin-target-table th:last-child{padding-left:12px;white-space:nowrap}.linkedin-target-table tr:last-child td{border-bottom:0}.linkedin-targeting .target-yes{color:#087344;font-weight:600}.linkedin-targeting .target-no{color:#a42c32;font-weight:600}.linkedin-target-note{font-size:clamp(18px,1.5vw,20px);line-height:1.6;color:#555;margin:20px 0 36px}.linkedin-target-examples{margin:0 0 20px}.linkedin-targeting .grid-3 .card p+p{margin-top:12px}@media(min-width:850px){.linkedin-target-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.linkedin-target-grid {
+  display: grid;
+  gap: 24px;
+  align-items: start;
+}
+.linkedin-target-grid .card { min-width: 0; }
+.linkedin-target-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: clamp(18px, 1.5vw, 20px);
+  line-height: 1.5;
+  text-align: left;
+}
+.linkedin-target-table td,
+.linkedin-target-table th {
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e2dc;
+  vertical-align: top;
+}
+.linkedin-target-table td:last-child,
+.linkedin-target-table th:last-child {
+  padding-left: 12px;
+  text-align: right;
+}
+.linkedin-target-table td { overflow-wrap: anywhere; }
+.linkedin-target-table small {
+  display: block;
+  margin-top: 4px;
+  color: #555;
+  font-size: .9em;
+}
+.linkedin-targeting [hidden] { display: none !important; }
+.linkedin-more-targets {
+  margin-bottom: 20px;
+  white-space: normal;
+  text-align: left;
+}
+.linkedin-target-note {
+  max-width: 85ch;
+  margin: 20px 0 36px;
+  color: #555;
+  font-size: clamp(18px, 1.5vw, 20px);
+  line-height: 1.6;
+}
+.linkedin-target-favorites > h3 {
+  margin: 0 0 20px;
+  font-size: clamp(24px, 3vw, 34px);
+}
+.linkedin-target-favorites h4 {
+  margin: 0 0 12px;
+  font-size: clamp(20px, 2vw, 24px);
+}
+.linkedin-target-favorites .linkedin-target-recipe {
+  margin-bottom: 12px;
+  color: #075f3a;
+  font-weight: 600;
+}
+@media (min-width: 850px) {
+  .linkedin-target-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .linkedin-sales-navigator p{font-size:clamp(18px,1.5vw,20px);line-height:1.6}.linkedin-sales-transfer{max-width:80ch;margin:0 0 24px}.linkedin-sales-navigator{scroll-margin-top:110px}
 .linkedin-sales-navigator .section-head h2{max-width:26ch;text-wrap:balance}
 .linkedin-sales-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:clamp(24px,4vw,56px);align-items:start;margin-bottom:32px}.linkedin-sales-copy>p{max-width:66ch;margin:0;color:#555}.linkedin-sales-copy>p+p{margin-top:24px}.linkedin-sales-copy>.insight-more{margin-top:24px}.linkedin-sales-preview{margin:0;min-width:0}.linkedin-sales-preview a{display:block;cursor:zoom-in;border-radius:16px;overflow:hidden;border:1px solid #d5dae0;background:#fff}.linkedin-sales-preview img{display:block;width:100%;height:auto}.linkedin-sales-preview figcaption{margin-top:12px;font-size:18px;line-height:1.5;color:#59616b}.linkedin-sales-preview a:focus-visible{outline:3px solid #0a66c2;outline-offset:4px}
@@ -222,7 +281,148 @@
     <a class="btn" href="/kontakt?service=linkedin#projektanfrage">LinkedIn-Kampagne besprechen <span aria-hidden="true">↗</span></a>
   <div class="format-spec-cta" style="margin-top:24px"><a class="btn" href="/kampagnen/linkedin/spezifikationen">Werbemittelspezifikationen ansehen <span aria-hidden="true">↗</span></a></div>
 </div></section>
-<section class="section linkedin-targeting" id="linkedin-targeting" aria-labelledby="linkedin-target-heading"><div class="wrap"><div class="section-head"><div><div class="eyebrow">LinkedIn Audience Targeting</div><h2 id="linkedin-target-heading">LinkedIn Ads: Welche Targeting-Kombinationen sind möglich?</h2></div><p>Nicht alle Zielgruppenmerkmale lassen sich beliebig kombinieren. Bei einer UND-Verknüpfung müssen Mitglieder alle ausgewählten Kriterien gleichzeitig erfüllen. Die richtige Auswahl bestimmt Präzision und Reichweite Ihrer Kampagne.</p></div><div class="linkedin-target-grid"><article class="card"><div class="card-pad"><h3>Mögliche Kombinationen</h3><table class="linkedin-target-table"><thead><tr><th scope="col">Kombination</th><th scope="col">Möglich</th></tr></thead><tbody><tr><td>Jobtitel + Branche</td><td class="target-yes">✓ Ja</td></tr><tr><td>Jobtitel + Unternehmensgröße</td><td class="target-yes">✓ Ja</td></tr><tr><td>Jobtitel + Unternehmen</td><td class="target-yes">✓ Ja</td></tr><tr><td>Jobtitel + Berufserfahrung</td><td class="target-yes">✓ Ja</td></tr><tr><td>Jobtitel + Kenntnisse</td><td class="target-yes">✓ Ja</td></tr><tr><td>Tätigkeitsbereich + Karrierestufe</td><td class="target-yes">✓ Ja</td></tr><tr><td>Tätigkeitsbereich + Branche</td><td class="target-yes">✓ Ja</td></tr></tbody><tbody id="linkedin-pairs-extra" hidden><tr><td>Tätigkeitsbereich + Unternehmensgröße</td><td class="target-yes">✓ Ja</td></tr><tr><td>Karrierestufe + Branche</td><td class="target-yes">✓ Ja</td></tr><tr><td>Karrierestufe + Unternehmensgröße</td><td class="target-yes">✓ Ja</td></tr><tr><td>Karrierestufe + Kenntnisse</td><td class="target-yes">✓ Ja</td></tr><tr><td>Branche + Unternehmensgröße</td><td class="target-yes">✓ Ja</td></tr><tr><td>Unternehmen + Karrierestufe</td><td class="target-yes">✓ Ja</td></tr><tr><td>Unternehmen + Tätigkeitsbereich</td><td class="target-yes">✓ Ja</td></tr><tr><td>Kenntnisse + Berufserfahrung</td><td class="target-yes">✓ Ja</td></tr><tr><td>Unternehmensliste (ABM) + Jobtitel</td><td class="target-yes">✓ Ja</td></tr><tr><td>Unternehmensliste (ABM) + Karrierestufe</td><td class="target-yes">✓ Ja</td></tr><tr><td>Website-Retargeting + Jobtitel</td><td class="target-yes">✓ Ja</td></tr><tr><td>Website-Retargeting + Karrierestufe</td><td class="target-yes">✓ Ja</td></tr></tbody></table><button type="button" class="btn linkedin-more-targets" aria-expanded="false" aria-controls="linkedin-pairs-extra" data-count="19" style="margin-top:16px">Alle 19 Kombinationen anzeigen <span aria-hidden="true">+</span></button></div></article><article class="card"><div class="card-pad"><h3>Nicht mögliche Kombinationen</h3><table class="linkedin-target-table"><thead><tr><th scope="col">Kombination</th><th scope="col">Möglich</th></tr></thead><tbody><tr><td>Jobtitel + Karrierestufe</td><td class="target-no">✕ Nein</td></tr><tr><td>Jobtitel + Tätigkeitsbereich</td><td class="target-no">✕ Nein</td></tr><tr><td>Unternehmensname + Branche</td><td class="target-no">✕ Nein</td></tr><tr><td>Unternehmensname + Unternehmensgröße</td><td class="target-no">✕ Nein</td></tr><tr><td>Website-Retargeting + Mitgliederinteressen</td><td class="target-no">✕ Nein</td></tr><tr><td>Website-Retargeting + Mitgliederverhalten</td><td class="target-no">✕ Nein</td></tr><tr><td>Kontaktliste + Mitgliederverhalten</td><td class="target-no">✕ Nein</td></tr></tbody></table></div></article></div><p class="linkedin-target-note">Die Übersicht zeigt ausgewählte UND-Verknüpfungen einschließender Kriterien im klassischen Kampagnen-Setup. Kampagnentyp, Region und verfügbare Zielgruppengröße können die Auswahl zusätzlich einschränken. <a href="https://learn.microsoft.com/en-us/linkedin/shared/references/v2/ads/targeting-criteria-facet-urns">Quelle: LinkedIn Marketing API</a> · Stand: 02.12.2026.</p><div class="linkedin-triple-targeting" style="margin:36px 0"><h3>Drei Targeting-Merkmale gezielt verbinden</h3><p style="font-size:clamp(18px,1.5vw,20px);line-height:1.6">Eine dritte UND-Bedingung ist sinnvoll, wenn sie die geschäftliche Relevanz erhöht: etwa Tätigkeitsbereich, Entscheidungsebene und Unternehmensgröße. Sie verkleinert jedoch die verfügbare Zielgruppe. Prüfen Sie deshalb die geschätzte Reichweite und das geplante Budget. Ein unzulässiges Merkmalspaar bleibt auch mit einem dritten Merkmal unzulässig.</p><div class="linkedin-target-grid"><article class="card"><div class="card-pad"><h4>Grundsätzlich mögliche Kombinationen</h4><table class="linkedin-target-table"><thead><tr><th scope="col">Dreierkombination</th><th scope="col">Möglich</th></tr></thead><tbody><tr><td>Tätigkeitsbereich + Karrierestufe + Branche<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Beispiel: IT-Leitung in der Industrie</small></td><td class="target-yes">✓ Ja</td></tr><tr><td>Tätigkeitsbereich + Karrierestufe + Unternehmensgröße<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Beispiel: Entscheider im Mittelstand</small></td><td class="target-yes">✓ Ja</td></tr><tr><td>Jobtitel + Branche + Unternehmensgröße<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Beispiel: Einkaufsleiter in größeren Industriebetrieben</small></td><td class="target-yes">✓ Ja</td></tr><tr><td>Jobtitel + Kenntnisse + Berufserfahrung<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Beispiel: Erfahrene IT-Spezialisten</small></td><td class="target-yes">✓ Ja</td></tr><tr><td>Karrierestufe + Kenntnisse + Branche<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Beispiel: Führungskräfte mit Cybersecurity-Kenntnissen</small></td><td class="target-yes">✓ Ja</td></tr><tr><td>Tätigkeitsbereich + Branche + Unternehmensgröße<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Beispiel: Einkauf in mittelständischen Industriebetrieben</small></td><td class="target-yes">✓ Ja</td></tr><tr><td>Unternehmensname + Tätigkeitsbereich + Karrierestufe<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Beispiel: Entscheider bei konkreten Wunschkunden</small></td><td class="target-yes">✓ Ja</td></tr><tr><td>Unternehmensliste (ABM) + Tätigkeitsbereich + Karrierestufe<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Beispiel: Buying Center ausgewählter Firmen</small></td><td class="target-yes">✓ Ja</td></tr></tbody><tbody id="linkedin-triples-extra" hidden><tr><td>Unternehmensliste (ABM) + Jobtitel + Kenntnisse<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Beispiel: Fachspezialisten bei Wunschkunden</small></td><td class="target-yes">✓ Ja</td></tr><tr><td>Website-Retargeting + Tätigkeitsbereich + Karrierestufe<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Beispiel: Interessierte Entscheider erneut erreichen</small></td><td class="target-yes">✓ Ja</td></tr><tr><td>Website-Retargeting + Jobtitel + Unternehmensgröße<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Beispiel: Relevante Websitebesucher eingrenzen</small></td><td class="target-yes">✓ Ja</td></tr><tr><td>Kenntnisse + Berufserfahrung + Branche<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Beispiel: Erfahrene Branchenexperten</small></td><td class="target-yes">✓ Ja</td></tr></tbody></table><button type="button" class="btn linkedin-more-targets" aria-expanded="false" aria-controls="linkedin-triples-extra" data-count="12" style="margin-top:16px">Alle 12 Kombinationen anzeigen <span aria-hidden="true">+</span></button></div></article><article class="card"><div class="card-pad"><h4>Nicht mögliche Kombinationen</h4><table class="linkedin-target-table"><thead><tr><th scope="col">Dreierkombination</th><th scope="col">Möglich</th></tr></thead><tbody><tr><td>Jobtitel + Karrierestufe + Branche<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Konflikt: Jobtitel und Karrierestufe</small></td><td class="target-no">✕ Nein</td></tr><tr><td>Jobtitel + Tätigkeitsbereich + Unternehmensgröße<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Konflikt: Jobtitel und Tätigkeitsbereich</small></td><td class="target-no">✕ Nein</td></tr><tr><td>Jobtitel + Tätigkeitsbereich + Karrierestufe<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Konflikt: Jobtitel mit beiden Rollenmerkmalen</small></td><td class="target-no">✕ Nein</td></tr><tr><td>Unternehmensname + Branche + Jobtitel<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Konflikt: Unternehmensname und Branche</small></td><td class="target-no">✕ Nein</td></tr><tr><td>Unternehmensname + Unternehmensgröße + Karrierestufe<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Konflikt: Unternehmensname und Unternehmensgröße</small></td><td class="target-no">✕ Nein</td></tr><tr><td>Website-Retargeting + Mitgliederinteressen + Jobtitel<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Konflikt: Website-Retargeting und Interessen</small></td><td class="target-no">✕ Nein</td></tr><tr><td>Website-Retargeting + Mitgliederverhalten + Karrierestufe<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Konflikt: Website-Retargeting und Verhalten</small></td><td class="target-no">✕ Nein</td></tr><tr><td>Kontaktliste + Mitgliederverhalten + Branche<small style="display:block;color:#555;margin-top:4px;font-size:inherit">Konflikt: Kontaktliste und Verhalten</small></td><td class="target-no">✕ Nein</td></tr></tbody></table></div></article></div><p class="linkedin-target-note">Die positiven Beispiele sind aus den dokumentierten Kombinationsregeln abgeleitet, nicht einzeln im Campaign Manager getestet. Standort und weitere Pflichtangaben sind nicht mitgezählt. Je nach Kampagnentyp und Region können zusätzliche Einschränkungen gelten.</p></div><style>.linkedin-triple-targeting summary::-webkit-details-marker{display:none}.linkedin-triple-targeting summary::marker{content:""}.linkedin-triple-targeting[open] summary span{display:inline-block;transform:rotate(45deg)}.linkedin-triple-targeting h4{font-size:clamp(18px,2vw,24px);margin:0 0 16px}.linkedin-triple-targeting .linkedin-target-grid{margin-top:24px}</style><h3 class="linkedin-target-examples">Vom Wunschkunden zur passenden Zielgruppe</h3><div class="grid-3"><article class="card"><div class="card-pad"><div class="eyebrow">IT &amp; Cybersecurity</div><h3>IT-Entscheider im Mittelstand</h3><p><strong class="target-no">✕ Nicht möglich:</strong> IT-Leiter + Karrierestufe</p><p><strong class="target-yes">✓ Alternative:</strong> Informationstechnologie + Manager/Director/CXO + 51–500 Mitarbeiter</p></div></article><article class="card"><div class="card-pad"><div class="eyebrow">Industrie &amp; Maschinenbau</div><h3>Einkaufsverantwortliche erreichen</h3><p><strong class="target-no">✕ Nicht möglich:</strong> Einkaufsleiter + Karrierestufe</p><p><strong class="target-yes">✓ Alternative:</strong> Einkauf + Manager/Director + Maschinenbau</p></div></article><article class="card"><div class="card-pad"><div class="eyebrow">Account-Based Marketing</div><h3>Entscheider ausgewählter Unternehmen</h3><p><strong class="target-no">✕ Nicht möglich:</strong> Unternehmensname + Unternehmensgröße</p><p><strong class="target-yes">✓ Alternative:</strong> Vorab gefilterte Unternehmensliste + Tätigkeitsbereich + Karrierestufe</p></div></article></div></div><style>.linkedin-target-table tbody[hidden]{display:none!important}.linkedin-more-targets{white-space:normal;text-align:left}.linkedin-triple-targeting .linkedin-target-grid{margin-top:24px}</style><script>(function(){document.querySelectorAll('.linkedin-more-targets').forEach(function(b){b.addEventListener('click',function(){const t=document.getElementById(b.getAttribute('aria-controls'));if(!t)return;const open=b.getAttribute('aria-expanded')==='true';t.hidden=open;b.setAttribute('aria-expanded',String(!open));b.textContent=open?'Alle '+b.dataset.count+' Kombinationen anzeigen +':'Weniger Kombinationen anzeigen −'})})})();</script></section>
+<section class="section linkedin-targeting" id="linkedin-targeting" aria-labelledby="linkedin-target-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">LinkedIn Audience Targeting</div>
+        <h2 id="linkedin-target-heading">LinkedIn Ads: Welche Targeting-Kombinationen sind möglich?</h2>
+      </div>
+      <p>Hier sehen Sie, welche zwei oder drei Merkmale Sie im klassischen Kampagnen-Setup per UND verknüpfen können. LinkedIn erreicht damit Mitglieder, die alle ausgewählten Merkmale erfüllen.</p>
+    </div>
+
+    <button type="button" class="btn linkedin-more-targets" aria-expanded="false" aria-controls="linkedin-target-possible linkedin-target-impossible" hidden>
+      <span data-target-toggle-label>Alle 46 Kombinationen anzeigen</span> <span data-target-toggle-icon aria-hidden="true">+</span>
+    </button>
+    <div class="linkedin-target-grid">
+      <article class="card">
+        <div class="card-pad">
+          <h3 id="linkedin-target-possible-heading">Mögliche Kombinationen</h3>
+          <table class="linkedin-target-table" id="linkedin-target-possible" aria-labelledby="linkedin-target-possible-heading">
+            <thead>
+              <tr><th scope="col">Kombination</th><th scope="col">Merkmale</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Jobtitel + Branche</td><td>2</td></tr>
+              <tr><td>Jobtitel + Unternehmensgröße</td><td>2</td></tr>
+              <tr data-target-extra><td>Jobtitel + Unternehmen</td><td>2</td></tr>
+              <tr data-target-extra><td>Jobtitel + Berufserfahrung</td><td>2</td></tr>
+              <tr data-target-extra><td>Jobtitel + Kenntnisse</td><td>2</td></tr>
+              <tr><td>Tätigkeitsbereich + Karrierestufe</td><td>2</td></tr>
+              <tr data-target-extra><td>Tätigkeitsbereich + Branche</td><td>2</td></tr>
+              <tr data-target-extra><td>Tätigkeitsbereich + Unternehmensgröße</td><td>2</td></tr>
+              <tr data-target-extra><td>Karrierestufe + Branche</td><td>2</td></tr>
+              <tr data-target-extra><td>Karrierestufe + Unternehmensgröße</td><td>2</td></tr>
+              <tr data-target-extra><td>Karrierestufe + Kenntnisse</td><td>2</td></tr>
+              <tr data-target-extra><td>Branche + Unternehmensgröße</td><td>2</td></tr>
+              <tr data-target-extra><td>Unternehmen + Karrierestufe</td><td>2</td></tr>
+              <tr data-target-extra><td>Unternehmen + Tätigkeitsbereich</td><td>2</td></tr>
+              <tr data-target-extra><td>Kenntnisse + Berufserfahrung</td><td>2</td></tr>
+              <tr data-target-extra><td>Unternehmensliste (ABM) + Jobtitel</td><td>2</td></tr>
+              <tr data-target-extra><td>Unternehmensliste (ABM) + Karrierestufe</td><td>2</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Jobtitel</td><td>2</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Karrierestufe</td><td>2</td></tr>
+              <tr data-target-extra><td>Tätigkeitsbereich + Karrierestufe + Branche<small>IT-Leitung in der Industrie</small></td><td>3</td></tr>
+              <tr><td>Tätigkeitsbereich + Karrierestufe + Unternehmensgröße<small>Entscheider im Mittelstand</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Jobtitel + Branche + Unternehmensgröße<small>Einkaufsleiter in größeren Industriebetrieben</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Jobtitel + Kenntnisse + Berufserfahrung<small>Erfahrene IT-Spezialisten</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Karrierestufe + Kenntnisse + Branche<small>Führungskräfte mit Cybersecurity-Kenntnissen</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Tätigkeitsbereich + Branche + Unternehmensgröße<small>Einkauf in mittelständischen Industriebetrieben</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Unternehmensname + Tätigkeitsbereich + Karrierestufe<small>Entscheider bei konkreten Wunschkunden</small></td><td>3</td></tr>
+              <tr><td>Unternehmensliste (ABM) + Tätigkeitsbereich + Karrierestufe<small>Buying Center ausgewählter Firmen</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Unternehmensliste (ABM) + Jobtitel + Kenntnisse<small>Fachspezialisten bei Wunschkunden</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Tätigkeitsbereich + Karrierestufe<small>Interessierte Entscheider erneut erreichen</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Jobtitel + Unternehmensgröße<small>Relevante Websitebesucher eingrenzen</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Kenntnisse + Berufserfahrung + Branche<small>Erfahrene Branchenexperten</small></td><td>3</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-pad">
+          <h3 id="linkedin-target-impossible-heading">Nicht mögliche Kombinationen</h3>
+          <table class="linkedin-target-table" id="linkedin-target-impossible" aria-labelledby="linkedin-target-impossible-heading">
+            <thead>
+              <tr><th scope="col">Kombination</th><th scope="col">Merkmale</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Jobtitel + Karrierestufe</td><td>2</td></tr>
+              <tr><td>Jobtitel + Tätigkeitsbereich</td><td>2</td></tr>
+              <tr data-target-extra><td>Unternehmensname + Branche</td><td>2</td></tr>
+              <tr><td>Unternehmensname + Unternehmensgröße</td><td>2</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Mitgliederinteressen</td><td>2</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Mitgliederverhalten</td><td>2</td></tr>
+              <tr data-target-extra><td>Kontaktliste + Mitgliederverhalten</td><td>2</td></tr>
+              <tr><td>Jobtitel + Karrierestufe + Branche<small>Konflikt: Jobtitel und Karrierestufe</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Jobtitel + Tätigkeitsbereich + Unternehmensgröße<small>Konflikt: Jobtitel und Tätigkeitsbereich</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Jobtitel + Tätigkeitsbereich + Karrierestufe<small>Konflikt: Jobtitel mit beiden Rollenmerkmalen</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Unternehmensname + Branche + Jobtitel<small>Konflikt: Unternehmensname und Branche</small></td><td>3</td></tr>
+              <tr><td>Unternehmensname + Unternehmensgröße + Karrierestufe<small>Konflikt: Unternehmensname und Unternehmensgröße</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Mitgliederinteressen + Jobtitel<small>Konflikt: Website-Retargeting und Interessen</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Mitgliederverhalten + Karrierestufe<small>Konflikt: Website-Retargeting und Verhalten</small></td><td>3</td></tr>
+              <tr data-target-extra><td>Kontaktliste + Mitgliederverhalten + Branche<small>Konflikt: Kontaktliste und Verhalten</small></td><td>3</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </div>
+
+    <p class="linkedin-target-note">Die Übersicht beruht auf den dokumentierten Kombinationsregeln für einschließende Kriterien. Standort und weitere Pflichtangaben zählen hier separat. Prüfen Sie im Campaign Manager, welche Merkmale bei Ihrem Kampagnentyp und in Ihrer Region verfügbar sind und wie viele Mitglieder die Kombination erreicht. <a href="https://learn.microsoft.com/en-us/linkedin/shared/references/v2/ads/targeting-criteria-facet-urns">Quelle: LinkedIn Marketing API</a> · Stand: 02.12.2026.</p>
+
+    <div class="linkedin-target-favorites" aria-labelledby="linkedin-target-favorites">
+      <h3 id="linkedin-target-favorites">Unsere Favoriten-Kombinationen</h3>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-pad">
+            <div class="eyebrow">IT &amp; Cybersecurity</div>
+            <h4>IT-Entscheider im Mittelstand</h4>
+            <p class="linkedin-target-recipe">Informationstechnologie + Manager, Director oder CXO + 51–500 Mitarbeitende</p>
+            <p>Für Kampagnen, die IT-Verantwortliche in mittelständischen Unternehmen erreichen sollen.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-pad">
+            <div class="eyebrow">Industrie &amp; Maschinenbau</div>
+            <h4>Einkaufsverantwortliche im Maschinenbau</h4>
+            <p class="linkedin-target-recipe">Einkauf + Manager oder Director + Maschinenbau</p>
+            <p>Für Angebote, die sich gezielt an den Einkauf von Maschinenbauunternehmen richten.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-pad">
+            <div class="eyebrow">Account-Based Marketing</div>
+            <h4>Entscheider bei Wunschkunden</h4>
+            <p class="linkedin-target-recipe">Vorab gefilterte Unternehmensliste + Tätigkeitsbereich + Karrierestufe</p>
+            <p>Für Kampagnen mit einer konkreten Liste von Wunschkunden, bei denen Sie bestimmte Funktionen und Entscheidungsebenen erreichen wollen.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const section = document.getElementById('linkedin-targeting');
+      const toggle = section.querySelector('.linkedin-more-targets');
+      const extraRows = section.querySelectorAll('[data-target-extra]');
+      const label = toggle.querySelector('[data-target-toggle-label]');
+      const icon = toggle.querySelector('[data-target-toggle-icon]');
+      const collapsedLabel = label.textContent;
+
+      function setExpanded(expanded) {
+        extraRows.forEach(row => { row.hidden = !expanded; });
+        toggle.setAttribute('aria-expanded', String(expanded));
+        label.textContent = expanded ? 'Weniger Kombinationen anzeigen' : collapsedLabel;
+        icon.textContent = expanded ? '−' : '+';
+      }
+
+      setExpanded(false);
+      toggle.addEventListener('click', () => {
+        setExpanded(toggle.getAttribute('aria-expanded') === 'false');
+      });
+      toggle.hidden = false;
+    })();
+  </script>
+</section>
 <section class="section hw-soft linkedin-sales-navigator" id="linkedin-sales-navigator" aria-labelledby="linkedin-sales-heading">
   <div class="wrap">
     <div class="section-head">
