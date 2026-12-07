@@ -132,9 +132,17 @@
   color: #555;
   font-size: .9em;
 }
+.linkedin-target-yes,
+.linkedin-target-no {
+  white-space: nowrap;
+  font-weight: 600;
+}
+.linkedin-target-yes { color: #087344; }
+.linkedin-target-no { color: #a42c32; }
+#linkedin-target-possible-heading { scroll-margin-top: 110px; }
 .linkedin-targeting [hidden] { display: none !important; }
 .linkedin-more-targets {
-  margin-bottom: 20px;
+  margin-top: 20px;
   white-space: normal;
   text-align: left;
 }
@@ -291,49 +299,46 @@
       <p>Hier sehen Sie, welche zwei oder drei Merkmale Sie im klassischen Kampagnen-Setup per UND verknüpfen können. LinkedIn erreicht damit Mitglieder, die alle ausgewählten Merkmale erfüllen.</p>
     </div>
 
-    <button type="button" class="btn linkedin-more-targets" aria-expanded="false" aria-controls="linkedin-target-possible linkedin-target-impossible" hidden>
-      <span data-target-toggle-label>Alle 46 Kombinationen anzeigen</span> <span data-target-toggle-icon aria-hidden="true">+</span>
-    </button>
     <div class="linkedin-target-grid">
       <article class="card">
         <div class="card-pad">
-          <h3 id="linkedin-target-possible-heading">Mögliche Kombinationen</h3>
+          <h3 id="linkedin-target-possible-heading" tabindex="-1">Mögliche Kombinationen</h3>
           <table class="linkedin-target-table" id="linkedin-target-possible" aria-labelledby="linkedin-target-possible-heading">
             <thead>
-              <tr><th scope="col">Kombination</th><th scope="col">Merkmale</th></tr>
+              <tr><th scope="col">Kombination</th><th scope="col">Möglich</th></tr>
             </thead>
             <tbody>
-              <tr><td>Jobtitel + Branche</td><td>2</td></tr>
-              <tr><td>Jobtitel + Unternehmensgröße</td><td>2</td></tr>
-              <tr data-target-extra><td>Jobtitel + Unternehmen</td><td>2</td></tr>
-              <tr data-target-extra><td>Jobtitel + Berufserfahrung</td><td>2</td></tr>
-              <tr data-target-extra><td>Jobtitel + Kenntnisse</td><td>2</td></tr>
-              <tr><td>Tätigkeitsbereich + Karrierestufe</td><td>2</td></tr>
-              <tr data-target-extra><td>Tätigkeitsbereich + Branche</td><td>2</td></tr>
-              <tr data-target-extra><td>Tätigkeitsbereich + Unternehmensgröße</td><td>2</td></tr>
-              <tr data-target-extra><td>Karrierestufe + Branche</td><td>2</td></tr>
-              <tr data-target-extra><td>Karrierestufe + Unternehmensgröße</td><td>2</td></tr>
-              <tr data-target-extra><td>Karrierestufe + Kenntnisse</td><td>2</td></tr>
-              <tr data-target-extra><td>Branche + Unternehmensgröße</td><td>2</td></tr>
-              <tr data-target-extra><td>Unternehmen + Karrierestufe</td><td>2</td></tr>
-              <tr data-target-extra><td>Unternehmen + Tätigkeitsbereich</td><td>2</td></tr>
-              <tr data-target-extra><td>Kenntnisse + Berufserfahrung</td><td>2</td></tr>
-              <tr data-target-extra><td>Unternehmensliste (ABM) + Jobtitel</td><td>2</td></tr>
-              <tr data-target-extra><td>Unternehmensliste (ABM) + Karrierestufe</td><td>2</td></tr>
-              <tr data-target-extra><td>Website-Retargeting + Jobtitel</td><td>2</td></tr>
-              <tr data-target-extra><td>Website-Retargeting + Karrierestufe</td><td>2</td></tr>
-              <tr data-target-extra><td>Tätigkeitsbereich + Karrierestufe + Branche<small>IT-Leitung in der Industrie</small></td><td>3</td></tr>
-              <tr><td>Tätigkeitsbereich + Karrierestufe + Unternehmensgröße<small>Entscheider im Mittelstand</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Jobtitel + Branche + Unternehmensgröße<small>Einkaufsleiter in größeren Industriebetrieben</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Jobtitel + Kenntnisse + Berufserfahrung<small>Erfahrene IT-Spezialisten</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Karrierestufe + Kenntnisse + Branche<small>Führungskräfte mit Cybersecurity-Kenntnissen</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Tätigkeitsbereich + Branche + Unternehmensgröße<small>Einkauf in mittelständischen Industriebetrieben</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Unternehmensname + Tätigkeitsbereich + Karrierestufe<small>Entscheider bei konkreten Wunschkunden</small></td><td>3</td></tr>
-              <tr><td>Unternehmensliste (ABM) + Tätigkeitsbereich + Karrierestufe<small>Buying Center ausgewählter Firmen</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Unternehmensliste (ABM) + Jobtitel + Kenntnisse<small>Fachspezialisten bei Wunschkunden</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Website-Retargeting + Tätigkeitsbereich + Karrierestufe<small>Interessierte Entscheider erneut erreichen</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Website-Retargeting + Jobtitel + Unternehmensgröße<small>Relevante Websitebesucher eingrenzen</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Kenntnisse + Berufserfahrung + Branche<small>Erfahrene Branchenexperten</small></td><td>3</td></tr>
+              <tr><td>Jobtitel + Branche</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr><td>Jobtitel + Unternehmensgröße</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Jobtitel + Unternehmen</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Jobtitel + Berufserfahrung</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Jobtitel + Kenntnisse</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr><td>Tätigkeitsbereich + Karrierestufe</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Tätigkeitsbereich + Branche</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Tätigkeitsbereich + Unternehmensgröße</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Karrierestufe + Branche</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Karrierestufe + Unternehmensgröße</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Karrierestufe + Kenntnisse</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Branche + Unternehmensgröße</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Unternehmen + Karrierestufe</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Unternehmen + Tätigkeitsbereich</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Kenntnisse + Berufserfahrung</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Unternehmensliste (ABM) + Jobtitel</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Unternehmensliste (ABM) + Karrierestufe</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Jobtitel</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Karrierestufe</td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Tätigkeitsbereich + Karrierestufe + Branche<small>IT-Leitung in der Industrie</small></td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr><td>Tätigkeitsbereich + Karrierestufe + Unternehmensgröße<small>Entscheider im Mittelstand</small></td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Jobtitel + Branche + Unternehmensgröße<small>Einkaufsleiter in größeren Industriebetrieben</small></td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Jobtitel + Kenntnisse + Berufserfahrung<small>Erfahrene IT-Spezialisten</small></td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Karrierestufe + Kenntnisse + Branche<small>Führungskräfte mit Cybersecurity-Kenntnissen</small></td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Tätigkeitsbereich + Branche + Unternehmensgröße<small>Einkauf in mittelständischen Industriebetrieben</small></td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Unternehmensname + Tätigkeitsbereich + Karrierestufe<small>Entscheider bei konkreten Wunschkunden</small></td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr><td>Unternehmensliste (ABM) + Tätigkeitsbereich + Karrierestufe<small>Buying Center ausgewählter Firmen</small></td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Unternehmensliste (ABM) + Jobtitel + Kenntnisse<small>Fachspezialisten bei Wunschkunden</small></td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Tätigkeitsbereich + Karrierestufe<small>Interessierte Entscheider erneut erreichen</small></td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Jobtitel + Unternehmensgröße<small>Relevante Websitebesucher eingrenzen</small></td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
+              <tr data-target-extra><td>Kenntnisse + Berufserfahrung + Branche<small>Erfahrene Branchenexperten</small></td><td class="linkedin-target-yes"><span aria-hidden="true">✓</span> Ja</td></tr>
             </tbody>
           </table>
         </div>
@@ -343,29 +348,33 @@
           <h3 id="linkedin-target-impossible-heading">Nicht mögliche Kombinationen</h3>
           <table class="linkedin-target-table" id="linkedin-target-impossible" aria-labelledby="linkedin-target-impossible-heading">
             <thead>
-              <tr><th scope="col">Kombination</th><th scope="col">Merkmale</th></tr>
+              <tr><th scope="col">Kombination</th><th scope="col">Möglich</th></tr>
             </thead>
             <tbody>
-              <tr><td>Jobtitel + Karrierestufe</td><td>2</td></tr>
-              <tr><td>Jobtitel + Tätigkeitsbereich</td><td>2</td></tr>
-              <tr data-target-extra><td>Unternehmensname + Branche</td><td>2</td></tr>
-              <tr><td>Unternehmensname + Unternehmensgröße</td><td>2</td></tr>
-              <tr data-target-extra><td>Website-Retargeting + Mitgliederinteressen</td><td>2</td></tr>
-              <tr data-target-extra><td>Website-Retargeting + Mitgliederverhalten</td><td>2</td></tr>
-              <tr data-target-extra><td>Kontaktliste + Mitgliederverhalten</td><td>2</td></tr>
-              <tr><td>Jobtitel + Karrierestufe + Branche<small>Konflikt: Jobtitel und Karrierestufe</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Jobtitel + Tätigkeitsbereich + Unternehmensgröße<small>Konflikt: Jobtitel und Tätigkeitsbereich</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Jobtitel + Tätigkeitsbereich + Karrierestufe<small>Konflikt: Jobtitel mit beiden Rollenmerkmalen</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Unternehmensname + Branche + Jobtitel<small>Konflikt: Unternehmensname und Branche</small></td><td>3</td></tr>
-              <tr><td>Unternehmensname + Unternehmensgröße + Karrierestufe<small>Konflikt: Unternehmensname und Unternehmensgröße</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Website-Retargeting + Mitgliederinteressen + Jobtitel<small>Konflikt: Website-Retargeting und Interessen</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Website-Retargeting + Mitgliederverhalten + Karrierestufe<small>Konflikt: Website-Retargeting und Verhalten</small></td><td>3</td></tr>
-              <tr data-target-extra><td>Kontaktliste + Mitgliederverhalten + Branche<small>Konflikt: Kontaktliste und Verhalten</small></td><td>3</td></tr>
+              <tr><td>Jobtitel + Karrierestufe</td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr><td>Jobtitel + Tätigkeitsbereich</td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr data-target-extra><td>Unternehmensname + Branche</td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr><td>Unternehmensname + Unternehmensgröße</td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Mitgliederinteressen</td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Mitgliederverhalten</td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr data-target-extra><td>Kontaktliste + Mitgliederverhalten</td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr><td>Jobtitel + Karrierestufe + Branche<small>Konflikt: Jobtitel und Karrierestufe</small></td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr data-target-extra><td>Jobtitel + Tätigkeitsbereich + Unternehmensgröße<small>Konflikt: Jobtitel und Tätigkeitsbereich</small></td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr data-target-extra><td>Jobtitel + Tätigkeitsbereich + Karrierestufe<small>Konflikt: Jobtitel mit beiden Rollenmerkmalen</small></td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr data-target-extra><td>Unternehmensname + Branche + Jobtitel<small>Konflikt: Unternehmensname und Branche</small></td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr><td>Unternehmensname + Unternehmensgröße + Karrierestufe<small>Konflikt: Unternehmensname und Unternehmensgröße</small></td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Mitgliederinteressen + Jobtitel<small>Konflikt: Website-Retargeting und Interessen</small></td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr data-target-extra><td>Website-Retargeting + Mitgliederverhalten + Karrierestufe<small>Konflikt: Website-Retargeting und Verhalten</small></td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
+              <tr data-target-extra><td>Kontaktliste + Mitgliederverhalten + Branche<small>Konflikt: Kontaktliste und Verhalten</small></td><td class="linkedin-target-no"><span aria-hidden="true">✕</span> Nein</td></tr>
             </tbody>
           </table>
         </div>
       </article>
     </div>
+
+    <button type="button" class="btn linkedin-more-targets" aria-expanded="false" aria-controls="linkedin-target-possible linkedin-target-impossible" hidden>
+      <span data-target-toggle-label>Alle 46 Kombinationen anzeigen</span> <span data-target-toggle-icon aria-hidden="true">+</span>
+    </button>
 
     <p class="linkedin-target-note">Die Übersicht beruht auf den dokumentierten Kombinationsregeln für einschließende Kriterien. Standort und weitere Pflichtangaben zählen hier separat. Prüfen Sie im Campaign Manager, welche Merkmale bei Ihrem Kampagnentyp und in Ihrer Region verfügbar sind und wie viele Mitglieder die Kombination erreicht. <a href="https://learn.microsoft.com/en-us/linkedin/shared/references/v2/ads/targeting-criteria-facet-urns">Quelle: LinkedIn Marketing API</a> · Stand: 02.12.2026.</p>
 
@@ -407,6 +416,7 @@
       const label = toggle.querySelector('[data-target-toggle-label]');
       const icon = toggle.querySelector('[data-target-toggle-icon]');
       const collapsedLabel = label.textContent;
+      const tableHeading = document.getElementById('linkedin-target-possible-heading');
 
       function setExpanded(expanded) {
         extraRows.forEach(row => { row.hidden = !expanded; });
@@ -417,7 +427,13 @@
 
       setExpanded(false);
       toggle.addEventListener('click', () => {
-        setExpanded(toggle.getAttribute('aria-expanded') === 'false');
+        const expanding = toggle.getAttribute('aria-expanded') === 'false';
+        setExpanded(expanding);
+        if (expanding) {
+          tableHeading.focus();
+        } else {
+          toggle.scrollIntoView({ block: 'nearest' });
+        }
       });
       toggle.hidden = false;
     })();
