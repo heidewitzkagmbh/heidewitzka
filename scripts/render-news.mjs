@@ -9,8 +9,9 @@ const date = new Intl.DateTimeFormat('de-DE', {
 const month = new Intl.DateTimeFormat('de-DE', {
   month: 'long', year: 'numeric', timeZone: 'UTC',
 });
-const entries = JSON.parse(fs.readFileSync('news-feed.json', 'utf8'));
-const cards = entries.sort((a, b) => b.date.localeCompare(a.date)).map(entry => {
+const entries = JSON.parse(fs.readFileSync('news-feed.json', 'utf8'))
+  .sort((a, b) => b.date.localeCompare(a.date));
+const cards = entries.map(entry => {
   const monthOnly = entry.date.length === 7;
   const formatted = (monthOnly ? month : date).format(
     new Date(entry.date + (monthOnly ? '-01' : '') + 'T00:00:00Z'),
@@ -28,7 +29,21 @@ const cards = entries.sort((a, b) => b.date.localeCompare(a.date)).map(entry => 
 </article>`;
 }).join('\n');
 
-const page = fs.readFileSync('news.html', 'utf8');
-const marker = /<!-- news:start -->[\s\S]*?<!-- news:end -->/;
-if (!marker.test(page)) throw new Error('News template markers missing');
-fs.writeFileSync('news.html', page.replace(marker, () => '<!-- news:start -->\n' + cards + '\n<!-- news:end -->'));
+const headlines = entries.slice(0, 8).map(entry =>
+  `        <li><a href="/news#${escape(encodeURIComponent(entry.id))}"><span>${escape(entry.title)}</span></a></li>`,
+).join('\n');
+
+function renderSection(path, name, content, indent = '') {
+  const page = fs.readFileSync(path, 'utf8');
+  const start = `<!-- ${name}:start -->`;
+  const end = `<!-- ${name}:end -->`;
+  const startIndex = page.indexOf(start);
+  const endIndex = page.indexOf(end, startIndex + start.length);
+  if (startIndex === -1 || endIndex === -1) throw new Error(`Missing ${name} markers in ${path}`);
+  return page.slice(0, startIndex) + start + '\n' + content + '\n' + indent + page.slice(endIndex);
+}
+
+const detailPage = renderSection('news.html', 'news', cards);
+const campaignPage = renderSection('kampagnen.html', 'campaign-news', headlines, '        ');
+fs.writeFileSync('news.html', detailPage);
+fs.writeFileSync('kampagnen.html', campaignPage);
