@@ -216,7 +216,73 @@
     gap: 16px;
   }
 }
-</style><link rel="stylesheet" href="/analytics-consent.css"><script defer src="/analytics-consent.js"></script><link rel="stylesheet" href="/campaign-news-teaser.css"></head><body class="hw-refined hw-campaigns">
+</style><style>
+.hw-campaigns main > .campaign-news {
+  padding-top: 0;
+  border-top: 0;
+}
+.campaign-news-panel {
+  padding: clamp(20px, 3vw, 36px);
+  border: 1px solid #aebfa9;
+  border-radius: 24px;
+  background: #edf4eb;
+  color: #172719;
+}
+.campaign-news-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 24px;
+  row-gap: 8px;
+  margin-bottom: 12px;
+}
+.campaign-news-header h2 {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+.campaign-news-panel .campaign-news-all {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.campaign-news-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(20px, 4vw, 48px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.campaign-news-list li {
+  border-top: 1px solid #cad7c7;
+}
+.campaign-news-list a {
+  display: block;
+  padding: 9px 0;
+  color: inherit;
+  line-height: 1.4;
+}
+.campaign-news-list a:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.campaign-news-panel a:focus-visible {
+  outline: 2px solid #172719;
+  outline-offset: 3px;
+}
+.campaign-news-list a span {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  .campaign-news-list { grid-template-columns: minmax(0, 1fr); }
+}
+</style><link rel="stylesheet" href="/analytics-consent.css"><script defer src="/analytics-consent.js"></script></head><body class="hw-refined hw-campaigns">
 <div class="nav-wrap"><div class="wrap"><nav class="site-nav">
 <a class="logo" href="/">heidewitzka</a>
 <button aria-controls="site-menu" aria-expanded="false" aria-label="Menü öffnen" class="nav-toggle" type="button"><span></span><span></span><span></span></button>
@@ -276,6 +342,20 @@
 <div class="case-study-content"><p>Wie Search und LinkedIn qualifizierte Kontakte für einen Anbieter industrieller Automatisierung unterstützen.</p><a class="case-study-button" href="/downloads/whitepaper/heidewitzka-b2b-industrieautomation.pdf" download aria-label="Whitepaper herunterladen (PDF) – B2B-Industrieautomation">Whitepaper herunterladen (PDF)</a></div>
 </article>
 </div></div></section>
+<section class="section campaign-news" aria-labelledby="campaign-news-title">
+  <div class="wrap">
+    <div class="campaign-news-panel">
+      <div class="campaign-news-header">
+        <h2 id="campaign-news-title">PPC-Ads Neuigkeiten</h2>
+        <a class="campaign-news-all" href="/news">Alle Neuigkeiten <span aria-hidden="true">↗</span></a>
+      </div>
+      <ul class="campaign-news-list" role="list">
+        <!-- campaign-news:start -->
+        <!-- campaign-news:end -->
+      </ul>
+    </div>
+  </div>
+</section>
 <section class="section campaign-combination" aria-labelledby="campaign-combination-title">
   <div class="wrap">
     <div class="section-head">
@@ -427,15 +507,6 @@
     <div class="service-card-actions"><a class="btn" href="/shop/tag-manager-einrichten">Im Shop direkt buchen <span aria-hidden="true">↗</span></a> <a class="btn service-card-inquiry" href="/kontakt?service=tag-manager-einrichtung#projektanfrage">Unverbindliche Anfrage stellen <span aria-hidden="true">↗</span></a></div>
   </article>
 </div></div></section>
-<div class="wrap">
-  <a class="campaign-news-teaser" href="/news">
-    <div>
-      <h2>PPC-Ads Neuigkeiten 2026 / 2027</h2>
-      <p>Aktuelle Änderungen bei Google Ads, Meta und weiteren Werbeplattformen.</p>
-    </div>
-    <span class="btn">Neuigkeiten lesen</span>
-  </a>
-</div>
 <section class="section campaign-faq-section"><div class="wrap">
 <div class="section-head campaign-faq-head">
 <div>
