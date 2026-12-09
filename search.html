@@ -16,6 +16,17 @@
   <link rel="stylesheet" href="/analytics-consent.css">
   <script defer src="/analytics-consent.js"></script>
   <style>.seo-section-copy{max-width:76ch;font-size:clamp(17px,1.7vw,20px);line-height:1.6}.seo-section-copy p{margin:0 0 22px}.seo-section-copy a:not(.insight-more){text-decoration:underline;text-underline-offset:.2em}.seo-section-links{display:flex;flex-wrap:wrap;gap:14px 26px}.seo-overview .card-pad>p{margin-bottom:20px}.seo-overview .page-hero h1{max-width:17ch}.seo-overview .page-hero .lead{max-width:64ch}.seo-overview .card-pad .insight-more{margin-left:0}.seo-platform-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}@media(max-width:700px){.seo-platform-grid{grid-template-columns:minmax(0,1fr)}}.seo-overview .seo-section-copy+.grid-3{margin-top:24px}.seo-overview .page-hero h1{max-width:20ch;overflow-wrap:break-word;hyphens:auto}</style>
+<style>
+.search-compare-scroll { overflow-x: auto; border: 1px solid #deded8; border-radius: 16px; }
+.search-compare { width: 100%; min-width: 760px; border-collapse: separate; border-spacing: 0; table-layout: fixed; line-height: 1.5; }
+.search-compare th, .search-compare td { text-align: left; vertical-align: top; padding: clamp(14px, 1.6vw, 24px); border-bottom: 1px solid #deded8; }
+.search-compare thead th { background: #171717; color: white; }
+.search-compare th:first-child { width: 19%; position: sticky; left: 0; }
+.search-compare tbody th { background: #f5f5f1; }
+.search-compare tbody tr:last-child > * { border-bottom: 0; }
+.search-compare-note { max-width: 80ch; margin-top: 24px; }
+@media (max-width: 560px) { .search-compare th:first-child { width: 116px; } }
+</style>
 </head>
 <body class="hw-refined seo-overview">
 <div class="nav-wrap"><div class="wrap"><nav class="site-nav">
@@ -52,6 +63,25 @@
   <div class="wrap">
     <div class="section-head"><div><h2 id="bezahlte-suche-heading">Bezahlte Suche: Wann sich Google Ads und Microsoft Ads lohnen</h2></div></div>
     <div class="seo-section-copy"><p>Google Ads und Microsoft Ads können Nachfrage aufgreifen, wenn Menschen bereits nach einem Produkt, einer Lösung oder einem Anbieter suchen. Entscheidend sind das Suchvolumen in Ihrem Markt, die Qualität der Zielseite und der Wert einer Anfrage oder eines Kaufs.</p></div><div class="seo-platform-grid"><article class="card"><div class="card-pad"><h3>Google Ads</h3><p>Strategie, Einrichtung und laufende Betreuung für Google-Ads-Kampagnen.</p><a class="insight-more" href="/kampagnen/google-ads">Google Ads Beratung und Betreuung <span aria-hidden="true">↗</span></a></div></article><article class="card"><div class="card-pad"><h3>Microsoft Ads</h3><p>Werbung auf Bing und passenden Partnerflächen als zusätzlicher Suchkanal.</p><a class="insight-more" href="/kampagnen/microsoft-ads">Microsoft Ads für Bing ansehen <span aria-hidden="true">↗</span></a></div></article></div>
+  </div>
+</section>
+<section class="section" id="anzeigenvergleich" aria-labelledby="anzeigenvergleich-heading">
+  <div class="wrap">
+    <div class="section-head"><div><h2 id="anzeigenvergleich-heading">Google, Bing und ChatGPT Ads im Vergleich</h2></div>
+      <p>Wer eine Demo buchen möchte, sucht anders als jemand, der noch verschiedene Lösungen prüft. So unterscheiden sich die drei Werbekanäle bei Ausspielung, Kosten und Erfolgsmessung.</p>
+    </div>
+    <div class="search-compare-scroll" role="region" aria-labelledby="anzeigenvergleich-heading" tabindex="0">
+      <table class="search-compare"><thead><tr><th scope="col">Kriterium</th><th scope="col">Google Ads · Suche</th><th scope="col">Microsoft Ads · Bing</th><th scope="col">ChatGPT Ads</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Wo erscheint die Anzeige?</th><td>In den Google-Suchergebnissen und bei aktivierten Suchnetzwerk-Partnern.</td><td>In den Bing-Suchergebnissen und je nach Einstellung bei weiteren Suchpartnern.</td><td>Als gekennzeichnete Anzeige im Gespräch. Die Antwort von ChatGPT entsteht unabhängig davon.</td></tr>
+          <tr><th scope="row">Wie wird die Zielgruppe erreicht?</th><td>Keywords greifen passende Suchanfragen auf. Über auszuschließende Keywords lassen sich unerwünschte Anfragen eingrenzen.</td><td>Keywords greifen Suchanfragen auf. LinkedIn-Profildaten zu Arbeitgeber, Branche und Tätigkeit können zusätzlich die Gebote beeinflussen.</td><td>Der Gesprächskontext hilft bei der Auswahl passender Anzeigen. Standort und eigene Zielgruppen bieten weitere Steuerungsmöglichkeiten.</td></tr>
+          <tr><th scope="row">Wann lohnt sich ein Test?</th><td>Wenn Menschen Ihr Angebot bereits konkret suchen, etwa „Schichtplanungssoftware Demo buchen“.</td><td>Wenn Sie mit denselben kaufnahen Suchbegriffen zusätzliche Interessenten erreichen oder einzelne B2B-Branchen testen möchten.</td><td>Wenn Interessenten noch Lösungen abwägen, etwa bei der Frage „Wie plane ich wechselnde Schichten an drei Standorten?“</td></tr>
+          <tr><th scope="row">Wofür zahlen Sie?</th><td>Bei klassischen Suchanzeigen pro Klick. Automatische Gebote können auf Anfragen, Käufe oder Umsatz optimieren.</td><td>Bei klassischen Suchanzeigen ebenfalls pro Klick. Ob sich Bing rechnet, zeigen die tatsächlichen Kosten je qualifizierter Anfrage.</td><td>Je nach Kampagne pro Klick oder pro tausend Einblendungen. Auch eine Optimierung auf Conversions ist möglich.</td></tr>
+          <tr><th scope="row">Wie messen Sie den Erfolg?</th><td>Anfragen und Käufe über das Google-Ads-Conversion-Tracking oder importierte GA4-Ereignisse messen.</td><td>Mit dem UET-Tag und Conversion-Zielen nachvollziehen, welche Klicks zu Anfragen oder Käufen führen.</td><td>Conversions über das OpenAI-Pixel oder die Conversions API erfassen. UTM-Parameter machen Besuche in der Webanalyse sichtbar.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="search-compare-note"><strong>Für den Budgetvergleich</strong> zählen Sie in allen drei Kanälen dasselbe Ergebnis, etwa eine vom Vertrieb bestätigte Demo-Anfrage. Dann zeigt der Preis pro qualifizierter Anfrage, wo sich zusätzliches Budget lohnt.</p>
   </div>
 </section>
 <section class="section hw-soft" id="ki-suche" aria-labelledby="ki-suche-heading">
