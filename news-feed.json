@@ -1,5 +1,49 @@
 [
   {
+    "id": "google-kanalbericht-search-shopping-managerkonten",
+    "date": "2026-12-09",
+    "platform": "Google Ads",
+    "topic": "Kanalberichte und Platzierungen",
+    "status": "Laut Google verfügbar · am 9. Dezember dokumentiert",
+    "title": "Google Ads erweitert den Kanalbericht auf Search und Shopping",
+    "summary": "Google führt Search- und Shopping-Kampagnen jetzt im Kanalbericht auf. Laut Google steht der Bericht für diese Kampagnen sowohl in Standardkonten als auch in Verwaltungskonten zur Verfügung. Den genauen Starttermin nennt Google nicht.",
+    "action": "Unter „Kampagnen“ den Kanalbericht öffnen, eine Search- oder Shopping-Kampagne wählen und Kosten sowie Conversions je ausgewiesenem Kanal vergleichen.",
+    "sources": [
+      {
+        "label": "Google Ads Help · Kanalbericht",
+        "url": "https://support.google.com/google-ads/answer/16260130?hl=en"
+      },
+      {
+        "label": "Google Ads Help · Verfügbarkeit",
+        "url": "https://support.google.com/google-ads/answer/16279166?hl=en"
+      },
+      {
+        "label": "The PPC Times · Dokumentationsvergleich",
+        "url": "https://ppctimes.com/news/google-ads-channel-performance-report-search-shopping"
+      }
+    ]
+  },
+  {
+    "id": "google-ai-brief-migration-text-richtlinien",
+    "date": "2026-12-08",
+    "platform": "Google Ads",
+    "topic": "AI Max, Performance Max und Suchausrichtung",
+    "status": "Geschlossene Beta · automatische Migration für das erste Halbjahr 2027 geplant",
+    "title": "Google plant die automatische Umstellung von Textrichtlinien auf AI Brief",
+    "summary": "Google dokumentiert eine zweistufige Umstellung für Konten mit aktiven Textrichtlinien. Berechtigte Werbetreibende können vorab Zugang zur geschlossenen Beta beantragen. Für die übrigen betroffenen Konten plant Google die automatische Umstellung im ersten Halbjahr 2027. Bestehende Begriffsausschlüsse und Textvorgaben wandern dabei in AI Brief.",
+    "action": "In AI-Max- und Performance-Max-Kampagnen aktive Textrichtlinien erfassen. Nach der Umstellung im AI-Brief-Bereich prüfen, ob migrierte Vorgaben als fehlerhaft markiert sind.",
+    "sources": [
+      {
+        "label": "Google Ads Help · Migrationsplan",
+        "url": "https://support.google.com/google-ads/answer/17092784?hl=en"
+      },
+      {
+        "label": "The PPC Times · Bericht vom 8. Dezember",
+        "url": "https://ppctimes.com/news/google-ads-ai-brief-text-guidelines-upgrade"
+      }
+    ]
+  },
+  {
     "id": "google-pmax-zielseitenbilder-standard",
     "date": "2026-12-04",
     "platform": "Google Ads",
