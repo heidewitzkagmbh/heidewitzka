@@ -16,6 +16,108 @@
   <link rel="stylesheet" href="/analytics-consent.css">
   <script defer src="/analytics-consent.js"></script>
   <style>.seo-section-copy{max-width:76ch;font-size:clamp(17px,1.7vw,20px);line-height:1.6}.seo-section-copy p{margin:0 0 22px}.seo-section-copy a:not(.insight-more){text-decoration:underline;text-underline-offset:.2em}.seo-section-links{display:flex;flex-wrap:wrap;gap:14px 26px}.seo-overview .card-pad>p{margin-bottom:20px}.seo-overview .page-hero h1{max-width:20ch;overflow-wrap:break-word;hyphens:auto}.seo-overview .page-hero .lead{max-width:64ch}.seo-overview .card-pad .insight-more{margin-left:0}</style>
+<style>
+.ms-formats {
+  --format-ink: #111111;
+  --format-line: #e2e2dc;
+  --format-mint: #4aefb0;
+  background: #f6f6f2;
+  color: var(--format-ink);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  letter-spacing: normal;
+}
+.ms-format-grid,
+.ms-format-paths {
+  display: grid;
+  gap: 16px;
+}
+.ms-format-card,
+.ms-format-conversion {
+  min-width: 0;
+  padding: clamp(18px, 2.2vw, 28px);
+  border: 1px solid var(--format-line);
+  border-radius: 20px;
+  background: #fff;
+}
+.ms-format-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.ms-format-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  background: #0078a8;
+}
+.ms-format-art .paper { fill: #fff; }
+.ms-format-art .mint { fill: var(--format-mint); }
+.ms-format-art .tint { fill: #e1f8ed; }
+.ms-format-art .muted { stroke: #777771; }
+.ms-format-art .dark,
+.ms-format-art .filled { fill: var(--format-ink); }
+.ms-format-art .light { stroke: #fff; }
+.ms-format-art .progress { stroke: var(--format-mint); stroke-width: 3; }
+.ms-format-card h3,
+.ms-format-conversion h3 {
+  margin: 0 0 8px;
+  font-size: clamp(20px, 1.8vw, 24px);
+  line-height: 1.22;
+  letter-spacing: -.02em;
+}
+.ms-formats p {
+  overflow-wrap: break-word;
+}
+.ms-format-card p,
+.ms-format-conversion p,
+.ms-format-specialty {
+  margin: 0;
+  color: #555;
+  line-height: 1.55;
+}
+.ms-format-card .ms-format-example {
+  width: 100%;
+  margin-top: auto;
+  padding-top: 16px;
+}
+.ms-format-example span {
+  display: block;
+  padding-top: 13px;
+  border-top: 1px solid var(--format-line);
+}
+.ms-formats strong {
+  color: var(--format-ink);
+}
+.ms-format-conversion {
+  margin-top: 24px;
+}
+.ms-format-paths {
+  margin: 14px 0;
+}
+.ms-format-paths p {
+  padding-left: 12px;
+  border-left: 2px solid var(--format-mint);
+}
+.ms-format-specialty {
+  max-width: 76ch;
+  margin: 20px 0 24px;
+}
+@media (min-width: 768px) {
+  .ms-format-grid,
+  .ms-format-paths {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+@media (min-width: 1025px) {
+  .ms-format-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+</style>
 </head>
 <body class="hw-refined seo-overview">
 <div class="nav-wrap"><div class="wrap"><nav class="site-nav">
@@ -34,6 +136,53 @@
   <div class="wrap"><h1>Microsoft Ads Agentur für Werbung auf Bing</h1>
     <p class="lead">Mit Microsoft Ads erreichen Sie Menschen, die über Bing und je nach Einstellungen über weitere Suchpartner nach Ihrem Angebot suchen. Heidewitzka richtet Ihr Konto ein oder prüft, welche Google-Ads-Kampagnen sich als Ausgangspunkt eignen. Budget, Suchbegriffe und Tracking stimmen wir auf den neuen Kanal ab.</p>
     <div class="seo-section-links"><a class="btn" href="/kontakt?service=microsoft-ads#projektanfrage">Microsoft-Ads-Kampagne besprechen <span aria-hidden="true">↗</span></a></div>
+  </div>
+</section>
+<section class="section ms-formats" id="anzeigenformate" aria-labelledby="ms-formats-heading">
+  <div class="wrap">
+    <div class="section-head"><div><h2 id="ms-formats-heading">Anzeigenformate für Microsoft Ads</h2></div>
+      <p>Sucht Ihre Zielgruppe nach einem Dienstleister, vergleicht sie konkrete Produkte oder muss sie Ihr Angebot erst kennenlernen? Für jede dieser Situationen bietet Microsoft Advertising ein passendes Format.</p>
+    </div>
+    <div class="ms-format-grid">
+      <article class="ms-format-card">
+        <svg class="ms-format-art" viewBox="0 0 280 120" aria-hidden="true" focusable="false" fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect class="paper" x="48" y="12" width="184" height="96" rx="11"/>
+        <rect class="tint" x="61" y="23" width="154" height="24" rx="12"/><circle cx="77" cy="34" r="5"/><path d="m81 38 4 4m9-8h77"/><path class="muted" d="M63 63h143M63 73h123M63 83h89"/>
+        <path d="M63 94h22m9 0h12"/>
+        </svg>
+        <h3>Responsive Suchanzeigen</h3>
+        <p>Wer auf Bing nach einer Leistung sucht, kann direkt im Suchergebnis eine passende Textanzeige sehen. Microsoft kombiniert dafür Ihre Anzeigentitel und Beschreibungen.</p>
+        <p class="ms-format-example"><span><strong>Beispiel</strong> · Bei der Suche nach „Wärmepumpe warten lassen Köln“ führt die Anzeige direkt zur Terminanfrage für die Wartung.</span></p>
+      </article>
+      <article class="ms-format-card">
+        <svg class="ms-format-art" viewBox="0 0 280 120" aria-hidden="true" focusable="false" fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect class="paper" x="57" y="12" width="166" height="96" rx="11"/>
+        <rect class="tint" x="68" y="24" width="144" height="53" rx="5"/>
+        <path d="m122 43 18-8 18 8v17l-18 8-18-8zm0 0 18 8 18-8m-18 8v17"/>
+        <path d="M69 90h68m-68 7h43"/>
+        <rect class="mint" x="172" y="86" width="40" height="12" rx="6"/>
+        </svg>
+        <h3>Shopping-Anzeigen</h3>
+        <p>Produktbild, Titel und Preis machen Ihr Angebot schon im Suchergebnis vergleichbar. Die Angaben stammen aus Ihrem Produktfeed im Microsoft Merchant Center.</p>
+        <p class="ms-format-example"><span><strong>Beispiel</strong> · Wer „Kaffeemaschine mit Festwasseranschluss“ sucht, sieht Modell und Preis und gelangt mit einem Klick zur Produktseite.</span></p>
+      </article>
+      <article class="ms-format-card">
+        <svg class="ms-format-art" viewBox="0 0 280 120" aria-hidden="true" focusable="false" fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect class="paper" x="37" y="25" width="62" height="69" rx="7"/>
+        <rect class="paper" x="109" y="25" width="62" height="69" rx="7"/>
+        <rect class="paper" x="181" y="25" width="62" height="69" rx="7"/>
+        <rect class="tint" x="44" y="32" width="48" height="36" rx="4"/>
+        <rect class="mint" x="116" y="32" width="48" height="36" rx="4"/>
+        <rect class="tint" x="188" y="32" width="48" height="36" rx="4"/>
+        <path d="M52 78h31m41 0h31m41 0h31M61 54l7-9 7 9m60 2v-9h10v9m61-7h12m-12 5h12"/>
+        <path class="muted" d="M52 84h17m55 0h17m55 0h17"/>
+        </svg>
+        <h3>Audience Ads</h3>
+        <p>Mit einer Bildanzeige erreichen Sie Menschen auch beim Lesen von Inhalten, etwa auf MSN. Motiv und Überschrift wecken Interesse und führen zur passenden Zielseite.</p>
+        <p class="ms-format-example"><span><strong>Beispiel</strong> · Ein Softwareanbieter zeigt einen Ausschnitt seiner Schichtplanung und lädt zu einer Produktdemo ein.</span></p>
+      </article>
+    </div>
+    <div class="seo-section-links"><a class="btn" href="/kampagnen/microsoft-ads/spezifikationen">Werbemittelspezifikationen ansehen <span aria-hidden="true">↗</span></a></div>
   </div>
 </section>
 <section class="section" id="wann-microsoft-ads" aria-labelledby="wann-microsoft-ads-heading">
