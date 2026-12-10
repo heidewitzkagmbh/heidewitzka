@@ -15,7 +15,23 @@
   <link rel="stylesheet" href="/site-refinement.css?v=20261027">
   <link rel="stylesheet" href="/analytics-consent.css">
   <script defer src="/analytics-consent.js"></script>
-  <style>.seo-section-copy{max-width:76ch;font-size:clamp(17px,1.7vw,20px);line-height:1.6}.seo-section-copy p{margin:0 0 22px}.seo-section-copy a:not(.insight-more){text-decoration:underline;text-underline-offset:.2em}.seo-section-links{display:flex;flex-wrap:wrap;gap:14px 26px}.seo-overview .card-pad>p{margin-bottom:20px}.seo-overview .page-hero h1{max-width:20ch;overflow-wrap:break-word;hyphens:auto}.seo-overview .page-hero .lead{max-width:64ch}.seo-overview .card-pad .insight-more{margin-left:0}</style>
+  <style>.seo-section-copy{max-width:76ch;font-size:clamp(17px,1.7vw,20px);line-height:1.6}.seo-section-copy p{margin:0 0 22px}.seo-section-copy a:not(.insight-more){text-decoration:underline;text-underline-offset:.2em}.seo-section-links{display:flex;flex-wrap:wrap;gap:14px 26px}.seo-overview .card-pad>p{margin-bottom:20px}.seo-overview .page-hero h1{max-width:20ch;overflow-wrap:break-word;hyphens:auto}.seo-overview .page-hero .lead{max-width:64ch}.seo-overview .card-pad .insight-more{margin-left:0}/* Microsoft Ads and Google Ads comparison */
+.ms-search-compare { scroll-margin-top: 110px; background: #f6f6f2; }
+.ms-search-compare .section-head { margin-bottom: clamp(20px, 3vw, 36px); }
+.ms-search-compare .section-head h2 { max-width: none; text-wrap: balance; }
+.ms-search-compare-intro { max-width: 75ch; margin: 0 0 28px; color: #444; font-size: clamp(18px, 1.5vw, 20px); line-height: 1.55; }
+.ms-search-compare-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(16px, 2.5vw, 32px); }
+.ms-search-compare-column { min-width: 0; padding: clamp(20px, 3vw, 32px); border: 1px solid #dfe3e8; border-top: 4px solid #16854a; border-radius: 16px; background: #fff; }
+.ms-search-compare-column:nth-child(2) { border-top-color: #222; }
+.ms-search-compare-column h3 { margin: 0 0 16px; font-size: clamp(21px, 2vw, 26px); line-height: 1.25; }
+.ms-search-compare-column ul { display: grid; gap: 14px; margin: 0; padding-inline-start: 1.2em; list-style: disc; color: #333; font-size: clamp(16px, 1.45vw, 18px); line-height: 1.55; }
+.ms-search-compare-column li::marker { color: #16854a; }
+.ms-search-compare-column li strong { color: #111; }
+.ms-search-compare-footer { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 28px; margin-top: 24px; }
+@media (min-width: 760px) {
+  .ms-search-compare-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+</style>
 <style>
 .ms-formats {
   --format-ink: #111111;
@@ -194,6 +210,34 @@
     <div class="seo-section-links"><a class="btn" href="/kampagnen/microsoft-ads/spezifikationen">Werbemittelspezifikationen ansehen <span aria-hidden="true">↗</span></a></div>
   </div>
 </section>
+<section class="section ms-search-compare" id="microsoft-ads-vs-google-ads" aria-labelledby="ms-search-compare-heading">
+  <div class="wrap">
+    <div class="section-head"><div>
+      <div class="eyebrow">Suchmaschinenwerbung im Vergleich</div>
+      <h2 id="ms-search-compare-heading">Microsoft Ads vs. Google Ads – was ist anders?</h2>
+    </div></div>
+    <p class="ms-search-compare-intro">Google erreicht in Deutschland deutlich mehr Suchende. Microsoft Ads kann diese Reichweite ergänzen, besonders wenn Ihre Kunden am Desktop recherchieren oder berufliche Merkmale für Ihre Kampagne relevant sind. Wir prüfen, ob der zusätzliche Kanal für Ihr Angebot mehr qualifizierte Anfragen oder Verkäufe bringt.</p>
+    <div class="ms-search-compare-grid">
+      <div class="ms-search-compare-column">
+        <h3>Wo Microsoft Ads anders ausspielt</h3>
+        <ul>
+          <li><strong>Bing ist am Desktop stärker als im Gerätemix.</strong> Laut Statcounter lag Bings Anteil in Deutschland im November 2026 bei rund 19&nbsp;% am Desktop und knapp 7&nbsp;% über alle Geräte. Bei Software, Maschinen oder anderen Angeboten, die häufig am Arbeitsplatz recherchiert werden, kann ein eigener Test deshalb sinnvoll sein.</li>
+          <li><strong>Berufliche Merkmale ergänzen die Suchanfrage.</strong> Mit LinkedIn-Profildaten können wir Gebote in Microsoft-Suchkampagnen nach Unternehmen, Branche, Jobfunktion oder Karrierestufe anpassen. Das ist eine Gebotssteuerung, kein Filter. Auch Suchende außerhalb der ausgewählten Profile können die Anzeige sehen.</li>
+          <li><strong>Copilot ist eine zusätzliche Werbefläche.</strong> Geeignete Microsoft-Anzeigen können auch in Copilot erscheinen. Google bietet eigene Anzeigenplätze in KI-Übersichten und im KI-Modus. Bei der Planung berücksichtigen wir, welche Flächen im jeweiligen Markt und für die jeweilige Sprache verfügbar sind.</li>
+        </ul>
+      </div>
+      <div class="ms-search-compare-column">
+        <h3>Was wir bei Microsoft anders steuern</h3>
+        <ul>
+          <li><strong>Wir bewerten Suchpartner separat.</strong> Microsoft-Anzeigen können auch bei Partnern wie DuckDuckGo und Ecosia erscheinen. Im Publisher-Bericht sehen wir, welche Websites Kosten und erfasste Conversions beitragen. Wenn Vertriebsdaten vorliegen, prüfen wir auch, ob aus den Anfragen Verkaufschancen werden.</li>
+          <li><strong>Wir nutzen den Import als Startpunkt.</strong> Bewährte Google-Kampagnen müssen wir nicht neu aufbauen. Wir übernehmen die passenden Kampagnen und prüfen Gebote, Budgets, negative Keywords und das Tracking. So zählen in beiden Konten dieselben relevanten Ziele, etwa Demo-Anfragen statt Seitenaufrufe.</li>
+          <li><strong>Wir messen den Mehrwert am Ergebnis.</strong> Ein niedriger Klickpreis hilft wenig, wenn die Anfragen nicht zum Angebot passen. Wir starten mit Suchbegriffen, die konkreten Bedarf erkennen lassen, etwa „ERP-Anbieter Maschinenbau“. Danach zeigen wir, wie viele qualifizierte Anfragen Microsoft zu welchen Kosten liefert.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ms-search-compare-footer"><a class="insight-more" href="#google-ads-import">Wie wir Google-Kampagnen für Microsoft Ads anpassen <span aria-hidden="true">↗</span></a></div>
+  </div>
+</section>
 <section class="section" id="linkedin-targeting" aria-labelledby="linkedin-targeting-heading">
   <div class="wrap">
     <div class="section-head">
@@ -204,12 +248,12 @@
         <span>Microsoft Advertising</span>
       </div>
       <div class="eyebrow">B2B-Targeting</div><h2 id="linkedin-targeting-heading">LinkedIn-Profildaten in Microsoft Ads nutzen</h2></div>
-      <p>Wer auf Bing nach „Software für Schichtplanung“ sucht, verrät seinen Bedarf. Für einen Anbieter, der vor allem an Produktionsbetriebe verkauft, ist auch der berufliche Kontext interessant. Microsoft Advertising kann dafür drei Merkmale aus LinkedIn-Profilen heranziehen.</p>
+      <p>Wer auf Bing nach „Software für Schichtplanung“ sucht, verrät seinen Bedarf. Für einen Anbieter, der vor allem an Produktionsbetriebe verkauft, ist auch der berufliche Kontext interessant. Microsoft Advertising kann dafür berufliche Merkmale aus LinkedIn-Profilen heranziehen.</p>
     </div>
     <div class="grid-3">
       <article class="card"><div class="card-pad"><h3>Unternehmen</h3><p>Sie haben eine Liste potenzieller Firmenkunden? Wählen Sie verfügbare Arbeitgeber aus dieser Liste aus. So können Sie Suchanfragen von Beschäftigten Ihrer Wunschkunden bei der Gebotsplanung besonders berücksichtigen.</p></div></article>
       <article class="card"><div class="card-pad"><h3>Branche</h3><p>Wenn Ihr Angebot für einen ganzen Wirtschaftszweig relevant ist, wählen Sie die passende Branche des Arbeitgebers. Ein Anbieter von Schichtplanungssoftware kann so etwa das verarbeitende Gewerbe testen, auch wenn ihm die einzelnen Betriebe noch unbekannt sind.</p></div></article>
-      <article class="card"><div class="card-pad"><h3>Tätigkeitsbereich</h3><p>Wählen Sie berufliche Funktionen wie Personalwesen oder Einkauf. Damit lassen sich Fachbereiche ansprechen. Einzelne Stellenbezeichnungen wie „Leiterin Personal“ und Karrierestufen stehen hier als Auswahlkriterien nicht zur Verfügung.</p></div></article>
+      <article class="card"><div class="card-pad"><h3>Jobfunktion und Karrierestufe</h3><p>Wir können berufliche Funktionen wie Personalwesen oder Einkauf sowie Karrierestufen wie Manager oder Director berücksichtigen. Jobfunktion und Karrierestufe sind dabei nicht mit einer konkreten Stellenbezeichnung gleichzusetzen.</p></div></article>
     </div>
     <div class="seo-section-copy">
       <h3>Was ändert sich an der Auslieferung?</h3>
