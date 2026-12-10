@@ -1,5 +1,41 @@
 [
   {
+    "id": "google-youtube-ctv-checkout-google-pay-usa",
+    "date": "2026-12-10",
+    "platform": "Google Ads",
+    "topic": "YouTube-Platzierungen und Checkout",
+    "status": "In den USA verfügbar",
+    "title": "YouTube-Anzeigen auf vernetzten Fernsehern ermöglichen Direktkauf per Google Pay",
+    "summary": "In den USA können Zuschauer aus berechtigten YouTube-Anzeigen direkt am Fernseher mit Google Pay kaufen. Google nennt Performance Max und Demand Gen. Händler benötigen einen aktiven Merchant-Center-Feed und eine Anbindung an das Universal Commerce Protocol. Produkte mit Größen- oder Farbvarianten und Abos sind derzeit ausgenommen.",
+    "action": "Bei US-Kampagnen in Performance Max oder Demand Gen prüfen, ob der Merchant-Center-Feed aktiv, die UCP-Anbindung eingerichtet und ein Produkt ohne Varianten für den TV-Checkout geeignet ist.",
+    "sources": [
+      {
+        "label": "Google · Produktankündigung",
+        "url": "https://business.google.com/us/accelerate/announcements/buy-with-google-pay-on-youtube-connected-tv-is-now-available/"
+      },
+      {
+        "label": "Google · Datierte Produktankündigungen",
+        "url": "https://business.google.com/us/accelerate/announcements/"
+      }
+    ]
+  },
+  {
+    "id": "google-ads-prognosemaerkte-utah-ausschluss",
+    "date": "2026-12-09",
+    "platform": "Google Ads",
+    "topic": "Anzeigenrichtlinien und geografische Ausschlüsse",
+    "status": "In Utah seit 9. Dezember wirksam",
+    "title": "Google Ads schließt Werbung für Prognosemärkte in Utah aus",
+    "summary": "Google untersagt seit dem 9. Dezember 2026 in Utah Anzeigen für Prognosemarkt-Kontrakte und damit verbundene Produkte. Die Änderung betrifft die regionale Anzeigenzulässigkeit im US-Bundesstaat.",
+    "action": "Bei US-Kampagnen für Prognosemärkte die Standorteinstellungen prüfen. Utah bei betroffenen bundesweiten Kampagnen als Standort ausschließen.",
+    "sources": [
+      {
+        "label": "Google Ads · Richtlinienänderung vom 9. Dezember",
+        "url": "https://support.google.com/adspolicy/answer/19017372?hl=en"
+      }
+    ]
+  },
+  {
     "id": "google-kanalbericht-search-shopping-managerkonten",
     "date": "2026-12-09",
     "platform": "Google Ads",
