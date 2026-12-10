@@ -1,7 +1,7 @@
 .hw-refined .ad-formats {
   background: #f6f6f2;
   color: #111;
-  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-family: inherit;
 }
 .ad-formats .section-head h2 { font-size: clamp(32px, 4vw, 58px); margin: 0; }
 .ad-formats .eyebrow { margin-bottom: 12px; }
