@@ -174,6 +174,26 @@
 .linkedin-sales-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:clamp(24px,4vw,56px);align-items:start;margin-bottom:32px}.linkedin-sales-copy>p{max-width:66ch;margin:0;color:#555}.linkedin-sales-copy>p+p{margin-top:24px}.linkedin-sales-copy>.insight-more{margin-top:24px}.linkedin-sales-preview{margin:0;min-width:0}.linkedin-sales-preview a{display:block;cursor:zoom-in;border-radius:16px;overflow:hidden;border:1px solid #d5dae0;background:#fff}.linkedin-sales-preview img{display:block;width:100%;height:auto}.linkedin-sales-preview figcaption{margin-top:12px;font-size:18px;line-height:1.5;color:#59616b}.linkedin-sales-preview a:focus-visible{outline:3px solid #0a66c2;outline-offset:4px}
 .linkedin-sales-dialog{width:min(1440px,96vw);max-width:96vw;max-height:92vh;padding:clamp(16px,2vw,28px);border:1px solid #d5dae0;border-radius:20px;background:#fff;color:#111;box-sizing:border-box}.linkedin-sales-dialog::backdrop{background:rgba(0,0,0,.75)}.linkedin-sales-dialog-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}.linkedin-sales-dialog-head p{margin:0;font-size:18px;line-height:1.4}.linkedin-sales-dialog button{flex-shrink:0;font:inherit;font-size:18px;cursor:pointer;background:#111;color:#fff;border:0;border-radius:8px;padding:10px 14px}.linkedin-sales-dialog button:focus-visible{outline:3px solid #0a66c2;outline-offset:3px}.linkedin-sales-dialog img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain}.linkedin-sales-dialog>a{display:inline-block;margin-top:16px;font-size:18px;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:850px){.linkedin-sales-intro{grid-template-columns:1fr}.linkedin-sales-preview{width:min(100%,480px)}}
+
+/* Microsoft Ads and Google Ads comparison */
+.linkedin-search-compare { scroll-margin-top: 110px; background: #f6f6f2; }
+.linkedin-search-compare .section-head h2 { max-width: none; text-wrap: balance; }
+.linkedin-search-compare-intro { max-width: 75ch; margin: 0 0 28px; color: #444; font-size: clamp(18px, 1.5vw, 20px); line-height: 1.55; }
+.linkedin-search-compare-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(16px, 2.5vw, 32px); }
+.linkedin-search-compare-column { min-width: 0; padding: clamp(20px, 3vw, 32px); border: 1px solid #dfe3e8; border-top: 4px solid #0a66c2; border-radius: 16px; background: #fff; }
+.linkedin-search-compare-column:nth-child(2) { border-top-color: #222; }
+.linkedin-search-compare-column h3 { margin: 0 0 16px; font-size: clamp(21px, 2vw, 26px); line-height: 1.25; }
+.linkedin-search-compare-column ul { display: grid; gap: 14px; margin: 0; padding-inline-start: 1.2em; list-style: disc; color: #333; font-size: clamp(16px, 1.45vw, 18px); line-height: 1.55; }
+.linkedin-search-compare-column li::marker { color: #0a66c2; }
+.linkedin-search-compare-column li strong { color: #111; }
+.linkedin-search-compare-footer { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 28px; margin-top: 24px; }
+.linkedin-search-compare-footer details { flex-basis: 100%; color: #444; font-size: .9rem; }
+.linkedin-search-compare-footer summary { width: fit-content; cursor: pointer; }
+.linkedin-search-compare-footer ul { margin: 8px 0 0; padding-inline-start: 1.2em; list-style: disc; }
+.linkedin-search-compare-footer details a { text-decoration: underline; text-underline-offset: .15em; }
+@media (min-width: 760px) {
+  .linkedin-search-compare-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 </style>
 </head><body class="hw-refined"><div class="nav-wrap"><div class="wrap"><nav class="site-nav">
 <a class="logo" href="/">heidewitzka</a>
@@ -456,6 +476,48 @@
       toggle.hidden = false;
     })();
   </script>
+</section>
+<section class="section linkedin-search-compare" id="microsoft-ads-vs-google-ads" aria-labelledby="linkedin-search-compare-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">LinkedIn-Daten in der Suche</div>
+        <h2 id="linkedin-search-compare-heading">Microsoft Ads vs. Google Ads: Was ist für B2B anders?</h2>
+      </div>
+    </div>
+    <p class="linkedin-search-compare-intro">LinkedIn Ads erreichen Ihre Zielgruppe im Feed, bevor sie aktiv sucht. Microsoft Ads kann LinkedIn-Profildaten nutzen, wenn dieselbe Zielgruppe bereits nach einer Lösung sucht. Genau darin liegt der Unterschied zu Google Ads.</p>
+    <div class="linkedin-search-compare-grid">
+      <div class="linkedin-search-compare-column">
+        <h3>Wen Sie erreichen</h3>
+        <ul>
+          <li><strong>Der berufliche Kontext zählt mit.</strong> Microsoft kann Gebote in der Suche nach Unternehmen, Branche, Jobfunktion und Karrierestufe anpassen. Wer nicht zum Profil passt, kann die Anzeige trotzdem sehen. Es ist kein Filter wie im LinkedIn-Feed.</li>
+          <li><strong>Bing ist am Desktop relevanter.</strong> In Deutschland lag Bing im November 2026 bei rund 19&nbsp;% der Desktop-Suchen, über alle Geräte bei knapp 7&nbsp;%. Für Angebote, nach denen Menschen eher am Bürorechner suchen, ist das ein guter Grund für einen Test.</li>
+          <li><strong>Die Suche reicht bis in KI-Dialoge.</strong> Geeignete Microsoft-Suchanzeigen können auch in Copilot erscheinen. Google hat eigene Anzeigenplätze in KI-Übersichten und im KI-Modus. Die Verfügbarkeit hängt vom Markt und von der Sprache ab.</li>
+        </ul>
+      </div>
+      <div class="linkedin-search-compare-column">
+        <h3>Was Sie anders steuern</h3>
+        <ul>
+          <li><strong>Partnerseiten separat beurteilen.</strong> Microsoft liefert auch auf Suchpartnern wie DuckDuckGo und Ecosia aus. Der Publisher-Bericht hilft zu erkennen, welche Domains Anfragen bringen und welche nur Klicks.</li>
+          <li><strong>Google-Import spart Aufbau, nicht Prüfung.</strong> Bewährte Kampagnen lassen sich übernehmen. Gebote, Budgets, negative Keywords und Conversion-Tracking sollten Sie vor dem Start separat prüfen.</li>
+          <li><strong>Klickpreise sind nicht der Maßstab.</strong> Testen Sie zuerst Suchbegriffe mit klarer Kaufabsicht. Ob Microsoft Ihr Google-Budget sinnvoll ergänzt, zeigen die Kosten pro qualifizierter Anfrage.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="linkedin-search-compare-footer">
+      <a class="insight-more" href="/kampagnen/microsoft-ads">Mehr zu Microsoft Ads <span aria-hidden="true">↗</span></a>
+      <details>
+        <summary>Quellen zum Vergleich</summary>
+        <ul>
+          <li><a href="https://about.ads.microsoft.com/en/blog/post/august-2026/ai-max-for-search-and-other-product-news-for-august-2026">Microsoft Advertising zum LinkedIn-Targeting</a></li>
+          <li>Statcounter zur Suchmaschinennutzung in Deutschland, November 2026 (<a href="https://gs.statcounter.com/search-engine-market-share/desktop/Germany">Desktop</a>, <a href="https://gs.statcounter.com/search-engine-market-share/all/germany">alle Geräte</a>)</li>
+          <li><a href="https://about.ads.microsoft.com/en/solutions/ad-products-formats/search">Microsoft zu Suchanzeigen und Suchpartnern</a> und <a href="https://learn.microsoft.com/en-us/advertising/reporting-service/publisherusageperformancereportrequest?view=bingads-13">zum Publisher-Bericht</a></li>
+          <li><a href="https://about.ads.microsoft.com/content/dam/sites/msa-about/global/common/content-lib/pdf/marketers-guide-to-chatbots-and-agents.pdf#page=29">Microsoft zu Anzeigen in Copilot</a> und <a href="https://support.google.com/google-ads/answer/18826097?hl=de">Google zu Anzeigen in KI-Sucherlebnissen</a></li>
+          <li><a href="https://about.ads.microsoft.com/en/get-started/new-advertiser-faqs">Microsoft zum Google-Ads-Import</a></li>
+        </ul>
+      </details>
+    </div>
+  </div>
 </section>
 <section class="section hw-soft linkedin-sales-navigator" id="linkedin-sales-navigator" aria-labelledby="linkedin-sales-heading">
   <div class="wrap">
