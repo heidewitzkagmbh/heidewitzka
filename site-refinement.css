@@ -1,5 +1,5 @@
 /* Shared visual theme for service and editorial pages. */
-body.hw-refined{--bg:#fff;--paper:#fff;--line:#e1e4e8;background:#fff;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+body.hw-refined{--bg:#fff;--paper:#fff;--line:#e1e4e8;background:#fff;font-family:var(--hw-font)}
 .hw-refined .nav-wrap{background:rgba(255,255,255,.96)}
 .hw-refined .nav-links{background-color:transparent}
 .hw-refined .section{border-color:var(--line)}

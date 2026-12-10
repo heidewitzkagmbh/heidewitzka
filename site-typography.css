@@ -1,0 +1,101 @@
+/* Typography from the LinkedIn editorial template. Keep component layout,
+   caption sizes and image-overlay scales in their original stylesheets. */
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("/assets/fonts/barlow-semi-condensed-400.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("/assets/fonts/barlow-semi-condensed-500.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("/assets/fonts/barlow-semi-condensed-700.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --hw-font: "Barlow Semi Condensed", Arial, Helvetica, sans-serif;
+  --hw-title-size: clamp(36px, 6vw, 60px);
+  --hw-section-title-size: clamp(28px, 4vw, 32px);
+  --hw-subtitle-size: 24px;
+  --hw-deck-size: clamp(20px, 3vw, 24px);
+  --hw-prose-size: 20px;
+  --hw-title-leading: 1.2;
+  --hw-deck-leading: 1.5;
+  --hw-prose-leading: 1.6;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --hw-title-size: 32px;
+    --hw-deck-size: 18px;
+    --hw-prose-size: 18px;
+  }
+}
+
+/* Only shared typography properties take precedence over older page-level CSS. */
+@layer hw-typography {
+  body {
+    font-family: var(--hw-font) !important;
+    line-height: var(--hw-prose-leading) !important;
+    letter-spacing: normal !important;
+  }
+
+  :where(button, input, select, textarea):not([type="checkbox"], [type="radio"]) {
+    font-family: inherit;
+  }
+
+  main :is(h1, h2, h3, h4, h5, h6) {
+    font-weight: 700 !important;
+    letter-spacing: normal !important;
+    overflow-wrap: break-word;
+  }
+
+  main :is(h1, h2, h3, h4, h5, h6):not(:where(.whitepaper-content *, .hero-copy *, .lp-hero-copy *)),
+  main .hero-copy h1 {
+    line-height: var(--hw-title-leading) !important;
+  }
+
+  main h1 { font-size: var(--hw-title-size) !important; }
+  main h2:not(:where(.hero-copy *, .lp-hero-copy *)) {
+    font-size: var(--hw-section-title-size) !important;
+  }
+  main h3:not(:where(.whitepaper-content *, .hero-copy *, .lp-hero-copy *, .case-study-title)) {
+    font-size: var(--hw-subtitle-size) !important;
+  }
+
+  main :is(.lead, .blog-deck, .product-detail-lead, .freelancer-lead) {
+    font-size: var(--hw-deck-size) !important;
+    font-weight: 500 !important;
+    line-height: var(--hw-deck-leading) !important;
+    letter-spacing: normal !important;
+  }
+
+  main :is(.section-head > p, .blog-intro, .legal-copy, .blog-body > .blog-narrow > :is(p, ol, ul, nav, blockquote)) {
+    font-size: var(--hw-prose-size) !important;
+    line-height: var(--hw-prose-leading) !important;
+    letter-spacing: normal !important;
+  }
+
+  main .blog-body > .blog-narrow > :is(ol, ul) > li {
+    font-size: inherit !important;
+    line-height: inherit !important;
+  }
+
+  main :is(.legal-copy, .blog-body) p:not(:where(.eyebrow, .blog-meta, .note, .demand-format-card *, .demand-format-note, .article-cta *)) {
+    line-height: var(--hw-prose-leading) !important;
+  }
+
+  main :is(.legal-copy, .blog-body > .blog-narrow) > :is(ul, ol) > li + li {
+    margin-block-start: .5em;
+  }
+}

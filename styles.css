@@ -1,7 +1,9 @@
+@import url("/site-typography.css");
+
 :root{--bg:#f6f6f2;--paper:#fff;--ink:#111;--muted:#6e6e6e;--line:#deded8;--teaser-border:#a8afb7;--max:1440px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);letter-spacing:-.015em}
+body{margin:0;font-family:var(--hw-font);color:var(--ink);background:var(--bg);letter-spacing:-.015em}
 a{color:inherit;text-decoration:none}
 .wrap{width:min(calc(100% - 48px),var(--max));margin:auto}
 .nav-wrap{position:sticky;top:0;z-index:30;background:rgba(246,246,242,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(17,17,17,.08)}
@@ -687,7 +689,7 @@ input,textarea{width:100%;padding:15px 16px;border:1px solid #cfcfc9;border-radi
   backdrop-filter:blur(5px);
   -webkit-backdrop-filter:blur(5px);
   color:rgba(255,255,255,.72);
-  font-family:Helvetica,Arial,sans-serif;
+  font-family:inherit;
   font-size:12px;
   font-weight:700;
   line-height:1;
