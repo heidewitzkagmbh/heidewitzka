@@ -1,5 +1,21 @@
 [
   {
+    "id": "google-youtube-ads-mobiler-checkout-usa",
+    "date": "2026-12-10",
+    "platform": "Google Ads",
+    "topic": "Mobile YouTube-Platzierungen und Checkout",
+    "status": "Rollout zur allgemeinen Verfügbarkeit in den USA",
+    "title": "Google rollt Direktkauf in mobilen YouTube-Anzeigen in den USA aus",
+    "summary": "Google weitet den Direktkauf per Google Pay auf mobile YouTube-Anzeigen in den USA aus. Der Checkout über das Universal Commerce Protocol funktioniert in Demand Gen und Performance Max. Die angezeigten Produkte stammen aus dem Merchant-Center-Feed.",
+    "action": "Bei US-Kampagnen in Demand Gen oder Performance Max im Merchant Center den UCP-Status prüfen und kontrollieren, welche Produkte aus dem verknüpften Feed für den Direktkauf berechtigt sind.",
+    "sources": [
+      {
+        "label": "Google · Ankündigung vom 10. Dezember",
+        "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/"
+      }
+    ]
+  },
+  {
     "id": "google-youtube-ctv-checkout-google-pay-usa",
     "date": "2026-12-10",
     "platform": "Google Ads",
