@@ -124,10 +124,10 @@
     if (!header || document.querySelector('.hw-page-tools')) return;
     if (['/', '/index', '/startseite-test'].includes(path)) return;
     const heading = document.querySelector('main h1, h1');
-    const labels = {'/kampagnen':'Kampagnenmanagement','/ai':'KI im Marketing','/search':'Suche & KI','/blog':'Blog','/shop':'Leistungen & Preise','/kampagnen/google-ads':'Google Ads','/kampagnen/google-ads/werbemittel':'Werbemittel','/kampagnen/microsoft-ads':'Microsoft Ads','/kampagnen/chatgpt-ads':'ChatGPT Ads','/kampagnen/meta-ads':'Meta Ads','/kampagnen/netflix-ads':'Netflix Ads','/kampagnen/linkedin':'LinkedIn','/kampagnen/pinterest':'Pinterest','/kampagnen/tiktok-ads':'TikTok Ads','/kampagnen/display':'Display'};
+    const labels = {'/kampagnen':'Kampagnenmanagement','/ai':'KI im Marketing','/search':'Suche & KI','/blog':'Blog','/wissen':'Wissen','/shop':'Leistungen & Preise','/kampagnen/google-ads':'Google Ads','/kampagnen/google-ads/werbemittel':'Werbemittel','/kampagnen/microsoft-ads':'Microsoft Ads','/kampagnen/chatgpt-ads':'ChatGPT Ads','/kampagnen/meta-ads':'Meta Ads','/kampagnen/netflix-ads':'Netflix Ads','/kampagnen/linkedin':'LinkedIn','/kampagnen/pinterest':'Pinterest','/kampagnen/tiktok-ads':'TikTok Ads','/kampagnen/display':'Display'};
     const title = labels[path] || heading?.textContent.trim() || document.title.split('|')[0].trim();
     const items = [{name:'Startseite',path:'/'}];
-    const parent = ['/kampagnen', '/ai', '/blog', '/shop'].find(section => path.startsWith(section + '/'));
+    const parent = ['/kampagnen', '/ai', '/blog', '/shop', '/wissen'].find(section => path.startsWith(section + '/'));
     if (parent && parent !== path) {
       const segments = path.slice(parent.length + 1).split('/');
       let ancestor = parent;
@@ -154,7 +154,7 @@
     for(const [provider,label,base,mark] of [['claude','Claude','https://claude.ai/new?q=','✳'],['chatgpt','ChatGPT','https://chatgpt.com/?q=','']]){
       const a=document.createElement('a');a.href=base+encodeURIComponent(prompt);a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Mit '+label+' lesen (neuer Tab)');
       const icon=document.createElement('span');icon.className='hw-ai-mark hw-ai-'+provider;icon.setAttribute('aria-hidden','true');
-      if(provider==='chatgpt'){const img=document.createElement('img');img.src='/assets/chatgpt-ads-icon.png';img.alt='';icon.append(img);}else icon.textContent=mark;
+      if(provider==='chatgpt'){const img=document.createElement('img');img.src='/assets/chatgpt-ads-icon.png';img.alt='';img.width=20;img.height=20;icon.append(img);}else icon.textContent=mark;
       const copy=document.createElement('span');copy.textContent='Mit '+label+' lesen';a.append(icon,copy);
       a.addEventListener('click',()=>{if(consent==='granted') (window.dataLayer=window.dataLayer||[]).push({event:'ai_read_click',ai_provider:provider,page_path:path});});
       actions.append(a);
