@@ -140,5 +140,5 @@
   option.value = option.textContent = labels[key];
   topic.appendChild(option);
   topic.value = labels[key];
-  if (!message.value) message.value = 'Ich interessiere mich für '+labels[key]+'.\n\nUnsere aktuelle Situation:\n\nUnser Ziel:\n\nGewünschter Zeitraum:\n';
+  if (!message.value) message.value = 'Ich interessiere mich für die Leistung „'+labels[key]+'“.\n\nUnsere aktuelle Situation:\n\nUnser Ziel:\n\nGewünschter Zeitraum:\n';
 })();
