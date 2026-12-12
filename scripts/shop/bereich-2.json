@@ -1,0 +1,529 @@
+[
+  {
+    "i": 19,
+    "t": "LinkedIn Ads Audit",
+    "q": "Welche Kampagnen bringen den Vertrieb ins Gespräch?",
+    "lead": "Wir gleichen Leadkosten und Rückmeldungen zu den erreichten Unternehmen ab.",
+    "scope": "1 Konto, 5 Kampagnen, 1 Quartal",
+    "result": "Prüfbericht mit Vertriebsabgleich",
+    "inp": "Kampagnenexport und anonymisierte Leadstatus",
+    "exc": "Änderungen an Anzeigen und Formularen",
+    "rows": [
+      [
+        "Kampagne A",
+        "600 € · 12 Leads · 2 Gespräche → 300 € je Gespräch"
+      ],
+      [
+        "Kampagne B",
+        "800 € · 8 Leads · 4 Gespräche → 200 € je Gespräch"
+      ],
+      [
+        "Priorität",
+        "Qualifizierung in A prüfen, bevor das Budget steigt."
+      ]
+    ],
+    "faq": [
+      "Was passiert ohne CRM-Daten?",
+      "Wir bewerten Zielgruppen und Formulare. Die spätere Qualität weisen wir als offene Frage aus."
+    ],
+    "focus": "LinkedIn-Audit",
+    "role": "B2B-Marketing und Vertrieb",
+    "kind": "metric",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "B2B-Kunden gewinnen",
+    "url": "/shop/linkedin-ads-audit",
+    "price": "ab 750 €",
+    "alt": 48,
+    "when": "der Rücklauf aus dem Vertrieb erst aufbereitet werden muss",
+    "nxt": 21,
+    "context": "Die Zahl der Formulare sieht gut aus, der Vertrieb vereinbart aber kaum Gespräche. Auch bei einer Budgetumschichtung zwischen Zielgruppen ist dieser Abgleich hilfreich.",
+    "chart": [
+      "Kosten je Gespräch in €",
+      "A",
+      300,
+      "B",
+      200
+    ]
+  },
+  {
+    "i": 20,
+    "t": "LinkedIn-Zielgruppenanalyse",
+    "q": "Sind Ihre Wunschkunden auf LinkedIn erreichbar?",
+    "lead": "Wir gleichen reale Käuferrollen mit den verfügbaren Merkmalen im Zielmarkt ab.",
+    "scope": "1 Land, 3 Rollen, 2 Branchen",
+    "result": "Rollenprofil mit Reichweitenkorridoren",
+    "inp": "Kundenprofil, Ausschlüsse und Zugang zur Zielgruppenplanung",
+    "exc": "Kampagneneinrichtung",
+    "rows": [
+      [
+        "Einkauf",
+        "Branche passt, Titel variieren stark."
+      ],
+      [
+        "Technik",
+        "Funktion plus Führungsebene als Alternative prüfen."
+      ],
+      [
+        "Geschäftsführung",
+        "Kleine Firmen getrennt betrachten, Doppelungen ausweisen."
+      ]
+    ],
+    "faq": [
+      "Sind Reichweiten personengenau?",
+      "Es sind Schätzungen zum Prüfzeitpunkt. Wir dokumentieren die gewählten Filter."
+    ],
+    "focus": "Zielgruppenanalyse",
+    "role": "B2B-Marketing und Vertrieb",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "B2B-Kunden gewinnen",
+    "url": "/shop/linkedin-zielgruppenanalyse",
+    "price": "500 €",
+    "alt": 31,
+    "when": "die Entscheider im Kaufprozess noch unklar sind",
+    "nxt": 21,
+    "context": "Sie möchten eine neue Branche erreichen oder Ihre bisherige Liste enthält sehr unterschiedliche Jobtitel. Vor der Kampagne klären wir, wie sich die Käuferrolle überhaupt abbilden lässt."
+  },
+  {
+    "i": 21,
+    "t": "LinkedIn-Targeting planen",
+    "q": "Wie testen Sie zwei Käufergruppen ohne unnötige Überschneidungen?",
+    "lead": "Wir übersetzen bekannte Rollen in prüfbare Einstellungen im Kampagnenmanager.",
+    "scope": "3 Zielgruppen, 1 Ausschlussliste, 2 Testzellen",
+    "result": "Filterplan mit Testlogik",
+    "inp": "Rollenprofile, Zielfirmen und verfügbare Kontomerkmale",
+    "exc": "Upload personenbezogener Listen",
+    "rows": [
+      [
+        "Gruppe A",
+        "Produktion · Leitungsfunktion in Industriebetrieben"
+      ],
+      [
+        "Gruppe B",
+        "Einkauf · vergleichbare Firmengröße"
+      ],
+      [
+        "Kontrolle",
+        "Eigene Firma ausschließen, Überschneidung vor dem Start prüfen."
+      ]
+    ],
+    "faq": [
+      "Übernehmen Sie vorhandene Firmenlisten?",
+      "Wir prüfen Herkunft, Freigabe und Eignung. Die tatsächliche Zuordnung hängt vom Konto ab."
+    ],
+    "focus": "Targeting-Plan",
+    "role": "B2B-Marketing und Vertrieb",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "B2B-Kunden gewinnen",
+    "url": "/shop/linkedin-targeting-planen",
+    "price": "625 €",
+    "alt": 20,
+    "when": "die Erreichbarkeit Ihrer Wunschkunden noch offen ist",
+    "nxt": 22,
+    "context": "Ihre Zielrollen stehen fest, aber mehrere Anzeigengruppen würden ähnliche Personen erreichen. Ein geplanter Vergleich macht auch sichtbar, wo ein Ausschluss zu viel Reichweite kostet."
+  },
+  {
+    "i": 22,
+    "t": "Leads mit LinkedIn gewinnen",
+    "q": "Wer ruft neue Interessenten an und mit welchem Anlass?",
+    "lead": "Wir bauen die Kampagne bis zur getesteten Übergabe an Ihren Vertrieb auf.",
+    "scope": "1 Angebot, 2 Anzeigen, 1 Formular, 1 Übergabetest",
+    "result": "Eingerichtete Kampagne mit Übergabeplan",
+    "inp": "Seitenrolle, Vertriebszuständigkeit und Datenschutzhinweise",
+    "exc": "Individuelle CRM-Entwicklung und Vertriebsanrufe",
+    "rows": [
+      [
+        "Anzeige",
+        "„Welche Lagerfläche brauchen Sie 2027?“"
+      ],
+      [
+        "Formular",
+        "Planungszeitraum und geschäftlicher Kontakt"
+      ],
+      [
+        "Übergabe",
+        "Testeintrag landet beim regionalen Vertrieb mit Rückrufaufgabe."
+      ]
+    ],
+    "faq": [
+      "Wie vermeiden wir unpassende Kontakte?",
+      "Wir vereinbaren ein Qualifikationsmerkmal und prüfen im Test, ob es im Vertrieb ankommt."
+    ],
+    "focus": "Leadkampagne",
+    "role": "B2B-Marketing und Vertrieb",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "B2B-Kunden gewinnen",
+    "url": "/shop/leads-mit-linkedin-gewinnen",
+    "price": "ab 1.250 €",
+    "alt": 23,
+    "when": "ein fertiges Whitepaper im Mittelpunkt steht",
+    "nxt": 48,
+    "context": "Eine Fachveranstaltung braucht Anmeldungen oder Ihr Vertrieb möchte Demos mit einer bestimmten Käufergruppe vereinbaren. Entscheidend ist, wer die Anfrage nach dem Absenden übernimmt."
+  },
+  {
+    "i": 23,
+    "t": "LinkedIn Document Ads",
+    "q": "Welche Seite Ihres Whitepapers macht Lust auf mehr?",
+    "lead": "Wir bauen einen dokumentbasierten Einstieg und testen den Übergang zur Kontaktabfrage.",
+    "scope": "1 fertiges PDF, 2 Einstiege, 1 Lead-Formular",
+    "result": "Anzeigenentwurf und eingerichtete Dokumentkampagne",
+    "inp": "PDF, Nutzungsrechte, Konto und Freigabe für das Formular",
+    "exc": "Neuentwicklung des Whitepapers",
+    "rows": [
+      [
+        "Seite 1",
+        "„Was kostet ein stillstehendes Lager?“"
+      ],
+      [
+        "Vorschau",
+        "Eine Beispielrechnung zeigt den ersten Kostenblock."
+      ],
+      [
+        "Kontakt",
+        "Vollständiges Rechenmodell nach Formularabgabe anbieten."
+      ]
+    ],
+    "faq": [
+      "Wie viele Seiten sind vorab lesbar?",
+      "Wir prüfen die Vorschauoptionen im konkreten Konto und stimmen den Ausschnitt am Dokument ab."
+    ],
+    "focus": "Dokumentkampagne",
+    "role": "B2B-Marketing und Vertrieb",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "B2B-Kunden gewinnen",
+    "url": "/shop/linkedin-document-ads",
+    "price": "ab 1.000 €",
+    "alt": 82,
+    "when": "die Entscheidungshilfe noch geschrieben werden muss",
+    "nxt": 48,
+    "context": "Sie haben eine Studie oder einen Leitfaden, dessen Mehrwert auf dem Titel allein kaum erkennbar ist. Eine gezielte Leseprobe hilft Interessenten bei der Entscheidung über die Kontaktabgabe."
+  },
+  {
+    "i": 24,
+    "t": "Meta Creative Audit",
+    "q": "Warum bleibt die Reaktion trotz hoher Reichweite aus?",
+    "lead": "Wir markieren, wo Bild, Einstieg und Angebot unterschiedliche Erwartungen wecken.",
+    "scope": "6 statische Motive, 1 Kampagnenziel",
+    "result": "Kommentierter Motivbogen mit Testpriorität",
+    "inp": "Motive und Leistungsdaten je Platzierung",
+    "exc": "Produktion neuer Varianten",
+    "rows": [
+      [
+        "Bild",
+        "Sofa im Raum · Produktgröße unklar"
+      ],
+      [
+        "Einstieg",
+        "„Mehr Platz“ bleibt ohne Maßangabe abstrakt."
+      ],
+      [
+        "Test",
+        "Breite von 160 cm direkt neben dem Sofa zeigen."
+      ]
+    ],
+    "faq": [
+      "Kann ein Motiv trotz hoher Klickrate schwach sein?",
+      "Ja. Wir betrachten auch die anschließende Aktion, sofern sie messbar ist."
+    ],
+    "focus": "Motivprüfung",
+    "role": "Social-Media-Teams",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/meta-anzeigenmotive-pruefen",
+    "price": "500 €",
+    "alt": 29,
+    "when": "Sie eine konkrete Ursache mit einem Vergleich testen wollen",
+    "nxt": 77,
+    "context": "Ihre Anzeigen verlieren an Wirkung oder dasselbe Bild schneidet je Platzierung sehr unterschiedlich ab. Die Kommentare zeigen der Kreation, was im nächsten Entwurf geändert werden sollte."
+  },
+  {
+    "i": 25,
+    "t": "Meta-Retargeting einrichten",
+    "q": "Wie sprechen Sie Interessenten erneut an, ohne Käufer weiter mit demselben Angebot zu bewerben?",
+    "lead": "Wir richten Gruppen und Ausschlüsse ein.",
+    "scope": "1 Website, 2 Zeitfenster, 1 Kampagne",
+    "result": "Zielgruppenplan und getestete Einrichtung",
+    "inp": "Ereigniszugriff, freigegebene Datennutzung und Motive",
+    "exc": "Reparatur fehlender Ereignisse",
+    "rows": [
+      [
+        "1–7 Tage",
+        "Warenkorb ohne Kauf · Lieferoptionen zeigen"
+      ],
+      [
+        "8–30 Tage",
+        "Produktansicht · Auswahlhilfe anbieten"
+      ],
+      [
+        "Ausschluss",
+        "Kaufereignis und Überschneidung der Gruppen prüfen."
+      ]
+    ],
+    "faq": [
+      "Was tun bei kleinen Gruppen?",
+      "Wir prüfen ein breiteres Zeitfenster und empfehlen bei zu wenig Daten einen späteren Start."
+    ],
+    "focus": "Retargeting",
+    "role": "Social-Media-Teams",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Kampagnen starten oder verbessern",
+    "url": "/shop/meta-retargeting-einrichten",
+    "price": "ab 750 €",
+    "alt": 36,
+    "when": "das notwendige Website-Ereignis noch fehlt",
+    "nxt": 26,
+    "context": "Besucher sehen sich viele Produkte an, kaufen aber später. Gleichzeitig sollen Bestandskunden nach dem Kauf eine andere Botschaft sehen. Der Gruppenplan trennt diese Situationen."
+  },
+  {
+    "i": 26,
+    "t": "Meta-Katalogkampagne",
+    "q": "Zeigt Ihre Anzeige den Artikel, den der Kunde angesehen hat?",
+    "lead": "Wir gleichen Katalogkennungen und Website-Ereignisse vor dem Kampagnenstart ab.",
+    "scope": "1 Katalog, 1 Produktset, 3 Testartikel",
+    "result": "Kampagne und dokumentierter Artikeltest",
+    "inp": "Katalogrolle, eingerichtete Ereignisse und Produktlinks",
+    "exc": "Neuaufbau des Feeds",
+    "rows": [
+      [
+        "Katalog",
+        "Leuchte L17 · Variante Messing"
+      ],
+      [
+        "Ereignis",
+        "Produktansicht meldet L17 statt L17-M."
+      ],
+      [
+        "Vorschau",
+        "Variantenbezug korrigieren, Messingmotiv kontrollieren."
+      ]
+    ],
+    "faq": [
+      "Ist ein vollständiger Shopumbau nötig?",
+      "Häufig genügt eine einheitliche Kennung. Tieferliegende Datenfehler grenzen wir vorab ab."
+    ],
+    "focus": "Katalogkampagne",
+    "role": "E-Commerce-Leitung",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Kampagnen starten oder verbessern",
+    "url": "/shop/meta-katalogkampagne",
+    "price": "ab 1.000 €",
+    "alt": 16,
+    "when": "bereits die Produktdaten Lücken zeigen",
+    "nxt": 24,
+    "context": "Ein variantenreicher Shop zeigt falsche Motive oder eine bestimmte Produktlinie soll separat beworben werden. Der Artikeltest deckt Verwechslungen vor der Freigabe auf."
+  },
+  {
+    "i": 27,
+    "t": "Pinterest-Kampagne starten",
+    "q": "Wie wird aus einer gespeicherten Idee ein Produktbesuch?",
+    "lead": "Wir verbinden Pins mit der passenden Auswahlseite und einem überprüfbaren Ziel.",
+    "scope": "1 Kampagne, 3 vorhandene Pins, 1 Zielseite",
+    "result": "Eingerichteter Test mit Linkprüfung",
+    "inp": "Business-Zugang, freigegebene Pins und Messziel",
+    "exc": "Neuproduktion der Bildmotive",
+    "rows": [
+      [
+        "Pin",
+        "„Balkon gestalten auf 4 m²“"
+      ],
+      [
+        "Zielseite",
+        "Schmale Sets mit Maßen und Liefertermin"
+      ],
+      [
+        "Messung",
+        "Aufruf der Setdetails getrennt von ausgehenden Klicks auswerten."
+      ]
+    ],
+    "faq": [
+      "Brauchen wir einen Produktkatalog?",
+      "Für den hier geplanten Besuch einer Auswahlseite klären wir zuerst das Anzeigenformat. Shopping erfordert eine eigene Datenprüfung."
+    ],
+    "focus": "Pinterest-Setup",
+    "role": "Social-Media-Teams",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Kampagnen starten oder verbessern",
+    "url": "/shop/pinterest-kampagne-starten",
+    "price": "ab 1.000 €",
+    "alt": 84,
+    "when": "Ihre Motive erst für das neue Format angepasst werden müssen",
+    "nxt": 100,
+    "context": "Sie vermarkten Produkte mit längerer Planungsphase oder möchten eine saisonale Ideensammlung testen. Der Weg vom Pin zur Auswahlseite steht dabei im Mittelpunkt."
+  },
+  {
+    "i": 28,
+    "t": "Social Ads im Wettbewerb",
+    "q": "Was versprechen Ihre Wettbewerber in den ersten Sekunden?",
+    "lead": "Wir vergleichen öffentliche Anzeigen und entwickeln eine eigene Gegenposition.",
+    "scope": "3 Anbieter, 1 Plattform, bis zu 12 öffentliche Anzeigen",
+    "result": "Motivvergleich mit Fundstellen und Abrufdatum",
+    "inp": "Wettbewerber, Markt und eigener Angebotsvorteil",
+    "exc": "Fremde Kontodaten und Motivkopien",
+    "rows": [
+      [
+        "Anbieter A",
+        "Rabatt als erster Blickfang"
+      ],
+      [
+        "Anbieter B",
+        "Aufbauvideo mit Zeitangabe"
+      ],
+      [
+        "Eigene Chance",
+        "Reparierbarkeit in einer kurzen Demonstration belegen."
+      ]
+    ],
+    "faq": [
+      "Woran erkennt man die erfolgreichste Anzeige?",
+      "Öffentlich sichtbare Laufzeiten belegen keinen wirtschaftlichen Erfolg. Wir werten beobachtbare Botschaften aus."
+    ],
+    "focus": "Anzeigenvergleich",
+    "role": "Social-Media-Teams",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/social-ads-im-wettbewerb",
+    "price": "ab 500 €",
+    "alt": 54,
+    "when": "Sie Preise und Leistungsangebote umfassend vergleichen möchten",
+    "nxt": 29,
+    "context": "Vor einer neuen Motivserie möchten Sie gängige Werbeversprechen erkennen oder eine eigene Position finden. Die Fundstellen lassen sich im Kreativbriefing direkt vergleichen."
+  },
+  {
+    "i": 29,
+    "t": "Creative-Tests planen",
+    "q": "Was hat den Unterschied gemacht, der Einstieg oder das Angebot?",
+    "lead": "Wir entwerfen einen Test, der eine einzelne Entscheidung ermöglicht.",
+    "scope": "1 Hypothese, 3 Varianten, 1 Entscheidungsregel",
+    "result": "Testmatrix mit Mess- und Abbruchkriterien",
+    "inp": "Ausgangsmotiv, Vergleichsdaten und Testbudget",
+    "exc": "Schaltung und Motivproduktion",
+    "rows": [
+      [
+        "Konstant",
+        "Preis, Publikum, Laufzeit und Zielseite"
+      ],
+      [
+        "Variation",
+        "Erstes Bild zeigt Produkt, Einsatz oder Ergebnis."
+      ],
+      [
+        "Entscheidung",
+        "Kosten je qualifizierter Anfrage vergleichen, bei geringer Fallzahl offenlassen."
+      ]
+    ],
+    "faq": [
+      "Wie lange muss der Test laufen?",
+      "Das hängt vom bisherigen Volumen und dem relevanten Unterschied ab. Beides fließt in die Planung ein."
+    ],
+    "focus": "Testkonzept",
+    "role": "Social-Media-Teams",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/creative-tests-planen",
+    "price": "500 €",
+    "alt": 24,
+    "when": "die Schwächen der Ausgangsmotive noch unklar sind",
+    "nxt": 30,
+    "context": "Zuletzt wurden Text, Bild und Zielgruppe gleichzeitig geändert. Oder vor der nächsten Produktion muss geklärt werden, welche Bildrichtung ein größeres Budget erhält."
+  },
+  {
+    "i": 30,
+    "t": "Anzeigenvarianten entwickeln",
+    "q": "Welches Kaufmotiv fehlt in Ihrer laufenden Kampagne?",
+    "lead": "Wir variieren eine bestehende Anzeige für drei konkrete Einwände.",
+    "scope": "1 Ausgangsmotiv, 3 Varianten, 1 Korrekturrunde",
+    "result": "Drei Anzeigenentwürfe mit Einsatzempfehlung",
+    "inp": "Editierbare Vorlage, Markenregeln und Kundenfragen",
+    "exc": "Neues Fotoshooting",
+    "rows": [
+      [
+        "Zeit",
+        "„Heute bestellen, am Freitag montieren“"
+      ],
+      [
+        "Platz",
+        "„Passt in eine 60-cm-Nische“"
+      ],
+      [
+        "Sicherheit",
+        "„Ersatzteile einzeln nachbestellen“"
+      ]
+    ],
+    "faq": [
+      "Dürfen wir alle Aussagen verwenden?",
+      "Wir markieren jede Angabe, für die vor dem Einsatz ein Produktnachweis fehlt."
+    ],
+    "focus": "Anzeigenvarianten",
+    "role": "Social-Media-Teams",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/anzeigenvarianten-entwickeln",
+    "price": "ab 500 €",
+    "alt": 77,
+    "when": "Sie komplett neue Bildideen brauchen",
+    "nxt": 29,
+    "context": "Ihr Hauptmotiv funktioniert, zeigt aber nur ein Kaufargument. Neue Varianten helfen, einen zweiten Einwand aufzugreifen, ohne die gesamte Kampagne neu aufzusetzen."
+  },
+  {
+    "i": 31,
+    "t": "B2B-Zielgruppenstrategie",
+    "q": "Wer stellt die Fachfrage und wer gibt das Budget frei?",
+    "lead": "Wir ordnen die Beteiligten einer Kaufentscheidung passenden Inhalten und Kanälen zu.",
+    "scope": "1 Produkt, 4 Entscheidungsrollen, 3 Kaufphasen",
+    "result": "Entscheiderkarte mit Kanalempfehlung",
+    "inp": "Vertriebsgespräch, typische Einwände und Kaufprozess",
+    "exc": "Technische Einrichtung im Werbekonto",
+    "rows": [
+      [
+        "Fachbereich",
+        "Suche · technische Kompatibilität klären"
+      ],
+      [
+        "Einkauf",
+        "Vergleichsblatt · laufende Kosten belegen"
+      ],
+      [
+        "Geschäftsführung",
+        "LinkedIn · Investitionsrisiko anhand eines Pilotplans zeigen"
+      ]
+    ],
+    "faq": [
+      "Wie prüfen wir die Rollen?",
+      "Wir vergleichen die Annahmen mit konkreten abgeschlossenen und verlorenen Vertriebsfällen."
+    ],
+    "focus": "Zielgruppenstrategie",
+    "role": "B2B-Marketing und Vertrieb",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "B2B-Kunden gewinnen",
+    "url": "/shop/b2b-zielgruppenstrategie",
+    "price": "ab 875 €",
+    "alt": 20,
+    "when": "Sie Ihre Rollen auf LinkedIn eingrenzen möchten",
+    "nxt": 74,
+    "context": "Im Erstgespräch sitzt die Technik, später entscheidet der Einkauf. Für lange Verkaufszyklen und neue Zielbranchen braucht jede Rolle einen passenden Beleg."
+  }
+]

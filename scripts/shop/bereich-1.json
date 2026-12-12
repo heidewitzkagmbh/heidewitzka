@@ -1,0 +1,743 @@
+[
+  {
+    "i": 1,
+    "t": "Google Ads Quick Check",
+    "q": "Warum kostet eine Anfrage plötzlich mehr?",
+    "lead": "Wir grenzen die Veränderung auf eine Kampagne ein und benennen den ersten Prüfschritt.",
+    "scope": "1 Kampagne, 2 Zeiträume, 1 konkrete Frage",
+    "result": "Kurzbefund mit Vorher-nachher-Vergleich",
+    "inp": "Lesezugriff und Datum des Einbruchs",
+    "exc": "Vollständige Kontoanalyse",
+    "rows": [
+      [
+        "Mai",
+        "800 € · 20 Anfragen · 40 € je Anfrage"
+      ],
+      [
+        "Juni",
+        "800 € · 10 Anfragen · 80 € je Anfrage"
+      ],
+      [
+        "Erste Spur",
+        "Klickzahl stabil. Formular nach dem Relaunch testen."
+      ]
+    ],
+    "faq": [
+      "Reicht ein Screenshot?",
+      "Ein Verlauf mit Kosten, Klicks und Abschlüssen hilft. Für die Ursache brauchen wir zusätzlich die Änderungshistorie."
+    ],
+    "focus": "Kampagnendiagnose",
+    "role": "Performance-Marketing",
+    "kind": "metric",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Konto prüfen",
+    "url": "/shop/google-ads-quick-check",
+    "price": "250 €",
+    "alt": 6,
+    "when": "die Kosten auf unpassende Suchbegriffe zurückgehen",
+    "nxt": 10,
+    "context": "Die Kosten sind nach einem Relaunch gestiegen oder die Zahl der Anfragen bricht nur in einer Region ein. Der Kurzbefund hilft bei der Entscheidung, wo Ihr Team zuerst nachsehen sollte.",
+    "chart": [
+      "Anfragekosten in €",
+      "Mai",
+      40,
+      "Juni",
+      80
+    ]
+  },
+  {
+    "i": 2,
+    "t": "Microsoft Ads Audit",
+    "q": "Welche Einstellungen passen nach dem Import noch zu Ihrem Geschäft?",
+    "lead": "Wir zeigen, wo das Microsoft-Ads-Konto nach dem Import eigene Einstellungen für Budget, Region oder Conversion-Ziele braucht.",
+    "scope": "1 Konto, bis 5 Suchkampagnen, 90 Tage",
+    "result": "Prüfbericht mit Prioritäten",
+    "inp": "Lesezugriff, regionale Liefergrenzen und Importplan",
+    "exc": "Änderungen an Importregeln",
+    "rows": [
+      [
+        "Hoch",
+        "Import überschreibt die regionale Budgetgrenze."
+      ],
+      [
+        "Mittel",
+        "Standorte außerhalb des Liefergebiets prüfen."
+      ],
+      [
+        "Abnahme",
+        "Nach dem nächsten Import Soll und Ist vergleichen."
+      ]
+    ],
+    "faq": [
+      "Funktioniert das ohne Google-Konto?",
+      "Ja. Wir prüfen Microsoft Ads eigenständig und kennzeichnen ungeklärte Importursachen."
+    ],
+    "focus": "Importprüfung",
+    "role": "Performance-Marketing",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Konto prüfen",
+    "url": "/shop/microsoft-ads-audit",
+    "price": "ab 750 €",
+    "alt": 14,
+    "when": "der Wechsel von Google zu Microsoft noch bevorsteht",
+    "nxt": 39,
+    "context": "Nach einem Import ändern sich Budgets unerwartet oder Anfragen kommen aus nicht belieferten Gebieten. Die Prioritätenliste trennt Importfehler von eigenständigen Entscheidungen im Microsoft-Konto."
+  },
+  {
+    "i": 3,
+    "t": "Performance-Max-Audit",
+    "q": "Verkauft die Kampagne die richtigen Produkte?",
+    "lead": "Wir verbinden Zielvorhaben, Produktgruppen und Werbemittel mit Ihren Margenzielen.",
+    "scope": "1 Kampagne, 3 Asset-Gruppen, 1 Markt",
+    "result": "Befundliste mit Testreihenfolge",
+    "inp": "Kampagnenzugriff, Zielwerte und Produktmargen",
+    "exc": "Umbau von Feed oder Geboten",
+    "rows": [
+      [
+        "Ziel",
+        "Kauf und Warenkorb werden gleich gewichtet."
+      ],
+      [
+        "Signal",
+        "Bestandskundenliste seit Januar unverändert."
+      ],
+      [
+        "Motiv",
+        "Winterbild für Sommerlinie ersetzen und Kaufziel prüfen."
+      ]
+    ],
+    "faq": [
+      "Lässt sich jedes Motiv einzeln bewerten?",
+      "Wir zeigen verfügbare Daten und markieren, wo nur ein eigener Test Klarheit bringt."
+    ],
+    "focus": "Zielprüfung",
+    "role": "Performance-Marketing",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Konto prüfen",
+    "url": "/shop/performance-max-audit",
+    "price": "ab 875 €",
+    "alt": 5,
+    "when": "Sie vor allem Deckungsbeiträge im Sortiment prüfen möchten",
+    "nxt": 16,
+    "context": "Ein Bestseller dominiert die Ausspielung oder die Gebotsstrategie zählt unverbindliche Aktionen mit. Der Befund zeigt, an welcher Stelle eine Änderung für Ihren Umsatz relevant ist."
+  },
+  {
+    "i": 4,
+    "t": "Demand-Gen-Audit",
+    "q": "Viele Videoaufrufe und kaum Anfragen?",
+    "lead": "Wir prüfen, ob der nächste Schritt zum Interesse des Publikums passt.",
+    "scope": "1 Kampagne, 6 Anzeigen, 2 Zielseiten",
+    "result": "Matrix aus Zielgruppe, Motiv und Ziel",
+    "inp": "Anzeigenbericht, Zielseiten und gewünschte Aktion",
+    "exc": "Produktion neuer Videos",
+    "rows": [
+      [
+        "Publikum",
+        "Interessenten für Küchenplanung"
+      ],
+      [
+        "Anzeige",
+        "Kurzvideo verspricht einen kostenlosen Grundriss."
+      ],
+      [
+        "Zielseite",
+        "Nur Terminbuchung sichtbar. Grundriss als nächsten Schritt testen."
+      ]
+    ],
+    "faq": [
+      "Warum trennen Sie Klicks und Sichtkontakte?",
+      "Eine spätere Anfrage nach einer Einblendung beantwortet eine andere Frage als ein direkter Besuch."
+    ],
+    "focus": "Anzeigenprüfung",
+    "role": "Performance-Marketing",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Konto prüfen",
+    "url": "/shop/demand-gen-audit",
+    "price": "ab 625 €",
+    "alt": 29,
+    "when": "Sie bereits wissen, welche Motive gegeneinander antreten sollen",
+    "nxt": 79,
+    "context": "Auf Ihr Video folgen viele Besuche, doch das beworbene Angebot wird selten angefragt. Ein zweiter Anlass ist der Vergleich von Motiven, die ganz verschiedene Zielseiten bewerben."
+  },
+  {
+    "i": 5,
+    "t": "Shopping-Kampagnen prüfen",
+    "q": "Welches Sortiment trägt nach Werbekosten noch zum Ergebnis bei?",
+    "lead": "Wir ordnen die Ausgaben Ihren Warengruppen und Margen zu.",
+    "scope": "1 Shop, bis 5 Warengruppen, 1 Quartal",
+    "result": "Sortimentsrechnung als Tabelle",
+    "inp": "Kostenexport, Erlöse und Deckungsbeiträge vor Werbung",
+    "exc": "Änderungen an Produktdaten",
+    "rows": [
+      [
+        "Tische",
+        "1.200 € Deckungsbeitrag − 500 € Werbung → 700 €"
+      ],
+      [
+        "Stühle",
+        "450 € Deckungsbeitrag − 550 € Werbung → −100 €"
+      ],
+      [
+        "Beschluss",
+        "Retouren prüfen, dann Stuhlbudget begrenzen."
+      ]
+    ],
+    "faq": [
+      "Geht das ohne Margen?",
+      "Dann vergleichen wir Umsatz und Kosten. Aussagen zum Ergebnis bleiben offen."
+    ],
+    "focus": "Sortimentsanalyse",
+    "role": "E-Commerce-Leitung",
+    "kind": "metric",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Konto prüfen",
+    "url": "/shop/shopping-kampagnen-pruefen",
+    "price": "ab 750 €",
+    "alt": 16,
+    "when": "Preise oder Verfügbarkeiten im Feed unplausibel sind",
+    "nxt": 15,
+    "context": "Der Umsatz wächst bei sinkender Marge oder günstige Artikel binden überproportional viel Budget. Die Sortimentsrechnung ordnet beides wirtschaftlich ein.",
+    "chart": [
+      "Werbekosten in €",
+      "Tische",
+      500,
+      "Stühle",
+      550
+    ]
+  },
+  {
+    "i": 6,
+    "t": "Suchanfragen analysieren",
+    "q": "Welche Suchbegriffe bringen Kaufinteresse ins Konto?",
+    "lead": "Wir trennen passende Anfragen von Streuverlusten und begründen jeden Ausschluss.",
+    "scope": "1 Konto, bis zu 250 sichtbare Suchanfragen",
+    "result": "Kommentierte Liste zur Freigabe",
+    "inp": "Suchanfragenexport und ausgeschlossene Leistungen",
+    "exc": "Einspielen der Ausschlüsse",
+    "rows": [
+      [
+        "„pumpe mieten“",
+        "Mietabsicht · als eigenes Thema aufnehmen"
+      ],
+      [
+        "„pumpe selber bauen“",
+        "Anleitung · bei reinem Verleih ausschließen"
+      ],
+      [
+        "„pumpe gebraucht“",
+        "Kaufinteresse · zuerst Gebrauchtverkauf klären"
+      ]
+    ],
+    "faq": [
+      "Werden alle Suchanfragen sichtbar?",
+      "Wir bewerten die verfügbaren Zeilen und weisen den Anteil nicht zuordenbarer Kosten aus, soweit ermittelbar."
+    ],
+    "focus": "Suchbegriffsprüfung",
+    "role": "Performance-Marketing",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Konto prüfen",
+    "url": "/shop/suchanfragen-analysieren",
+    "price": "ab 375 €",
+    "alt": 7,
+    "when": "Ihnen für ein neues Angebot die ersten Suchthemen fehlen",
+    "nxt": 10,
+    "context": "Ihr Verkauf meldet Anfragen für Leistungen, die Sie nicht anbieten. Auch vor der Ausweitung einer Kampagne lohnt ein Blick auf die bisherigen Suchanfragen."
+  },
+  {
+    "i": 7,
+    "t": "Keywords und Wettbewerber",
+    "q": "Mit welchen Suchthemen lohnt sich der Einstieg?",
+    "lead": "Wir vergleichen Ihr Angebot mit öffentlich sichtbaren Alternativen und priorisieren Suchabsichten.",
+    "scope": "1 Markt, 3 Anbieter, 30 Suchbegriffe",
+    "result": "Suchthemenkarte mit Quellen",
+    "inp": "Leistungsübersicht, Region und Wettbewerbsliste",
+    "exc": "Verbindliche Prognose fremder Gebote",
+    "rows": [
+      [
+        "„Wartung Köln“",
+        "Zwei Anbieter nennen feste Anfahrtszeiten."
+      ],
+      [
+        "„Wartungsvertrag“",
+        "Kein Vergleich des Leistungsumfangs sichtbar."
+      ],
+      [
+        "Priorität",
+        "Vertragsvergleich testen, wenn eigener Service klar abweicht."
+      ]
+    ],
+    "faq": [
+      "Sehen Sie fremde Budgets?",
+      "Öffentliche Anzeigen belegen eine Ansprache. Die tatsächlichen Ausgaben der Anbieter bleiben unbekannt."
+    ],
+    "focus": "Suchthemen",
+    "role": "Performance-Marketing",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Konto prüfen",
+    "url": "/shop/keywords-und-wettbewerber",
+    "price": "ab 625 €",
+    "alt": 6,
+    "when": "Sie bereits viele Klicks aus laufenden Kampagnen haben",
+    "nxt": 73,
+    "context": "Sie planen den Markteintritt in einer weiteren Region oder möchten für ein neues Produkt die richtigen Suchthemen auswählen. Eine begründete Reihenfolge hilft bei knappem Testbudget."
+  },
+  {
+    "i": 8,
+    "t": "Qualitätsfaktor analysieren",
+    "q": "Warum passt ein wichtiges Keyword schlecht zur Anzeige?",
+    "lead": "Wir betrachten Suchabsicht, Anzeigentext und Zielseite in einem Zusammenhang.",
+    "scope": "Bis zu 10 Keywords, 3 Anzeigen und 2 Zielseiten",
+    "result": "Diagnoseblatt pro Suchthema",
+    "inp": "Keyword-Bericht mit Teilbewertungen und URLs",
+    "exc": "Textproduktion und Seitenumbau",
+    "rows": [
+      [
+        "Keyword",
+        "„Steuerberater für Ärzte“ · Diagnose 4/10"
+      ],
+      [
+        "Anzeige",
+        "„Steuerberatung vor Ort“ lässt die Spezialisierung offen."
+      ],
+      [
+        "Zielseite",
+        "Praxisbeispiel sichtbar machen und Anfragen aus Arztpraxen messen."
+      ]
+    ],
+    "faq": [
+      "Ist ein höherer Wert das Ziel?",
+      "Der Wert hilft bei der Fehlersuche. Maßgeblich bleiben passende Mandate und deren Kosten."
+    ],
+    "focus": "Anzeigenrelevanz",
+    "role": "Performance-Marketing",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Konto prüfen",
+    "url": "/shop/qualitaetsfaktor-analysieren",
+    "price": "375 €",
+    "alt": 65,
+    "when": "das Kernproblem im Übergang zur Zielseite liegt",
+    "nxt": 11,
+    "context": "Ein wichtiges Keyword fällt durch eine schwache Bewertung auf. Oder eine gut bewertete Anzeige bringt wenig Geschäft. Wir prüfen, welche Beobachtung tatsächlich eine Änderung rechtfertigt."
+  },
+  {
+    "i": 9,
+    "t": "Unnötige Werbeausgaben finden",
+    "q": "Welche Ausgaben können Sie zur Diskussion stellen, ohne vorschnell Reichweite zu verlieren?",
+    "lead": "Wir prüfen Gegenbelege vor einer Kürzung.",
+    "scope": "1 Werbekonto, 3 Kostenblöcke, 90 Tage",
+    "result": "Prüfliste mit Kosten und Evidenz",
+    "inp": "Kostendaten, Vertriebsrücklauf und Abschlussdauer",
+    "exc": "Pauschale Budgetkürzung",
+    "rows": [
+      [
+        "420 €",
+        "Jobsuchen in einer Kundenkampagne · fachlich unpassend"
+      ],
+      [
+        "760 €",
+        "Neuer Standort · zwei Angebote noch offen"
+      ],
+      [
+        "Votum",
+        "Jobsuchen ausschließen. Standort erst nach Abschlussfrist bewerten."
+      ]
+    ],
+    "faq": [
+      "Ist die markierte Summe eine Ersparnis?",
+      "Sie bezeichnet prüfbare Ausgaben. Erst der kontrollierte Vergleich zeigt den Effekt."
+    ],
+    "focus": "Kostenprüfung",
+    "role": "Performance-Marketing",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Konto prüfen",
+    "url": "/shop/unnoetige-werbeausgaben-finden",
+    "price": "ab 500 €",
+    "alt": 61,
+    "when": "Sie zuerst die wirtschaftliche Kostengrenze benötigen",
+    "nxt": 10,
+    "context": "Sie sollen Kosten senken oder Ihr Team will einen teuren Standort abschalten. Der Abgleich mit offenen Vertriebsfällen schützt vor voreiligen Schlussfolgerungen."
+  },
+  {
+    "i": 10,
+    "t": "Kampagnen gezielt optimieren",
+    "q": "Welche Änderung sollte jetzt ins Konto?",
+    "lead": "Wir setzen freigegebene Verbesserungen um und dokumentieren, wie sich ihr Effekt prüfen lässt.",
+    "scope": "1 Konto, bis 3 Eingriffe, 1 Kontrolltermin",
+    "result": "Änderungsprotokoll mit Rückweg",
+    "inp": "Freigegebene Prioritäten, Bearbeitungsrolle und Messziel",
+    "exc": "Kompletter Neuaufbau",
+    "rows": [
+      [
+        "Befund",
+        "Anfragen aus nicht belieferten Gebieten"
+      ],
+      [
+        "Eingriff",
+        "Nach Freigabe Lieferregion enger gefasst."
+      ],
+      [
+        "Kontrolle",
+        "Anteil passender Postleitzahlen nach 14 Tagen vergleichen."
+      ]
+    ],
+    "faq": [
+      "Können wir zurückwechseln?",
+      "Wir sichern die Ausgangswerte und markieren vorab Änderungen, die sich nur eingeschränkt zurücknehmen lassen."
+    ],
+    "focus": "Optimierung",
+    "role": "Performance-Marketing",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Kampagnen starten oder verbessern",
+    "url": "/shop/kampagnen-gezielt-optimieren",
+    "price": "ab 750 €",
+    "alt": 9,
+    "when": "die Ursache hoher Kosten noch offen ist",
+    "nxt": 100,
+    "context": "Ein Audit liegt vor, im Tagesgeschäft fehlt aber die Zeit für Änderungen. Auch für eine einzelne zeitkritische Korrektur lässt sich der Eingriff klar begrenzen."
+  },
+  {
+    "i": 11,
+    "t": "Suchanzeigen neu texten",
+    "q": "Klingt Ihre Anzeige wie jede andere?",
+    "lead": "Wir schreiben eine bestehende Suchanzeige so um, dass der konkrete Kaufgrund sichtbar wird.",
+    "scope": "1 Anzeigengruppe, 8 Titel, 3 Beschreibungen, 1 Korrekturrunde",
+    "result": "Freigabebogen mit Anzeigenvorschau",
+    "inp": "Bisheriger Text, Zielseite und belegbare Vorteile",
+    "exc": "Neue Keyword-Struktur",
+    "rows": [
+      [
+        "Bisher",
+        "Ihr Partner für Logistik"
+      ],
+      [
+        "Titel A",
+        "Paletten noch heute abholen"
+      ],
+      [
+        "Titel B",
+        "Abholzeit online wählen · Nur für bestätigte Gebiete"
+      ]
+    ],
+    "faq": [
+      "Sind alle Titel gleichzeitig zu sehen?",
+      "Die Vorschau zeigt eine mögliche Kombination. Wir prüfen die Aussagen auch einzeln auf Verständlichkeit."
+    ],
+    "focus": "Anzeigentexte",
+    "role": "Performance-Marketing",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Kampagnen starten oder verbessern",
+    "url": "/shop/suchanzeigen-neu-texten",
+    "price": "375 €",
+    "alt": 73,
+    "when": "mehrere Suchabsichten eigene Anzeigen brauchen",
+    "nxt": 12,
+    "context": "Ihre Preise haben sich geändert oder Interessenten übersehen eine wichtige Produkteigenschaft. Eine neue Textfassung macht die Aussage vor dem Klick überprüfbar."
+  },
+  {
+    "i": 12,
+    "t": "Anzeigenerweiterungen erstellen",
+    "q": "Was soll der Kunde direkt aus der Anzeige erreichen?",
+    "lead": "Wir entwickeln Sitelinks und Zusatzinformationen für die häufigsten Fragen vor dem Kauf.",
+    "scope": "4 Sitelinks, 4 Zusatzinformationen, 1 Kampagne",
+    "result": "Asset-Liste mit Zielpfaden",
+    "inp": "Verfügbare Unterseiten, Nachweise und Angebotsprioritäten",
+    "exc": "Erstellung fehlender Unterseiten",
+    "rows": [
+      [
+        "Preise ansehen",
+        "→ /preise · Vergleich der Tarife"
+      ],
+      [
+        "Termin wählen",
+        "→ /termine · freie Zeitfenster"
+      ],
+      [
+        "Zusatzinfo",
+        "„Montage vor Ort“ · regional begrenzen"
+      ]
+    ],
+    "faq": [
+      "Erscheinen alle Erweiterungen?",
+      "Die Plattform wählt je Ausspielung aus. Wir liefern stimmige Kombinationen und überprüfte Ziele."
+    ],
+    "focus": "Anzeigen-Assets",
+    "role": "Performance-Marketing",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Kampagnen starten oder verbessern",
+    "url": "/shop/anzeigenerweiterungen-erstellen",
+    "price": "ab 375 €",
+    "alt": 11,
+    "when": "die Hauptaussage der Suchanzeige überarbeitet werden muss",
+    "nxt": 65,
+    "context": "Besucher suchen häufig dieselbe Unterseite oder fragen im Vertrieb regelmäßig nach Verfügbarkeit. Wir geben diesen Informationen einen direkten Weg aus der Anzeige."
+  },
+  {
+    "i": 13,
+    "t": "Google Ads Konto neu strukturieren",
+    "q": "Lassen sich Marke und Neukundengewinnung getrennt steuern?",
+    "lead": "Wir ordnen Budgets und Suchthemen neu und planen den Wechsel in Etappen.",
+    "scope": "1 Konto, bis 5 Suchkampagnen, 1 Umstellung",
+    "result": "Strukturplan, Umbau und Abnahmeprotokoll",
+    "inp": "Kontozugriff, Zielhierarchie und Änderungsfenster",
+    "exc": "Neukonzeption der Website",
+    "rows": [
+      [
+        "Heute",
+        "Marke und allgemeine Begriffe in einem Topf"
+      ],
+      [
+        "Ziel",
+        "Getrennte Budgets für Marke und Akquise"
+      ],
+      [
+        "Wechsel",
+        "Neue Struktur pausiert prüfen, Altbestand kontrolliert ablösen."
+      ]
+    ],
+    "faq": [
+      "Bleibt die Historie erhalten?",
+      "Wir dokumentieren die alten Kampagnen. Neue Elemente starten mit einer eigenen Historie."
+    ],
+    "focus": "Kontoumbau",
+    "role": "Performance-Marketing",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "8–12 Arbeitstage",
+    "intent": "Kampagnen starten oder verbessern",
+    "url": "/shop/google-ads-konto-neu-strukturieren",
+    "price": "ab 1.750 €",
+    "alt": 18,
+    "when": "Sie zunächst die Zuständigkeit für das Konto wechseln",
+    "nxt": 10,
+    "context": "Neue Standorte lassen sich kaum getrennt steuern oder mehrere Kampagnen bedienen dieselben Suchthemen. Der Wechselplan zeigt, was zuerst umzieht und was vorerst aktiv bleibt."
+  },
+  {
+    "i": 14,
+    "t": "Google Ads zu Microsoft Ads übertragen",
+    "q": "Was lässt sich übernehmen und was braucht eine eigene Einstellung?",
+    "lead": "Wir übertragen ausgewählte Kampagnen und prüfen das Zielkonto vor dem Start.",
+    "scope": "2 vorhandene Suchkampagnen, 1 Zielkonto, 1 Testimport",
+    "result": "Importprotokoll und geprüfte Kampagnen",
+    "inp": "Zugriff auf beide Konten, Tageslimit und Zielregion",
+    "exc": "Abrechnungseinrichtung und laufender Import",
+    "rows": [
+      [
+        "Übernommen",
+        "Anzeigengruppen und Zielseiten abgeglichen"
+      ],
+      [
+        "Angepasst",
+        "Tageslimit von 80 € auf 25 € geändert"
+      ],
+      [
+        "Offen",
+        "UET-Ziel testen. Ausspielung bis zur Freigabe pausiert lassen."
+      ]
+    ],
+    "faq": [
+      "Starten die Anzeigen sofort?",
+      "Wir vereinbaren den Start separat und prüfen zuvor Status, Budget und Messung im Zielkonto."
+    ],
+    "focus": "Kampagnenimport",
+    "role": "Performance-Marketing",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Kampagnen starten oder verbessern",
+    "url": "/shop/google-ads-zu-microsoft-ads-uebertragen",
+    "price": "ab 750 €",
+    "alt": 2,
+    "when": "bereits ein aktives Microsoft-Konto geprüft werden soll",
+    "nxt": 39,
+    "context": "Sie möchten den zweiten Suchkanal mit einem begrenzten Budget testen oder einen veralteten Import ablösen. Die Übergabe macht verbleibende Anpassungen im Zielkonto sichtbar."
+  },
+  {
+    "i": 15,
+    "t": "Merchant Center optimieren",
+    "q": "Warum werden Artikel abgelehnt?",
+    "lead": "Wir verfolgen eine Fehlergruppe bis zur Quelle und kontrollieren die erneute Verarbeitung.",
+    "scope": "1 Datenquelle, 1 Fehlergruppe, bis zu 20 Beispielartikel",
+    "result": "Korrektur im vereinbarten System mit Kontrollliste",
+    "inp": "Merchant-Center-Rolle, Produktlinks und Feedzugang",
+    "exc": "Umbau der Warenwirtschaft",
+    "rows": [
+      [
+        "Artikel K42",
+        "Landingpage 79 € · Feed 89 €"
+      ],
+      [
+        "Korrektur",
+        "Veraltete Preisregel aus der Ausgabe entfernt."
+      ],
+      [
+        "Kontrolle",
+        "Nach erneutem Abruf Preis und Artikelstatus prüfen."
+      ]
+    ],
+    "faq": [
+      "Garantieren Sie die Freigabe?",
+      "Google entscheidet über den Status. Wir dokumentieren Korrektur und offene Beanstandungen."
+    ],
+    "focus": "Fehlerbehebung",
+    "role": "E-Commerce-Leitung",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Kampagnen starten oder verbessern",
+    "url": "/shop/merchant-center-optimieren",
+    "price": "ab 625 €",
+    "alt": 16,
+    "when": "die Fehlerquelle im Produktkatalog noch unbekannt ist",
+    "nxt": 5,
+    "context": "Einzelne Artikel verschwinden aus der Ausspielung oder dieselbe Meldung kehrt nach jedem Abruf zurück. Wir kontrollieren, ob die vereinbarte Korrektur an der Quelle greift."
+  },
+  {
+    "i": 16,
+    "t": "Produktfeed analysieren",
+    "q": "Welche Datenfehler betreffen besonders viele Artikel?",
+    "lead": "Wir finden Muster im Export und geben Ihrem Shopteam konkrete Korrekturregeln.",
+    "scope": "1 Feed, 100 Stichproben, bis zu 10 Attribute",
+    "result": "Fehlerliste mit Beispielzeilen",
+    "inp": "Feeddatei und Produktseiten einer Shopversion",
+    "exc": "Änderung der Datenquelle",
+    "rows": [
+      [
+        "SKU 104",
+        "Farbe fehlt · aus Variantenfeld übernehmen"
+      ],
+      [
+        "SKU 221",
+        "GTIN weicht ab · Herstellerdaten abgleichen"
+      ],
+      [
+        "SKU 305",
+        "Bestand veraltet · Abrufintervall prüfen"
+      ]
+    ],
+    "faq": [
+      "Müssen Sie im Shop arbeiten?",
+      "Für die Analyse genügt ein passender Export. Die Umsetzung kann Ihr Entwicklungsteam übernehmen."
+    ],
+    "focus": "Feedprüfung",
+    "role": "E-Commerce-Leitung",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Konto prüfen",
+    "url": "/shop/produktfeed-analysieren",
+    "price": "ab 500 €",
+    "alt": 15,
+    "when": "die betroffene Fehlergruppe bekannt ist und korrigiert werden soll",
+    "nxt": 5,
+    "context": "Viele Varianten sehen im Katalog gleich aus oder Angebote zeigen einen veralteten Preis. Die Stichprobe zeigt Ihrem Shopteam, welche Regel zuerst korrigiert werden sollte."
+  },
+  {
+    "i": 17,
+    "t": "Suchbudget und Potenzial",
+    "q": "Was könnte ein höheres Suchbudget zusätzlich bringen?",
+    "lead": "Wir rechnen zwei Szenarien und zeigen, bei welchem Klickpreis der Plan kippt.",
+    "scope": "1 Suchmarkt, 2 Szenarien, 1 Sensitivitätsrechnung",
+    "result": "Rechenblatt mit veränderbaren Annahmen",
+    "inp": "Klickpreise, Abschlussquote und Zielkosten",
+    "exc": "Verbindliche Reichweitenzusage",
+    "rows": [
+      [
+        "Basis",
+        "2.000 € ÷ 4 € je Klick × 4 % → 20 Anfragen"
+      ],
+      [
+        "Ausbau",
+        "3.000 € ÷ 5 € je Klick × 4 % → 24 Anfragen"
+      ],
+      [
+        "Grenze",
+        "Vier zusätzliche Anfragen kosten zusammen 1.000 €. Vertriebspotenzial prüfen."
+      ]
+    ],
+    "faq": [
+      "Warum steigt der Klickpreis im Ausbau?",
+      "Das Beispiel rechnet vorsichtshalber mit einem höheren Klickpreis. Wir zeigen, ab wann sich zusätzliches Budget für Ihr Unternehmen nicht mehr lohnt."
+    ],
+    "focus": "Szenariorechnung",
+    "role": "Performance-Marketing",
+    "kind": "metric",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Konto prüfen",
+    "url": "/shop/suchbudget-und-potenzial",
+    "price": "ab 500 €",
+    "alt": 50,
+    "when": "Sie auch Social und Display einbeziehen möchten",
+    "nxt": 107,
+    "context": "Die Geschäftsführung erwägt eine Aufstockung oder fordert eine Kürzung. Die Gegenrechnung zeigt, welcher zusätzliche Auftrag die Veränderung rechtfertigen würde.",
+    "chart": [
+      "Anfragen im Modell",
+      "Basis",
+      20,
+      "Ausbau",
+      24
+    ]
+  },
+  {
+    "i": 18,
+    "t": "Kampagnen übernehmen",
+    "q": "Wer hält die Werbung während des Agenturwechsels am Laufen?",
+    "lead": "Wir sichern Zuständigkeiten und kontrollieren den Übergang im bestehenden Konto.",
+    "scope": "1 Plattform, 1 Konto, 1 Übergabetermin und Startkontrolle",
+    "result": "Übergabeprotokoll mit Verantwortlichen",
+    "inp": "Unternehmenskonto, bisherige Rechte und Wechseltermin",
+    "exc": "Vertragsverhandlungen mit der bisherigen Agentur",
+    "rows": [
+      [
+        "Vorher",
+        "Unternehmen bestätigt Eigentum und Zahlungsweg."
+      ],
+      [
+        "Wechseltag",
+        "Neue Rolle testen, Budgets und Zeitpläne vergleichen."
+      ],
+      [
+        "Danach",
+        "Alte Rechte erst nach bestätigter Übergabe entziehen lassen."
+      ]
+    ],
+    "faq": [
+      "Was passiert bei fehlenden Rechten?",
+      "Wir dokumentieren den Inhaber und den offiziellen Klärungsweg. Der Wechseltermin hängt von der Freigabe ab."
+    ],
+    "focus": "Übernahme",
+    "role": "Performance-Marketing",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Agentur beurteilen oder wechseln",
+    "url": "/shop/kampagnen-uebernehmen",
+    "price": "ab 1.000 €",
+    "alt": 57,
+    "when": "noch Verträge, Zugänge oder die Übergabereihenfolge zu klären sind",
+    "nxt": 109,
+    "context": "Der bisherige Dienstleister scheidet aus oder Sie holen die Betreuung ins Unternehmen. Vor dem Stichtag braucht jede laufende Kampagne eine eindeutig zuständige Person."
+  }
+]

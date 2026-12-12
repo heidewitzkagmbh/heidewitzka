@@ -1,0 +1,696 @@
+[
+  {
+    "i": 32,
+    "t": "Conversion-Tracking einrichten",
+    "q": "Welche Website-Aktion zählt als Anfrage?",
+    "lead": "Wir richten den Abschluss als Messpunkt ein und testen ihn gegen einen erfolglosen Versuch.",
+    "scope": "1 Website, 2 Aktionen, 1 Zielsystem",
+    "result": "Messplan und Testprotokoll",
+    "inp": "Tag-Manager-Rolle, Testweg und vereinbarte Einwilligungslogik",
+    "exc": "Neue Formularentwicklung",
+    "rows": [
+      [
+        "Auslöser",
+        "Bestätigter Eingang statt Klick auf „Senden“"
+      ],
+      [
+        "Positivtest",
+        "Testanfrage · ein Ereignis im Zielsystem"
+      ],
+      [
+        "Negativtest",
+        "Pflichtfeld leer · kein Abschluss gezählt"
+      ]
+    ],
+    "faq": [
+      "Wie behandeln Sie Telefonklicks?",
+      "Wir weisen den Klick separat aus. Ein tatsächlich geführtes Gespräch benötigt einen anderen Nachweis."
+    ],
+    "focus": "Tracking-Einrichtung",
+    "role": "Marketing und Datenanalyse",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Messung klären",
+    "url": "/shop/conversion-tracking-einrichten",
+    "price": "ab 625 €",
+    "alt": 33,
+    "when": "die Messung schon eingerichtet ist und fehlerhaft auslöst",
+    "nxt": 106,
+    "context": "Sie starten mit einem neuen Formular oder unterscheiden bisher nur Seitenbesuche. Wir legen fest, welches bestätigte Ereignis für die Kampagnensteuerung zählt."
+  },
+  {
+    "i": 33,
+    "t": "Conversion-Tracking reparieren",
+    "q": "Eine Anfrage im Vertrieb, zwei Abschlüsse im Werbekonto?",
+    "lead": "Wir beheben einen eingegrenzten Fehler und wiederholen denselben Test nach der Korrektur.",
+    "scope": "1 bekannter Fehler, 1 Ereignis, 1 Nachtest",
+    "result": "Fehlerprotokoll mit Vorher-nachher-Test",
+    "inp": "Fehlerbericht, GTM-Bearbeitungsrecht und Testformular",
+    "exc": "Offene Ursachenanalyse und Quellcodeumbau",
+    "rows": [
+      [
+        "Ausgangslage",
+        "Ein Formular · zwei Auslösungen"
+      ],
+      [
+        "Korrektur",
+        "Überlappende Auslöseregel entfernt"
+      ],
+      [
+        "Nachtest",
+        "Ein Abschluss, auch nach erneutem Laden kein weiterer Treffer"
+      ]
+    ],
+    "faq": [
+      "Werden alte Zahlen korrigiert?",
+      "Die Änderung wirkt ab dem Testzeitpunkt. Wir markieren den Bruch für die Auswertung früherer Monate."
+    ],
+    "focus": "Reparatur",
+    "role": "Marketing und Datenanalyse",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Messung klären",
+    "url": "/shop/conversion-tracking-reparieren",
+    "price": "ab 500 €",
+    "alt": 32,
+    "when": "ein Abschluss bisher gar nicht erfasst wurde",
+    "nxt": 106,
+    "context": "Nach einem Formularwechsel wird ein Abschluss mehrfach erfasst oder ein bekanntes Ereignis fehlt. Ein reproduzierbarer Test macht die Wirkung der Änderung sichtbar."
+  },
+  {
+    "i": 34,
+    "t": "Google Consent Mode einrichten",
+    "q": "Passt das Verhalten Ihrer Google-Tags zur Auswahl im Banner?",
+    "lead": "Wir verbinden die vereinbarten Einwilligungszustände mit der vorhandenen Tag-Steuerung.",
+    "scope": "1 Domain, 1 Banner, 1 Container, 3 Tests",
+    "result": "Konfiguration mit Zustandsprotokoll",
+    "inp": "Zugriff auf Banner und GTM sowie freigegebene Vorgaben",
+    "exc": "Rechtsberatung oder neue Consent-Plattform",
+    "rows": [
+      [
+        "Vor Auswahl",
+        "Für diesen Test gilt der Basismodus. Google-Tags warten."
+      ],
+      [
+        "Nur Statistik",
+        "Analysetag nach Freigabe prüfen, Werbetags bleiben gesperrt."
+      ],
+      [
+        "Widerruf",
+        "Status erneut prüfen und Folgeseite laden."
+      ]
+    ],
+    "faq": [
+      "Ersetzt Consent Mode das Banner?",
+      "Das Banner erfasst die Auswahl. Wir konfigurieren die technische Weitergabe und Auslösung."
+    ],
+    "focus": "Consent Mode",
+    "role": "Marketing und Datenanalyse",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Messung klären",
+    "url": "/shop/google-consent-mode-einrichten",
+    "price": "ab 750 €",
+    "alt": 35,
+    "when": "Sie zuerst das Verhalten des Banners untersuchen lassen möchten",
+    "nxt": 106,
+    "context": "Sie wechseln die Bannerlösung oder ergänzen Google-Tags. Die technische Umsetzung richtet sich nach der freigegebenen Auswahl und dem vereinbarten Betriebsmodus."
+  },
+  {
+    "i": 35,
+    "t": "Consent-Management technisch prüfen",
+    "q": "Was lädt vor der Auswahl und was ändert ein Widerruf?",
+    "lead": "Wir protokollieren beobachtete Aufrufe und Abweichungen von Ihrer Vorgabe.",
+    "scope": "1 Domain, 3 Zustände, 5 Tags",
+    "result": "Technischer Prüfbericht mit Zeitstempeln",
+    "inp": "Test-URL, Sollverhalten und Liste der eingesetzten Dienste",
+    "exc": "Rechtliche Bewertung und Konfigurationsänderung",
+    "rows": [
+      [
+        "Ablehnen",
+        "Werbetag bleibt nach Seitenwechsel inaktiv."
+      ],
+      [
+        "Zustimmen",
+        "Messereignis erscheint einmal."
+      ],
+      [
+        "Widerrufen",
+        "Alte Freigabe bleibt auf Unterseite aktiv · Statusabgleich prüfen."
+      ]
+    ],
+    "faq": [
+      "Ist das eine Datenschutzfreigabe?",
+      "Unsere Dokumentation zeigt das technische Verhalten. Die rechtliche Einordnung bleibt bei Ihrer Beratung."
+    ],
+    "focus": "Technikprüfung",
+    "role": "Marketing und Datenanalyse",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Messung klären",
+    "url": "/shop/consent-management-technisch-pruefen",
+    "price": "500 €",
+    "alt": 34,
+    "when": "Ihre Vorgaben feststehen und umgesetzt werden sollen",
+    "nxt": 106,
+    "context": "Nach einem Update ist unklar, ob Ablehnung und Widerruf auf allen untersuchten Seiten ankommen. Auch vor einem Anbieterwechsel schafft der Test einen dokumentierten Ausgangsstand."
+  },
+  {
+    "i": 36,
+    "t": "Meta Pixel einrichten",
+    "q": "Kommt eine Anfrage als passendes Ereignis bei Meta an?",
+    "lead": "Wir richten die Browsermessung für einen vereinbarten Abschluss ein.",
+    "scope": "1 Website, 1 Pixel, 2 Ereignisse",
+    "result": "Ereignisliste und getestete Browserintegration",
+    "inp": "Pixelrolle, Tag-Zugang und freigegebene Einwilligungsregeln",
+    "exc": "Serverseitige Anbindung",
+    "rows": [
+      [
+        "Seitenaufruf",
+        "Produktseite im Test geöffnet"
+      ],
+      [
+        "Anfrage",
+        "Erfolgsbestätigung löst Lead einmal aus."
+      ],
+      [
+        "Gegenprobe",
+        "Abbruch vor dem Versand bleibt ohne Lead."
+      ]
+    ],
+    "faq": [
+      "Warum stimmen Plattform und CRM nicht exakt überein?",
+      "Einwilligungen und Zuordnung beeinflussen die Messung. Wir prüfen zuerst die technische Auslösung."
+    ],
+    "focus": "Pixel-Einrichtung",
+    "role": "Marketing und Datenanalyse",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Messung klären",
+    "url": "/shop/meta-pixel-einrichten",
+    "price": "ab 500 €",
+    "alt": 37,
+    "when": "Browserdaten um eine Serveranbindung ergänzt werden sollen",
+    "nxt": 25,
+    "context": "Sie möchten Website-Anfragen für Meta messen oder eine bestehende Einbindung nach einem Relaunch gezielt ergänzen. Das Prüfergebnis zeigt, wann das Ereignis ausgelöst wurde."
+  },
+  {
+    "i": 37,
+    "t": "Meta Conversions API einrichten",
+    "q": "Wird ein Kauf aus Browser und Server doppelt gemeldet?",
+    "lead": "Wir verbinden beide Wege über eine gemeinsame Ereigniskennung und prüfen die Zuordnung.",
+    "scope": "1 vorhandene Schnittstelle, 1 Kaufereignis, 2 Testfälle",
+    "result": "Zuordnungstabelle und Integrationsprotokoll",
+    "inp": "Freigegebene Serveranbindung, Datensatzrolle und Testbestellung",
+    "exc": "Individuelle Serverentwicklung",
+    "rows": [
+      [
+        "Browser",
+        "Purchase · Kennung K-048"
+      ],
+      [
+        "Server",
+        "Purchase · Kennung K-048"
+      ],
+      [
+        "Prüfung",
+        "Zusammengehörige Meldungen erkennen, Folgekauf K-049 getrennt halten."
+      ]
+    ],
+    "faq": [
+      "Entfällt die Einwilligungsprüfung?",
+      "Auch für den Serverweg brauchen wir vorab abgestimmte Vorgaben zu Daten und Verwendung."
+    ],
+    "focus": "Serveranbindung",
+    "role": "Marketing und Datenanalyse",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Messung klären",
+    "url": "/shop/meta-conversions-api-einrichten",
+    "price": "ab 1.125 €",
+    "alt": 36,
+    "when": "noch keine Browsermessung besteht",
+    "nxt": 106,
+    "context": "Ihr Shop liefert Kaufdaten bereits über den Browser und soll einen Serverweg erhalten. Besonders bei wiederholten Übertragungen muss derselbe Kauf erkennbar bleiben."
+  },
+  {
+    "i": 38,
+    "t": "LinkedIn Insight Tag einrichten",
+    "q": "Lässt sich eine Demo-Anfrage der LinkedIn-Kampagne zuordnen?",
+    "lead": "Wir verbinden die Bestätigung mit einem konkreten Conversion-Ziel.",
+    "scope": "1 Domain, 1 Werbekonto, 1 Ziel",
+    "result": "Tag-Integration mit Zieltest",
+    "inp": "LinkedIn-Rolle, GTM und zugängliche Bestätigungsseite",
+    "exc": "CRM-Integration",
+    "rows": [
+      [
+        "Start",
+        "Demo-Formular geöffnet · kein Ziel"
+      ],
+      [
+        "Abschluss",
+        "Demo bestätigt · Abschlussregel greift"
+      ],
+      [
+        "Kontrolle",
+        "Tag-Status und zugeordnete Kampagne dokumentieren"
+      ]
+    ],
+    "faq": [
+      "Wann ist ein Test im Bericht sichtbar?",
+      "Technische Auslösung und Berichtsverarbeitung haben unterschiedliche Zeitpunkte. Wir halten beide Prüfstände fest."
+    ],
+    "focus": "Insight Tag",
+    "role": "B2B-Marketing und Vertrieb",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Messung klären",
+    "url": "/shop/linkedin-insight-tag-einrichten",
+    "price": "ab 500 €",
+    "alt": 22,
+    "when": "Ihr Ziel eine komplette Kampagne mit Formular ist",
+    "nxt": 19,
+    "context": "Ihre LinkedIn-Anzeige führt auf eine eigene Website, die bisher nur Seitenaufrufe meldet. Bei neuen Terminseiten prüfen wir auch den Unterschied zwischen Aufruf und Bestätigung."
+  },
+  {
+    "i": 39,
+    "t": "Microsoft UET einrichten",
+    "q": "Erkennt Microsoft Advertising den richtigen Abschluss?",
+    "lead": "Wir ordnen einem UET-Ereignis das passende Ziel im Konto zu.",
+    "scope": "1 UET-Tag, 1 Konto, 1 Abschlussziel",
+    "result": "Ereignistest und Zielzuordnung",
+    "inp": "Microsoft-Ads-Rolle, Tag-Verwaltung und Testweg",
+    "exc": "Import weiterer Kampagnen",
+    "rows": [
+      [
+        "Aktion",
+        "Angebotsformular erfolgreich gesendet"
+      ],
+      [
+        "Ereignis",
+        "angebot_gesendet · einmal im Test"
+      ],
+      [
+        "Ziel",
+        "„Angebotsanfrage“ auf Ereignis abgestimmt"
+      ]
+    ],
+    "faq": [
+      "Können wir ein vorhandenes Tag nutzen?",
+      "Wir prüfen, zu welchem Konto es gehört und ob die Auslösung bereits passt."
+    ],
+    "focus": "UET-Einrichtung",
+    "role": "Marketing und Datenanalyse",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Messung klären",
+    "url": "/shop/microsoft-uet-einrichten",
+    "price": "ab 500 €",
+    "alt": 14,
+    "when": "auch Kampagnen übertragen werden müssen",
+    "nxt": 2,
+    "context": "Sie eröffnen einen weiteren Suchkanal oder haben Kampagnen übernommen, deren Ziele noch fehlen. Wir prüfen die Verbindung bis zur richtigen Aktion im Microsoft-Konto."
+  },
+  {
+    "i": 40,
+    "t": "Enhanced Conversions einrichten",
+    "q": "Welche freigegebenen Kundendaten können Ihre bestehende Google-Messung ergänzen?",
+    "lead": "Wir prüfen einen Datenweg und dokumentieren den Test.",
+    "scope": "1 Formular, 1 Conversion-Aktion, 1 Datenweg",
+    "result": "Datenfeldplan und technische Diagnose",
+    "inp": "Google-Ads-Zugriff, Datenfreigabe und Testformular",
+    "exc": "Ausbau der CRM-Schnittstelle",
+    "rows": [
+      [
+        "Quelle",
+        "Bestätigtes Formular · freigegebenes E-Mail-Feld"
+      ],
+      [
+        "Verarbeitung",
+        "Format und Hash-Verarbeitung des gewählten Wegs prüfen"
+      ],
+      [
+        "Kontrolle",
+        "Diagnose dokumentieren, keine echten Adressen im Bericht"
+      ]
+    ],
+    "faq": [
+      "Was passiert bei fehlender Freigabe?",
+      "Wir lassen die Übertragung deaktiviert und benennen die offenen Voraussetzungen."
+    ],
+    "focus": "Erweiterte Messung",
+    "role": "Marketing und Datenanalyse",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Messung klären",
+    "url": "/shop/enhanced-conversions-einrichten",
+    "price": "ab 750 €",
+    "alt": 42,
+    "when": "ein späterer Vertriebsstatus zurückgespielt werden soll",
+    "nxt": 106,
+    "context": "Ihre reguläre Messung steht und es gibt eine freigegebene Datenquelle aus dem Formular. Wir klären vor der Aktivierung, welche Felder für die Ergänzung überhaupt infrage kommen."
+  },
+  {
+    "i": 41,
+    "t": "E-Commerce-Tracking",
+    "q": "Stimmt der gemessene Umsatz mit der Testbestellung überein?",
+    "lead": "Wir verfolgen einen Warenkorb von der Produktansicht bis zum Kauf in GA4.",
+    "scope": "1 Shop, 4 Ereignisse, 1 Währung, 2 Testkäufe",
+    "result": "Ereignisplan und Bestellabgleich",
+    "inp": "Shop-Testzugang, GA4, Tag Manager und Datenebene",
+    "exc": "Entwicklung fehlender Shop-Schnittstellen",
+    "rows": [
+      [
+        "Warenkorb",
+        "2 × 35 € + 1 × 20 € = 90 € Artikelwert"
+      ],
+      [
+        "Kauf",
+        "Bestellung B-102 · EUR · Warenwert 90 €"
+      ],
+      [
+        "Abgleich",
+        "Versand und Steuer separat prüfen, Kennung beim Neuladen kontrollieren"
+      ]
+    ],
+    "faq": [
+      "Sind Retouren enthalten?",
+      "Der Einstieg endet beim Kauf. Für Rückgaben stimmen wir einen separaten Datenweg ab."
+    ],
+    "focus": "Shop-Messung",
+    "role": "E-Commerce-Leitung",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Messung klären",
+    "url": "/shop/e-commerce-tracking",
+    "price": "ab 1.250 €",
+    "alt": 71,
+    "when": "der Warenkorb schon erfasst wird und Sie Abbrüche untersuchen möchten",
+    "nxt": 44,
+    "context": "Sie führen ein neues Shopsystem ein oder Ihre Umsätze werden nach einem Wechsel unplausibel. Der Abgleich auf Bestellebene zeigt, wie die Werte zustande kommen."
+  },
+  {
+    "i": 42,
+    "t": "Offline-Conversions integrieren",
+    "q": "Welche Anzeigen bringen unterschriebene Angebote?",
+    "lead": "Wir übertragen einen definierten Vertriebsstatus aus Ihrem CRM in das ausgewählte Werbesystem.",
+    "scope": "1 CRM, 1 Plattform, 1 Status, 1 Probelauf",
+    "result": "Feldzuordnung und Importnachweis",
+    "inp": "Freigegebener CRM-Export, zulässige Kennung und Kontorolle",
+    "exc": "Individuelle CRM-Programmierung",
+    "rows": [
+      [
+        "Erstkontakt",
+        "Lead L82 · zulässige Zuordnung vorhanden"
+      ],
+      [
+        "Vertrieb",
+        "L82 wird am 14. Mai qualifiziert."
+      ],
+      [
+        "Rückmeldung",
+        "Testimport prüfen, unzuordenbare Fälle getrennt ausweisen."
+      ]
+    ],
+    "faq": [
+      "Lassen sich alte Leads nachmelden?",
+      "Nur wenn Kennungen, Freigaben und zulässige Zeitfenster passen. Das prüfen wir vor dem Import."
+    ],
+    "focus": "CRM-Anbindung",
+    "role": "B2B-Marketing und Vertrieb",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Messung klären",
+    "url": "/shop/offline-conversions-integrieren",
+    "price": "ab 1.250 €",
+    "alt": 48,
+    "when": "Ihr Vertrieb zuerst einheitliche Statuswerte braucht",
+    "nxt": 44,
+    "context": "Ein Auftrag entsteht erst Wochen nach dem Formular oder Ihr Team bewertet Kontakte im CRM. Wir klären, welcher spätere Status zuverlässig zurückgemeldet werden kann."
+  },
+  {
+    "i": 43,
+    "t": "UTM-Konzept erstellen",
+    "q": "Warum taucht derselbe Newsletter unter mehreren Namen auf?",
+    "lead": "Wir vereinheitlichen Kampagnenlinks für eine vergleichbare Auswertung.",
+    "scope": "3 Kanäle, 1 Namensschema, 10 Beispiellinks",
+    "result": "Linkvorlage mit Wörterbuch",
+    "inp": "Kampagnenliste, Beispiel-URLs und Berichtsdimensionen",
+    "exc": "Nachträgliches Umschreiben historischer Daten",
+    "rows": [
+      [
+        "Konvention",
+        "Kleinbuchstaben · Quelle / Medium / Kampagne"
+      ],
+      [
+        "Link",
+        "https://example.org/plan?utm_source=brief&utm_medium=email&utm_campaign=messe"
+      ],
+      [
+        "Bericht",
+        "brief / email · Kampagne messe"
+      ]
+    ],
+    "faq": [
+      "Gehören Namen in die Parameter?",
+      "Wir verwenden einheitliche Kampagnenbegriffe und halten personenbezogene Angaben aus den Links heraus."
+    ],
+    "focus": "UTM-Konzept",
+    "role": "Marketing und Datenanalyse",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Ergebnisse verstehen",
+    "url": "/shop/utm-konzept-erstellen",
+    "price": "375 €",
+    "alt": 46,
+    "when": "die Kennzeichnung steht und Berichte automatisiert werden sollen",
+    "nxt": 45,
+    "context": "Ein Kanal erscheint unter verschiedenen Schreibweisen oder mehrere Teams bauen eigene Links. Die gemeinsame Benennung hält Kampagnen auch nach einem Personalwechsel vergleichbar."
+  },
+  {
+    "i": 44,
+    "t": "Marketing-Dashboard entwickeln",
+    "q": "Wohin sollte der nächste Euro fließen?",
+    "lead": "Wir machen die Kosten je qualifiziertem Kontakt über zwei Kanäle vergleichbar.",
+    "scope": "2 Datenquellen, 1 Ansicht, 6 Kennzahlen",
+    "result": "Interaktive Übersicht mit Kennzahlendefinitionen",
+    "inp": "Quellenzugriff, Zielwerte und gemeinsame Definition eines Leads",
+    "exc": "Datenlager und kostenpflichtige Schnittstellen",
+    "rows": [
+      [
+        "Suche",
+        "2.400 € · 24 qualifiziert → 100 € pro Kontakt"
+      ],
+      [
+        "Social",
+        "1.500 € · 10 qualifiziert → 150 € pro Kontakt"
+      ],
+      [
+        "Entscheidung",
+        "Verfügbare Nachfrage in der Suche vor Umschichtung prüfen."
+      ]
+    ],
+    "faq": [
+      "Können zwei Teams verschiedene Ziele haben?",
+      "Wir legen eine gemeinsame Vergleichsgröße fest und trennen ergänzende Kennzahlen nach Rolle."
+    ],
+    "focus": "Dashboard",
+    "role": "Marketing und Datenanalyse",
+    "kind": "metric",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Ergebnisse verstehen",
+    "url": "/shop/marketing-dashboard-entwickeln",
+    "price": "ab 1.250 €",
+    "alt": 45,
+    "when": "Sie bereits eine feste Berichtsvorlage in Google Data Studio planen",
+    "nxt": 102,
+    "context": "Im Wochenmeeting widersprechen sich zwei Berichte oder eine Budgetfrage bleibt jedes Mal offen. Wir legen fest, welche Ansicht die Entscheidung tatsächlich vereinfacht.",
+    "chart": [
+      "Kosten je Kontakt in €",
+      "Suche",
+      100,
+      "Social",
+      150
+    ]
+  },
+  {
+    "i": 45,
+    "t": "Google Data Studio (vormals Looker Studio)",
+    "q": "Wie findet Ihr Team die richtige Zahl im Monatsgespräch?",
+    "lead": "Wir erstellen eine filterbare Berichtsseite in Ihrer bestehenden Google-Umgebung.",
+    "scope": "1 Bericht, 2 Standardquellen, 3 Filter",
+    "result": "Freigegebener Bericht mit Datenquellenblatt",
+    "inp": "Berichtsrechte und vorhandene Google-Datenquellen",
+    "exc": "Individuelle Datenkonnektoren",
+    "rows": [
+      [
+        "Quellen",
+        "Google Ads und GA4 · Datenstand 08.06."
+      ],
+      [
+        "Filter",
+        "Mai · Deutschland · Mobilgeräte"
+      ],
+      [
+        "Lesart",
+        "Werbekosten und Sitzungen separat ausweisen, Zeitversatz kennzeichnen"
+      ]
+    ],
+    "faq": [
+      "Gehört uns der Bericht?",
+      "Wir vereinbaren die Erstellung in Ihrem Arbeitsbereich und testen die Leserechte mit einer zweiten Rolle."
+    ],
+    "focus": "Data-Studio-Bericht",
+    "role": "Marketing und Datenanalyse",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Ergebnisse verstehen",
+    "url": "/shop/google-data-studio-reporting",
+    "price": "ab 750 €",
+    "alt": 44,
+    "when": "die eigentlichen Steuerungsgrößen noch offen sind",
+    "nxt": 46,
+    "context": "Ihr Team filtert jeden Monat dieselben Exporte oder benötigt eine gemeinsame Berichtsansicht mit abgestuften Leserechten. Der Bericht bleibt in der vereinbarten Arbeitsumgebung."
+  },
+  {
+    "i": 46,
+    "t": "Monatsreport automatisieren",
+    "q": "Wie kommt der geprüfte Monatsstand pünktlich ins Team?",
+    "lead": "Wir richten einen wiederholbaren Berichtslauf mit einer Sperre bei Datenlücken ein.",
+    "scope": "1 Vorlage, 2 Quellen, 1 monatlicher Lauf",
+    "result": "Automatisierte Vorlage und dokumentierter Probelauf",
+    "inp": "Musterbericht, Quellenrollen und gewünschter Freigabeweg",
+    "exc": "Monatliche Kommentierung durch einen Berater",
+    "rows": [
+      [
+        "Tag 1",
+        "Vormonat laden und Vollständigkeit prüfen"
+      ],
+      [
+        "Tag 2",
+        "Fehlende Kostendaten stoppen die Ausgabe."
+      ],
+      [
+        "Freigabe",
+        "Nach Korrektur Vorschau für die Marketingleitung erzeugen"
+      ]
+    ],
+    "faq": [
+      "Erhalten Empfänger sofort E-Mails?",
+      "Der Test bleibt intern. Eine Zustellung aktivieren wir ausschließlich nach gesonderter Freigabe."
+    ],
+    "focus": "Berichtsautomatik",
+    "role": "Marketing und Datenanalyse",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/monatsreport-automatisieren",
+    "price": "ab 1.000 €",
+    "alt": 92,
+    "when": "mehrere Datenflüsse robust verbunden werden müssen",
+    "nxt": 102,
+    "context": "Die manuelle Zusammenstellung verschiebt den Monatsabschluss oder eine fehlende Datei fällt erst beim Versand auf. Der Probelauf zeigt, wann der Bericht angehalten wird."
+  },
+  {
+    "i": 47,
+    "t": "Management Summary für die Geschäftsführung",
+    "q": "Was muss die Geschäftsführung diesen Monat entscheiden?",
+    "lead": "Wir verdichten einen vorhandenen Bericht auf eine Seite mit einer begründeten Empfehlung.",
+    "scope": "1 Monatsbericht, 1 Entscheidungsfrage, 1 Seite",
+    "result": "Entscheidungsvorlage als PDF",
+    "inp": "Report, Unternehmensziel und Entscheidungstermin",
+    "exc": "Vollständiges Konto-Audit",
+    "rows": [
+      [
+        "Kernaussage",
+        "Anfragen +20 %, qualifizierte Kontakte unverändert"
+      ],
+      [
+        "Folge",
+        "Zusätzliche Bearbeitung im Vertrieb ohne mehr Angebote"
+      ],
+      [
+        "Beschluss",
+        "Budget halten und Formular um den Projektzeitraum ergänzen"
+      ]
+    ],
+    "faq": [
+      "Lässt sich die Seite im Vorstand verwenden?",
+      "Wir richten Begriffe und Detailtiefe auf Ihre Sitzung aus und kennzeichnen unsichere Zahlen."
+    ],
+    "focus": "Entscheidungsvorlage",
+    "role": "Geschäftsführung und Marketingleitung",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Ergebnisse verstehen",
+    "url": "/shop/management-summary-erstellen",
+    "price": "375 €",
+    "alt": 46,
+    "when": "Sie einen wiederholbaren Berichtslauf benötigen",
+    "nxt": 103,
+    "context": "Die Geschäftsführung erwartet eine Empfehlung vor dem nächsten Budgettermin oder ein langer Bericht braucht eine klare Entscheidungsvorlage. Zahlen und offene Annahmen bleiben unterscheidbar."
+  },
+  {
+    "i": 48,
+    "t": "Leadqualität analysieren",
+    "q": "Welcher Kanal bringt echte Verkaufschancen?",
+    "lead": "Wir verfolgen Anfragen über die Qualifizierung bis zum Angebot und benennen Verlustgründe.",
+    "scope": "2 Kanäle, bis zu 500 anonymisierte Datensätze, 1 Zeitraum",
+    "result": "Trichteranalyse mit Vertriebsmaßnahmen",
+    "inp": "Anonymisierte Statusliste mit Quelle und Zeitpunkten",
+    "exc": "Bereinigung des gesamten CRM",
+    "rows": [
+      [
+        "Suche",
+        "80 Anfragen → 32 qualifiziert → 16 Angebote"
+      ],
+      [
+        "Social",
+        "120 Anfragen → 24 qualifiziert → 6 Angebote"
+      ],
+      [
+        "Befund",
+        "Social liefert mehr Anfragen, aber weniger Angebote. Ablehnungsgründe nach Erstgespräch auswerten."
+      ]
+    ],
+    "faq": [
+      "Was passiert mit offenen Vorgängen?",
+      "Wir trennen sie von Absagen und vergleichen möglichst gleich alte Kontaktgruppen."
+    ],
+    "focus": "Leadprüfung",
+    "role": "B2B-Marketing und Vertrieb",
+    "kind": "metric",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "B2B-Kunden gewinnen",
+    "url": "/shop/leadqualitaet-analysieren",
+    "price": "ab 750 €",
+    "alt": 42,
+    "when": "qualifizierte Anfragen bereits definiert sind und ins Konto zurückfließen sollen",
+    "nxt": 61,
+    "context": "Marketing meldet steigende Anfragen, der Vertrieb sieht weniger Chancen. Auch bei uneinheitlichen Ablehnungsgründen hilft die Auswertung, den größten Verlust zu finden.",
+    "chart": [
+      "Qualifizierte Kontakte",
+      "Suche",
+      32,
+      "Social",
+      24
+    ]
+  }
+]

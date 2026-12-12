@@ -1,0 +1,522 @@
+[
+  {
+    "i": 73,
+    "t": "Google Ads Textpaket",
+    "q": "Wie sprechen Sie Recherche und Kaufabsicht unterschiedlich an?",
+    "lead": "Wir liefern passende Textbausteine für drei Suchthemen mit getrennten Zielseiten.",
+    "scope": "3 Anzeigengruppen, je 8 Titel und 3 Beschreibungen, 1 Korrekturrunde",
+    "result": "Bearbeitbare Textmatrix je Suchabsicht",
+    "inp": "Keyword-Gruppen, Zielseiten und belastbare Produktvorteile",
+    "exc": "Einrichtung im Konto",
+    "rows": [
+      [
+        "Vergleich",
+        "„Wärmepumpen im Vergleich“ → Übersicht"
+      ],
+      [
+        "Kauf",
+        "„Angebot für Ihr Haus“ → Anfrage"
+      ],
+      [
+        "Service",
+        "„Wartungstermin wählen“ → Kalender"
+      ]
+    ],
+    "faq": [
+      "Was unterscheidet das Paket vom Textwechsel?",
+      "Hier entwickeln wir eine gemeinsame Systematik für mehrere Suchabsichten. Bei einer einzigen Anzeige reicht die kleine Variante."
+    ],
+    "focus": "Textpaket",
+    "role": "Marketing und Kreation",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/google-ads-textpaket",
+    "price": "ab 750 €",
+    "alt": 11,
+    "when": "nur eine bestehende Suchanzeige geändert werden soll",
+    "nxt": 12,
+    "context": "Sie bringen mehrere Produkte gleichzeitig in die Suche oder möchten Informations- und Kaufanfragen getrennt ansprechen. Die Textmatrix verbindet jedes Motiv mit einem passenden Ziel."
+  },
+  {
+    "i": 74,
+    "t": "LinkedIn-Anzeigentexte",
+    "q": "Was überzeugt einen Einkaufsleiter und was überzeugt die Technik?",
+    "lead": "Wir formulieren denselben Angebotskern für zwei Entscheiderrollen.",
+    "scope": "2 Rollen, je 2 Einstiege und 1 Haupttext, 1 Korrektur",
+    "result": "Textbogen mit Headline und Handlungsaufforderung",
+    "inp": "Fachliche Belege, Zielrollen und Angebotsseite",
+    "exc": "Grafik und Schaltung",
+    "rows": [
+      [
+        "Technik",
+        "„Welche Schnittstelle entfällt bei der Umrüstung?“"
+      ],
+      [
+        "Einkauf",
+        "„Was kostet die Umrüstung je Standort?“"
+      ],
+      [
+        "Angebot",
+        "„Vergleich für drei Standorte anfordern“"
+      ]
+    ],
+    "faq": [
+      "Brauchen wir zwei verschiedene Angebote?",
+      "Ein gemeinsames Dokument genügt, wenn es die Fragen beider Rollen tatsächlich beantwortet."
+    ],
+    "focus": "LinkedIn-Texte",
+    "role": "B2B-Marketing und Vertrieb",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/linkedin-anzeigentexte",
+    "price": "ab 375 €",
+    "alt": 31,
+    "when": "die beteiligten Rollen noch offen sind",
+    "nxt": 23,
+    "context": "Ein Angebot betrifft mehrere Entscheider oder Ihre Anzeigen klingen wie ein Produktdatenblatt. Wir arbeiten das Argument heraus, das jede Rolle im Unternehmen weitergeben kann."
+  },
+  {
+    "i": 75,
+    "t": "Meta-Anzeigentexte",
+    "q": "Wie schnell wird aus einem Bild ein klarer Kaufanlass?",
+    "lead": "Wir kombinieren Einstieg, Haupttext und Handlungsaufforderung mit Ihren Motiven.",
+    "scope": "1 Produkt, 3 Textvarianten, je 1 Headline und 1 Korrektur",
+    "result": "Freigabedatei für Facebook und Instagram",
+    "inp": "Motiv, Preis, Angebotszeitraum und Zielseite",
+    "exc": "Anzeigenschaltung und Fotografie",
+    "rows": [
+      [
+        "Einstieg",
+        "„Noch 40 cm Platz im Flur?“"
+      ],
+      [
+        "Text",
+        "„Der schmale Schuhschrank nutzt die Nische hinter der Tür.“"
+      ],
+      [
+        "Handlung",
+        "„Maße und Farben ansehen“"
+      ]
+    ],
+    "faq": [
+      "Passen die Texte in verschiedene Platzierungen?",
+      "Wir stellen den Nutzen an den Anfang und legen für knappe Ansichten eine kurze Fassung bei."
+    ],
+    "focus": "Meta-Texte",
+    "role": "Marketing und Kreation",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/meta-anzeigentexte",
+    "price": "375 €",
+    "alt": 24,
+    "when": "die Reaktion auf vorhandene Bilder unklar ist",
+    "nxt": 77,
+    "context": "Ein vorhandenes Bild braucht einen verständlichen Einstieg oder ein Angebot soll in knappen Platzierungen bestehen. Der Text erklärt den nächsten Schritt vor dem Klick."
+  },
+  {
+    "i": 76,
+    "t": "Display-Banner-Paket",
+    "q": "Bleibt Ihre Botschaft auch im schmalen Banner verständlich?",
+    "lead": "Wir gestalten ein Hauptmotiv und passen die Hierarchie an drei Formate an.",
+    "scope": "1 Leitmotiv, 3 statische Formate, 1 Korrekturrunde",
+    "result": "Exportordner mit Formatübersicht",
+    "inp": "Markenassets, freigegebenes Bild und Platzierungsanforderungen",
+    "exc": "Animation und Lizenzerwerb",
+    "rows": [
+      [
+        "300 × 250",
+        "„Probesitzen im Studio“ · Sessel und Termin"
+      ],
+      [
+        "160 × 600",
+        "Sessel oben, Termin unter dem Motiv"
+      ],
+      [
+        "728 × 90",
+        "Kurzer Titel links, „Zeit wählen“ rechts"
+      ]
+    ],
+    "faq": [
+      "Welche Dateigrößen gelten?",
+      "Wir prüfen vor Produktion den konkreten Vermarkter und liefern die vereinbarten Exporte passend dazu."
+    ],
+    "focus": "Bannerpaket",
+    "role": "Marketing und Kreation",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/display-banner-paket",
+    "price": "ab 750 €",
+    "alt": 84,
+    "when": "ein fertiges Hauptmotiv lediglich angepasst werden muss",
+    "nxt": 85,
+    "context": "Für eine Buchung fehlen passende Formate oder ein großes Motiv verliert in der schmalen Fläche seine Aussage. Wir setzen die Botschaft je Seitenverhältnis neu."
+  },
+  {
+    "i": 77,
+    "t": "Social Ads Creative-Paket",
+    "q": "Wie wird aus einer Produktidee eine zusammenhängende Anzeigenserie?",
+    "lead": "Wir entwickeln Motiv, Text und Zuschnitt für zwei Platzierungen.",
+    "scope": "2 Motive, je 2 Formate, 2 Texte, 1 Feedbackrunde",
+    "result": "Vier Anzeigenmotive mit Textzuordnung",
+    "inp": "Bildmaterial, Gestaltungsvorgaben und Nutzenbelege",
+    "exc": "Dreh und Mediaschaltung",
+    "rows": [
+      [
+        "Motiv A",
+        "Arbeitsplatz am Fenster · „Ruhe für den ersten Anruf“"
+      ],
+      [
+        "Motiv B",
+        "Zugeklappter Tisch · „Am Abend wieder Wohnzimmer“"
+      ],
+      [
+        "Export",
+        "Beide Motive quadratisch und hochkant, Text im sichtbaren Bereich"
+      ]
+    ],
+    "faq": [
+      "Sind die Varianten testbar?",
+      "Wir liefern eine feste Zuordnung von Motiv und Aussage. Für einen isolierten Vergleich halten wir den Text konstant."
+    ],
+    "focus": "Motivserie",
+    "role": "Marketing und Kreation",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/social-ads-creative-paket",
+    "price": "ab 1.000 €",
+    "alt": 30,
+    "when": "Sie nur Varianten einer vorhandenen Anzeige benötigen",
+    "nxt": 29,
+    "context": "Ihr Team benötigt neue Anzeigen für mehrere Platzierungen oder möchte zwei Bildideen auf derselben Grundlage vergleichen. Der Motivsatz ist für eine gemeinsame Abnahme vorbereitet."
+  },
+  {
+    "i": 78,
+    "t": "KI-Anzeigenmotive",
+    "q": "Wie könnte Ihr Produkt in einer neuen Umgebung wirken?",
+    "lead": "Wir entwickeln Bildrichtungen, wählen geeignete Varianten aus und prüfen sichtbare Fehler.",
+    "scope": "1 Briefing, 4 Entwürfe, 2 finale Motive, 1 Format",
+    "result": "Motivpaar mit dokumentierter Auswahl",
+    "inp": "Freigegebene Referenzen und unveränderliche Produktdetails",
+    "exc": "Garantie auf exakte technische Produktwiedergabe",
+    "rows": [
+      [
+        "Briefing",
+        "Mattweiße Leuchte, warmes Licht, keine Personen"
+      ],
+      [
+        "Verworfen",
+        "Schalter fehlt, Kabel endet in der Wand."
+      ],
+      [
+        "Auswahl",
+        "Originalprodukt mit neuem Hintergrund kombinieren"
+      ]
+    ],
+    "faq": [
+      "Wie bleiben Produktdetails korrekt?",
+      "Bei exakten Anforderungen verwenden wir freigegebene Produktaufnahmen und begrenzen die Generierung auf das Umfeld."
+    ],
+    "focus": "KI-Motive",
+    "role": "Marketing und Kreation",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/ki-anzeigenmotive",
+    "price": "ab 625 €",
+    "alt": 96,
+    "when": "Sie ein vollständiges Motiv mit Text wünschen",
+    "nxt": 84,
+    "context": "Ein Foto zeigt das Produkt nur freigestellt oder eine neue Einsatzsituation soll vor einem Shooting getestet werden. Wir achten auf die Grenze zwischen Inszenierung und Produktwahrheit."
+  },
+  {
+    "i": 79,
+    "t": "Kurzvideos für Social Ads",
+    "q": "Was versteht jemand bei ausgeschaltetem Ton?",
+    "lead": "Wir schneiden vorhandenes Material zu einer kurzen Geschichte mit lesbaren Untertiteln.",
+    "scope": "1 Hochkantvideo bis 15 Sekunden, 1 Untertitelfassung, 1 Korrektur",
+    "result": "Videodatei mit Szenenplan",
+    "inp": "Rohmaterial, Musikrechte und Markenabschluss",
+    "exc": "Dreh vor Ort und Sprecherbuchung",
+    "rows": [
+      [
+        "0–3 s",
+        "Überfüllte Schublade · „Wo ist der Schlüssel?“"
+      ],
+      [
+        "3–11 s",
+        "Einsatz rastet ein · drei beschriftete Fächer"
+      ],
+      [
+        "11–15 s",
+        "Aufgeräumte Schublade · „Größe auswählen“"
+      ]
+    ],
+    "faq": [
+      "Brauchen wir professionelles Material?",
+      "Wir prüfen Bildruhe, Auflösung und Zuschnitt Ihrer vorhandenen Clips vor dem Schnitt."
+    ],
+    "focus": "Kurzvideo",
+    "role": "Marketing und Kreation",
+    "kind": "film",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/kurzvideos-fuer-social-ads",
+    "price": "ab 1.000 €",
+    "alt": 80,
+    "when": "nur sechs Sekunden Sendezeit zur Verfügung stehen",
+    "nxt": 85,
+    "context": "Ein bestehender Film beginnt zu langsam oder braucht eine verständliche mobile Kurzfassung. Der Schnitt unterstützt das Verstehen auch ohne Ton."
+  },
+  {
+    "i": 80,
+    "t": "Bumper Ads",
+    "q": "Welche eine Botschaft bleibt nach sechs Sekunden?",
+    "lead": "Wir verdichten einen Produktvorteil zu einem kurzen Spot mit erkennbarem Absender.",
+    "scope": "1 Spot bis 6 Sekunden, 1 Format, 1 Korrekturrunde",
+    "result": "Videodatei und Sechs-Sekunden-Storyboard",
+    "inp": "Produktclip, Logo und belegbare Kernaussage",
+    "exc": "Drehtag oder Kampagneneinrichtung",
+    "rows": [
+      [
+        "0–2 s",
+        "Kaffeebecher kippt neben der Tastatur."
+      ],
+      [
+        "2–4 s",
+        "Deckel hält · „Ein Klick. Dicht.“"
+      ],
+      [
+        "4–6 s",
+        "Becher, Marke und Produktname im Schlussbild"
+      ]
+    ],
+    "faq": [
+      "Warum nur eine Aussage?",
+      "Sechs Sekunden müssen für Produkt, Beleg und Absender reichen. Weitere Argumente gehören in die längere Fassung."
+    ],
+    "focus": "Bumper-Spot",
+    "role": "Marketing und Kreation",
+    "kind": "film",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/bumper-ads",
+    "price": "ab 625 €",
+    "alt": 81,
+    "when": "die Produktfunktion eine längere Erklärung braucht",
+    "nxt": 79,
+    "context": "Ihr Produkt ist bekannt und eine Funktion soll im Gedächtnis bleiben. Bei einem zweiten kurzen Kontakt reicht ein einziger anschaulicher Beleg."
+  },
+  {
+    "i": 81,
+    "t": "Produktvideo erstellen",
+    "q": "Welches Detail entscheidet über den Kauf?",
+    "lead": "Wir führen eine Funktion im Einsatz vor und zeigen, woran der Käufer ihren Nutzen erkennt.",
+    "scope": "1 Produkt, Schnitt bis 30 Sekunden, 1 Ausgabeformat, 1 Korrektur",
+    "result": "Produktfilm mit beschrifteter Funktionsfolge",
+    "inp": "Produktaufnahmen, Anleitung und Freigabe der Aussagen",
+    "exc": "Neue Studioaufnahmen und 3D-Modellierung",
+    "rows": [
+      [
+        "Situation",
+        "Großer Karton passt nicht durch die Tür."
+      ],
+      [
+        "Funktion",
+        "Griff lösen, Wagen in einem Zug einklappen."
+      ],
+      [
+        "Beleg",
+        "Zusammengeklappte Breite neben dem Türmaß zeigen."
+      ]
+    ],
+    "faq": [
+      "Kann der Film auch im Shop laufen?",
+      "Wir stimmen das Hauptformat darauf ab. Einen zusätzlichen Hochkant-Export kalkulieren wir gesondert."
+    ],
+    "focus": "Produktvideo",
+    "role": "Marketing und Kreation",
+    "kind": "film",
+    "cad": "einmalig",
+    "term": "8–12 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/produktvideo-erstellen",
+    "price": "ab 1.500 €",
+    "alt": 79,
+    "when": "der Clip speziell für den sozialen Feed gedacht ist",
+    "nxt": 84,
+    "context": "Eine Funktion wird im Kundengespräch immer wieder erklärt oder der Größenvergleich fehlt im Shop. Wir zeigen die Handlung in einer nachvollziehbaren Reihenfolge."
+  },
+  {
+    "i": 82,
+    "t": "Whitepaper erstellen",
+    "q": "Welche Investition muss Ihr Leser intern begründen?",
+    "lead": "Wir entwickeln eine fachliche Entscheidungshilfe mit belastbaren Belegen und einem klaren Aufbau.",
+    "scope": "1 Fachgespräch, 6 Seiten, 1 Gestaltung, 1 Korrekturschleife",
+    "result": "Mobil lesbares PDF mit Quellenübersicht",
+    "inp": "Fachunterlagen, freigegebene Daten und Ansprechpartner",
+    "exc": "Primärstudie und Kampagnenschaltung",
+    "rows": [
+      [
+        "Titel",
+        "„Lohnt sich ein zweiter Lagerstandort?“"
+      ],
+      [
+        "Gliederung",
+        "Kostenblöcke · Auslastung · Entscheidung"
+      ],
+      [
+        "Musterseite",
+        "12.000 € Fixkosten ÷ 3 € Vorteil je Sendung = 4.000 Sendungen bis zum Ausgleich"
+      ]
+    ],
+    "faq": [
+      "Können wir den Inhalt zuliefern?",
+      "Ja. Wir prüfen die Argumentation und markieren Aussagen, die Ihre Fachabteilung bestätigen sollte."
+    ],
+    "focus": "Whitepaper",
+    "role": "B2B-Marketing und Vertrieb",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "8–12 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/whitepaper-erstellen",
+    "price": "ab 1.750 €",
+    "alt": 83,
+    "when": "ein einzelnes Arbeitsblatt als Hilfe ausreicht",
+    "nxt": 23,
+    "context": "Ein komplexer Kauf braucht interne Zustimmung oder Ihr Vertrieb beantwortet regelmäßig dieselbe Fachfrage. Die Entscheidungshilfe soll auch ohne Präsentation verständlich sein."
+  },
+  {
+    "i": 83,
+    "t": "Leadmagnet entwickeln",
+    "q": "Was wäre für Ihren Interessenten heute schon nützlich?",
+    "lead": "Wir erstellen ein Arbeitsblatt, das eine konkrete Aufgabe vor dem Erstgespräch erleichtert.",
+    "scope": "1 Thema, 1 Vorlage bis 2 Seiten, 1 Feedbackrunde",
+    "result": "Druckfähige Checkliste mit ausgefülltem Beispiel",
+    "inp": "Häufige Kundenfragen und typischer Entscheidungsablauf",
+    "exc": "Einrichtung eines E-Mail-Verteilers",
+    "rows": [
+      [
+        "Aufgabe",
+        "Angebote für einen Messestand vergleichen"
+      ],
+      [
+        "Prüfzeile",
+        "Transport enthalten? Anbieter A ja · Anbieter B offen"
+      ],
+      [
+        "Nächster Schritt",
+        "Montagezeit und Rücktransport einheitlich abfragen"
+      ]
+    ],
+    "faq": [
+      "Muss das Dokument hinter ein Formular?",
+      "Wir prüfen, ob eine frei verfügbare Vorschau die bessere Hilfe vor der Anfrage ist."
+    ],
+    "focus": "Arbeitsblatt",
+    "role": "Marketing und Kreation",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/leadmagnet-entwickeln",
+    "price": "ab 625 €",
+    "alt": 82,
+    "when": "Ihre Zielgruppe einen ausführlichen Vergleich benötigt",
+    "nxt": 22,
+    "context": "Vor dem Erstgespräch fehlen Unterlagen oder Interessenten brauchen Orientierung beim Angebotsvergleich. Eine kurze Vorlage schafft sofort einen eigenen Nutzen."
+  },
+  {
+    "i": 84,
+    "t": "Werbemittel für Kanäle anpassen",
+    "q": "Was geht beim Wechsel vom Feed in die Story verloren?",
+    "lead": "Wir passen vorhandene Motive an die tatsächlich sichtbaren Flächen an.",
+    "scope": "1 Ausgangsmotiv, 3 vereinbarte Formate, 1 Korrekturrunde",
+    "result": "Exportpaket mit Zuschnittvergleich",
+    "inp": "Offene Gestaltungsdatei, Schriften und Platzierungen",
+    "exc": "Neues Kreativkonzept",
+    "rows": [
+      [
+        "Feed",
+        "Produkt und Preis nebeneinander"
+      ],
+      [
+        "Story",
+        "Preis oberhalb der Bedienfläche, Produkt mittig"
+      ],
+      [
+        "Display",
+        "Motiv enger schneiden und Zusatzzeile entfernen"
+      ]
+    ],
+    "faq": [
+      "Reicht ein fertiges JPG?",
+      "Wir prüfen die Auflösung und die Position der Schrift. Für größere Verschiebungen brauchen wir getrennte Ebenen."
+    ],
+    "focus": "Formatanpassung",
+    "role": "Marketing und Kreation",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/werbemittel-fuer-kanaele-anpassen",
+    "price": "ab 500 €",
+    "alt": 76,
+    "when": "Ihnen noch das Hauptmotiv für die Banner fehlt",
+    "nxt": 85,
+    "context": "Das Hauptmotiv ist freigegeben, neue Platzierungen erfordern aber andere Zuschnitte. Wir prüfen besonders Textposition, Blickrichtung und Absender."
+  },
+  {
+    "i": 85,
+    "t": "Werbemittel technisch prüfen",
+    "q": "Sind Ihre Dateien für die gebuchten Plätze vorbereitet?",
+    "lead": "Wir gleichen Formate und Inhalte mit den aktuellen veröffentlichten Vorgaben ab.",
+    "scope": "10 Dateien, 2 Plattformen, 1 Prüfstand",
+    "result": "Prüftabelle mit Abweichungen und Quellen",
+    "inp": "Originaldateien, Textfassungen und konkrete Platzierungen",
+    "exc": "Korrekturproduktion und Garantie der Anzeigenfreigabe",
+    "rows": [
+      [
+        "Datei A",
+        "Vereinbart 1:1 · geliefert 4:5 · neu exportieren"
+      ],
+      [
+        "Datei B",
+        "Logo von Bedienfläche verdeckt · anheben"
+      ],
+      [
+        "Datei C",
+        "Untertitel vollständig im vereinbarten Sichtbereich"
+      ]
+    ],
+    "faq": [
+      "Ist damit die Schaltung gesichert?",
+      "Die endgültige Prüfung bleibt bei der Plattform. Wir weisen erkennbare Probleme vor dem Upload aus."
+    ],
+    "focus": "Spezifikationsprüfung",
+    "role": "Marketing und Kreation",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/werbemittel-technisch-pruefen",
+    "price": "ab 375 €",
+    "alt": 84,
+    "when": "die benötigten Anpassungen bereits bekannt sind",
+    "nxt": 29,
+    "context": "Vor Kampagnenstart kommen Dateien aus mehreren Quellen oder eine Platzierung wurde kurzfristig ergänzt. Der Prüfstand gibt der Kreation konkrete Korrekturen mit."
+  }
+]

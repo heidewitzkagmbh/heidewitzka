@@ -1,0 +1,536 @@
+[
+  {
+    "i": 49,
+    "t": "Werbebudget-Check",
+    "q": "Wo lohnt sich ein zweiter Blick auf die Ausgaben?",
+    "lead": "Wir prüfen Ihre aktuelle Verteilung und zeigen die wichtigste offene Budgetentscheidung.",
+    "scope": "1 Monatsübersicht, 3 Kanäle, 1 Ziel",
+    "result": "Budgetkommentar mit Prüfliste",
+    "inp": "Ausgaben, Zielwerte und bekannte Sondereffekte",
+    "exc": "Vollständiger Mediaplan",
+    "rows": [
+      [
+        "Bestand",
+        "6.000 € von 10.000 € fließen in Wiederansprache."
+      ],
+      [
+        "Ziel",
+        "Neue Käufer sollen den Umsatz tragen."
+      ],
+      [
+        "Frage",
+        "Erstkäuferanteil je Kanal vor der nächsten Freigabe erheben."
+      ]
+    ],
+    "faq": [
+      "Können wir mit einem Agenturreport starten?",
+      "Ja, wenn Ausgaben und Ziele getrennt erkennbar sind. Wir benennen fehlende Werte."
+    ],
+    "focus": "Budget-Check",
+    "role": "Marketingverantwortliche",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Budget entscheiden",
+    "url": "/shop/werbebudget-check",
+    "price": "375 €",
+    "alt": 50,
+    "when": "Sie eine neue Verteilung mit Ausweichplan brauchen",
+    "nxt": 107,
+    "context": "Sie müssen den laufenden Mitteleinsatz begründen oder vermuten eine zu starke Konzentration auf Bestandskunden. Der Check liefert die entscheidende Rückfrage zum aktuellen Plan."
+  },
+  {
+    "i": 50,
+    "t": "Werbebudget über Kanäle planen",
+    "q": "Wie viel Geld bleibt für neue Kanäle, wenn laufende Kampagnen abgesichert sind?",
+    "lead": "Wir rechnen zwei Verteilungen und legen Wechselregeln fest.",
+    "scope": "3 Kanäle, 2 Varianten, 1 Quartal",
+    "result": "Budgetplan mit Reserve und Freigabegrenzen",
+    "inp": "Quartalsbudget, Mindestbelegung und Vertriebsziele",
+    "exc": "Einrichtung im Werbekonto",
+    "rows": [
+      [
+        "Plan A",
+        "Suche 6.000 € · Social 3.000 € · Display 1.000 €"
+      ],
+      [
+        "Plan B",
+        "Suche 5.000 € · Social 3.000 € · Display 2.000 €"
+      ],
+      [
+        "Regel",
+        "Weitere 1.000 € erst nach Prüfung der zusätzlichen Reichweite."
+      ]
+    ],
+    "faq": [
+      "Wie berücksichtigen Sie Saisonspitzen?",
+      "Wir kennzeichnen gebundene Beträge und verteilen den freien Anteil nach Kalender und Nachfrage."
+    ],
+    "focus": "Budgetplanung",
+    "role": "Marketingverantwortliche",
+    "kind": "metric",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Budget entscheiden",
+    "url": "/shop/werbebudget-ueber-kanaele-planen",
+    "price": "ab 750 €",
+    "alt": 49,
+    "when": "Sie die aktuelle Verteilung erst prüfen möchten",
+    "nxt": 52,
+    "context": "Ein neuer Kanal soll finanziert werden oder die Saison verlangt eine andere Verteilung. Sie sehen, welche Mittel gebunden sind und was für einen Test verschoben werden kann.",
+    "chart": [
+      "Display-Anteil in %",
+      "Plan A",
+      10,
+      "Plan B",
+      20
+    ]
+  },
+  {
+    "i": 51,
+    "t": "Marketingpotenziale bewerten",
+    "q": "Wo liegt die nächste Wachstumschance?",
+    "lead": "Wir vergleichen neue Nachfrage, bessere Abschlüsse und bisher ungenutzte Kontakte.",
+    "scope": "1 Geschäftsfeld, 3 Chancen, 1 Priorisierung",
+    "result": "Chancenübersicht mit Testvorschlag",
+    "inp": "Umsatzziele, Vertriebsengpässe und bisherige Maßnahmen",
+    "exc": "Umsetzung des Pilotprojekts",
+    "rows": [
+      [
+        "Chance A",
+        "Angebotsnachverfolgung · geringe Kosten, Daten vorhanden"
+      ],
+      [
+        "Chance B",
+        "Neuer Kanal · zusätzliche Reichweite unklar"
+      ],
+      [
+        "Start",
+        "Offene Angebote zuerst in einer Teilregion nachfassen."
+      ]
+    ],
+    "faq": [
+      "Wie belastbar sind die Potenziale?",
+      "Jede Annahme erhält eine Datenbasis und einen Vorschlag, wie sich die Unsicherheit verkleinern lässt."
+    ],
+    "focus": "Potenzialanalyse",
+    "role": "Marketingverantwortliche",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Budget entscheiden",
+    "url": "/shop/marketingpotenziale-bewerten",
+    "price": "ab 875 €",
+    "alt": 61,
+    "when": "eine konkrete Wirtschaftlichkeitsgrenze fehlt",
+    "nxt": 53,
+    "context": "Sie können entweder mehr Besucher gewinnen oder das vorhandene Interesse besser nutzen. Bei begrenzter Mannschaftsstärke hilft die Rangfolge, eine einzige Initiative auszuwählen."
+  },
+  {
+    "i": 52,
+    "t": "Mediaplan erstellen",
+    "q": "Wer muss bis wann welches Motiv liefern?",
+    "lead": "Wir übersetzen ein freigegebenes Budget in konkrete Schaltwochen und Produktionsfristen.",
+    "scope": "4 Wochen, 3 Kanäle, bis zu 6 Formate",
+    "result": "Wochenplan mit Mediasummen und Zuständigkeiten",
+    "inp": "Kampagnenkalender, Budget und vorhandene Formate",
+    "exc": "Einkauf von Werbeplätzen",
+    "rows": [
+      [
+        "Woche 1",
+        "LinkedIn · Fachbeitrag · 800 € · Freigabe Montag"
+      ],
+      [
+        "Woche 2–3",
+        "Suche · Messeanmeldung · 1.600 €"
+      ],
+      [
+        "Woche 4",
+        "Display · Terminerinnerung · 600 € · gesamt 3.000 €"
+      ]
+    ],
+    "faq": [
+      "Ändert sich der Plan bei verschobener Freigabe?",
+      "Wir kennzeichnen, welche Schaltungen voneinander abhängen und welche vorgezogen werden können."
+    ],
+    "focus": "Mediaplan",
+    "role": "Marketingverantwortliche",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Budget entscheiden",
+    "url": "/shop/mediaplan-erstellen",
+    "price": "ab 750 €",
+    "alt": 50,
+    "when": "die grundsätzliche Budgetverteilung noch offen ist",
+    "nxt": 109,
+    "context": "Der Messetermin steht fest oder ein Produkt startet zu einem festen Datum. Ein gemeinsamer Plan macht sichtbar, welche Freigabe die nächste Schaltung blockieren könnte."
+  },
+  {
+    "i": 53,
+    "t": "Marketingplan für 90 Tage",
+    "q": "Woran arbeitet Ihr Team ab Montag?",
+    "lead": "Wir machen aus einem Quartalsziel drei Etappen mit Verantwortlichen und Entscheidungsterminen.",
+    "scope": "1 Geschäftsziel, 1 Workshop, 3 Etappen",
+    "result": "90-Tage-Plan mit Meilensteinen",
+    "inp": "Zieldefinition, Ressourcen und laufende Projekte",
+    "exc": "Operative Projektleitung",
+    "rows": [
+      [
+        "Tag 1–30",
+        "Marketing legt fest, was eine qualifizierte Anfrage ist."
+      ],
+      [
+        "Tag 31–60",
+        "Vertrieb bewertet die ersten beiden Kampagnen."
+      ],
+      [
+        "Tag 61–90",
+        "Leitung gibt den besser belegten Ansatz für den Ausbau frei."
+      ]
+    ],
+    "faq": [
+      "Was passiert mit laufenden Aufgaben?",
+      "Wir kennzeichnen ausdrücklich, was weiterläuft, pausiert oder vor dem Start erledigt werden muss."
+    ],
+    "focus": "Quartalsplan",
+    "role": "Geschäftsführung und Marketingleitung",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Budget entscheiden",
+    "url": "/shop/marketingplan-fuer-90-tage",
+    "price": "ab 1.250 €",
+    "alt": 58,
+    "when": "Sie einen vorhandenen Plan hinterfragen wollen",
+    "nxt": 103,
+    "context": "Ziele sind vereinbart, aber im Team konkurrieren zu viele Aufgaben. Auch zum Start eines neuen Quartals hilft ein Plan mit klaren Entscheidungszeitpunkten."
+  },
+  {
+    "i": 54,
+    "t": "Wettbewerbsanalyse",
+    "q": "Weshalb sollte sich ein Interessent für Sie entscheiden?",
+    "lead": "Wir vergleichen öffentlich sichtbare Angebote, Belege und Hürden bis zur Anfrage.",
+    "scope": "3 Wettbewerber, 1 Markt, je 2 Angebotsseiten",
+    "result": "Vergleichsmatrix mit Quellen und Positionierungsvorschlag",
+    "inp": "Anbieterliste und eigener Vertriebsansatz",
+    "exc": "Verdeckte Testanfragen",
+    "rows": [
+      [
+        "Anbieter A",
+        "Festpreis sichtbar · Lieferzeit offen"
+      ],
+      [
+        "Anbieter B",
+        "Referenzprojekt · Preis nur auf Anfrage"
+      ],
+      [
+        "Chance",
+        "Für Standardfälle Preisrahmen und frühesten Start gemeinsam nennen."
+      ]
+    ],
+    "faq": [
+      "Können Sie auch Ersatzlösungen prüfen?",
+      "Ja. Wir können einen indirekten Wettbewerber aufnehmen, etwa die Umsetzung im eigenen Team."
+    ],
+    "focus": "Marktvergleich",
+    "role": "Marketingverantwortliche",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Budget entscheiden",
+    "url": "/shop/wettbewerbsanalyse",
+    "price": "ab 750 €",
+    "alt": 28,
+    "when": "ausschließlich öffentliche Social Ads interessieren",
+    "nxt": 51,
+    "context": "Sie entwickeln ein neues Angebot oder hören im Vertrieb immer wieder denselben Wettbewerbernamen. Die Gegenüberstellung zeigt, welche Vorteile Interessenten heute tatsächlich sehen."
+  },
+  {
+    "i": 55,
+    "t": "Agenturleistung bewerten",
+    "q": "Was hat die Betreuung im letzten Quartal verändert?",
+    "lead": "Wir gleichen den Auftrag mit dokumentierten Maßnahmen und Ergebnissen ab.",
+    "scope": "1 Agentur, 3 Monatsberichte, 1 vereinbarter Leistungsrahmen",
+    "result": "Leistungsabgleich für das Quartalsgespräch",
+    "inp": "Leistungsbeschreibung, Reports und Gesprächsnotizen",
+    "exc": "Vertragsrechtliche Beurteilung",
+    "rows": [
+      [
+        "Vereinbart",
+        "Zwei Motivtests je Monat"
+      ],
+      [
+        "Belegt",
+        "Vier Tests im Quartal, zwei Ergebnisse offen"
+      ],
+      [
+        "Rückfrage",
+        "Welche Entscheidung wurde aus Test 3 abgeleitet?"
+      ]
+    ],
+    "faq": [
+      "Braucht die Agentur davon Kenntnis?",
+      "Für eine erste Einschätzung reichen freigegebene Unterlagen. Wir markieren, wo eine Rückfrage für ein faires Urteil nötig ist."
+    ],
+    "focus": "Leistungsprüfung",
+    "role": "Geschäftsführung und Marketingleitung",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Agentur beurteilen oder wechseln",
+    "url": "/shop/agenturleistung-bewerten",
+    "price": "ab 750 €",
+    "alt": 56,
+    "when": "Sie noch vor der ersten Beauftragung stehen",
+    "nxt": 101,
+    "context": "Ein Vertrag soll verlängert werden oder es gibt wiederkehrende Zweifel an der Umsetzung. Im Gespräch lässt sich jede offene Frage einer konkreten Vereinbarung gegenüberstellen."
+  },
+  {
+    "i": 56,
+    "t": "Agenturangebot prüfen lassen",
+    "q": "Was steckt im angebotenen Monatshonorar?",
+    "lead": "Wir markieren unklare Positionen und formulieren Rückfragen vor der Beauftragung.",
+    "scope": "1 Angebot bis 12 Seiten, 1 Rückfragenliste",
+    "result": "Kommentierte Angebotsübersicht",
+    "inp": "Angebotsdatei, Briefing und gewünschtes Ergebnis",
+    "exc": "Juristische Vertragsprüfung",
+    "rows": [
+      [
+        "Honorar",
+        "1.500 € pro Monat · zwei Kanäle genannt"
+      ],
+      [
+        "Offen",
+        "Creative-Produktion nach Aufwand ohne Mengenangabe"
+      ],
+      [
+        "Rückfrage",
+        "Wie viele Motive und Korrekturen sind monatlich abgedeckt?"
+      ]
+    ],
+    "faq": [
+      "Vergleichen Sie auch zwei Angebote?",
+      "Dafür stimmen wir einen einheitlichen Vergleichsrahmen und den zusätzlichen Aufwand vorab ab."
+    ],
+    "focus": "Angebotsprüfung",
+    "role": "Geschäftsführung und Marketingleitung",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Agentur beurteilen oder wechseln",
+    "url": "/shop/agenturangebot-pruefen-lassen",
+    "price": "375 €",
+    "alt": 59,
+    "when": "Sie mehrere Agenturen nach einheitlichen Kriterien anfragen möchten",
+    "nxt": 55,
+    "context": "Das Honorar wirkt attraktiv, aber die Produktionskosten fehlen. Oder ein Zusatzangebot überschneidet sich mit der laufenden Betreuung. Wir trennen enthaltene Arbeit und mögliche Mehrkosten."
+  },
+  {
+    "i": 57,
+    "t": "Agenturwechsel vorbereiten",
+    "q": "Welche Zugänge, Daten und Aufgaben müssen vor dem Wechsel gesichert sein?",
+    "lead": "Wir koordinieren die Reihenfolge mit Ihrem Team.",
+    "scope": "1 Übergabeplan, 2 Dienstleister, 1 Abstimmung",
+    "result": "Wechselcheckliste mit Fristen und Verantwortlichen",
+    "inp": "Kontenliste, Ansprechpartner und Übergabedatum",
+    "exc": "Technische Übernahme der Konten",
+    "rows": [
+      [
+        "14 Tage vorher",
+        "Marketing prüft, wem Konten und Domains gehören."
+      ],
+      [
+        "7 Tage vorher",
+        "Altagentur übergibt Arbeitsstände und offene Tests."
+      ],
+      [
+        "Stichtag",
+        "Neues Team bestätigt Zuständigkeiten und Notfallkontakt."
+      ]
+    ],
+    "faq": [
+      "Müssen wir schon eine neue Agentur haben?",
+      "Der Bestandscheck kann früher beginnen. Die Übergabe erfolgt mit benanntem Empfänger."
+    ],
+    "focus": "Wechselplanung",
+    "role": "Geschäftsführung und Marketingleitung",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Agentur beurteilen oder wechseln",
+    "url": "/shop/agenturwechsel-vorbereiten",
+    "price": "ab 750 €",
+    "alt": 18,
+    "when": "der Partner feststeht und die Konten übergeben werden sollen",
+    "nxt": 59,
+    "context": "Die Übergabe steht bevor oder das Team weiß nicht, wem die Konten gehören. Die zeitliche Reihenfolge reduziert Lücken zwischen alter und neuer Verantwortung."
+  },
+  {
+    "i": 58,
+    "t": "Zweitmeinung zur Marketingstrategie",
+    "q": "Trägt die zentrale Annahme Ihres Plans?",
+    "lead": "Wir prüfen eine konkrete strategische Weichenstellung und vergleichen sie mit einer Alternative.",
+    "scope": "1 Strategiepapier, 1 Kernthese, 1 Gegenentwurf",
+    "result": "Entscheidungsnotiz mit Begründung",
+    "inp": "Strategie, Zielgruppe und Entscheidungsspielraum",
+    "exc": "Neuentwicklung des Gesamtplans",
+    "rows": [
+      [
+        "These",
+        "Mehr Reichweite löst den Auftragsrückgang."
+      ],
+      [
+        "Gegenbeleg",
+        "Besuche stabil, Angebotsquote rückläufig"
+      ],
+      [
+        "Votum",
+        "Vertriebsübergabe untersuchen, bevor die Reichweite steigt."
+      ]
+    ],
+    "faq": [
+      "Ist ein Werbekontozugang nötig?",
+      "Bei einer strategischen Fragestellung genügen meist freigegebene Planungs- und Ergebnisdaten."
+    ],
+    "focus": "Zweitmeinung",
+    "role": "Geschäftsführung und Marketingleitung",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Agentur beurteilen oder wechseln",
+    "url": "/shop/zweitmeinung-zur-marketingstrategie",
+    "price": "500 €",
+    "alt": 53,
+    "when": "Sie aus der Entscheidung einen Umsetzungsplan ableiten möchten",
+    "nxt": 60,
+    "context": "Vor einer Jahresentscheidung liegen zwei Richtungen auf dem Tisch oder die bisherige Begründung passt nicht mehr zur Marktlage. Wir prüfen die tragende Annahme."
+  },
+  {
+    "i": 59,
+    "t": "Agenturausschreibung vorbereiten",
+    "q": "Wie erhalten Sie vergleichbare Angebote?",
+    "lead": "Wir formulieren ein Briefing mit identischer Aufgabenstellung und nachvollziehbaren Bewertungskriterien.",
+    "scope": "1 Briefing, 1 Musteraufgabe, 1 Bewertungsbogen",
+    "result": "Bearbeitbare Ausschreibungsunterlagen",
+    "inp": "Vergabeziel, Leistungsbedarf und interne Gewichtung",
+    "exc": "Bieterauswahl und Vergaberechtsberatung",
+    "rows": [
+      [
+        "Aufgabe",
+        "Ein Markteintritt mit 15.000 € Mediabudget"
+      ],
+      [
+        "Gewichtung",
+        "Strategie 40 % · Umsetzung 35 % · Preis 25 %"
+      ],
+      [
+        "Nachweis",
+        "Teamrollen und Aufwand am selben Fall darstellen lassen."
+      ]
+    ],
+    "faq": [
+      "Wie groß sollte die Probeaufgabe sein?",
+      "Wir begrenzen sie auf eine entscheidungsrelevante Frage und klären vorab den erwarteten Aufwand."
+    ],
+    "focus": "Ausschreibungsbriefing",
+    "role": "Geschäftsführung und Marketingleitung",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Agentur beurteilen oder wechseln",
+    "url": "/shop/agenturausschreibung-vorbereiten",
+    "price": "ab 1.000 €",
+    "alt": 56,
+    "when": "Ihnen bereits ein konkretes Angebot vorliegt",
+    "nxt": 57,
+    "context": "Sie vergleichen mehrere Partner oder wollen unterschiedliche Honoraransätze beurteilen. Ein einheitliches Briefing reduziert Rückfragen und schafft vergleichbare Antworten."
+  },
+  {
+    "i": 60,
+    "t": "Strategie-Sparring",
+    "q": "Soll die nächste Investition ins Team oder in zusätzliche Kampagnen fließen?",
+    "lead": "Tim Vogt bereitet Ihre Frage vor und hält die Entscheidung schriftlich fest.",
+    "scope": "1 Fragestellung, 60 Minuten Gespräch, kurze Zusammenfassung",
+    "result": "Entscheidungsvermerk mit nächsten Schritten",
+    "inp": "Fragestellung und relevante Unterlagen",
+    "exc": "Umfassendes Audit und operative Umsetzung",
+    "rows": [
+      [
+        "Entscheidung",
+        "Zusätzliches Budget oder freie Vertriebskapazität?"
+      ],
+      [
+        "Befund",
+        "Rückmeldungen dauern aktuell fünf Arbeitstage."
+      ],
+      [
+        "Vereinbarung",
+        "Erst Anfragen schneller verteilen und nach vier Wochen neu bewerten."
+      ]
+    ],
+    "faq": [
+      "Kann mein Marketingleiter teilnehmen?",
+      "Wir stimmen den Teilnehmerkreis so ab, dass die entscheidende Rückfrage im Termin geklärt werden kann."
+    ],
+    "focus": "Strategie-Sparring",
+    "role": "Geschäftsführung und Marketingleitung",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "60 Minuten nach Terminabstimmung",
+    "intent": "Budget entscheiden",
+    "url": "/shop/strategie-sparring",
+    "price": "250 €",
+    "alt": 58,
+    "when": "Sie einen schriftlichen Strategievergleich benötigen",
+    "nxt": 103,
+    "context": "Sie entscheiden als Geschäftsführer über zusätzliches Personal oder ein weiteres Werbebudget. Im Gespräch klären wir, welcher Engpass die Investition zuerst begrenzt."
+  },
+  {
+    "i": 61,
+    "t": "Wirtschaftlichkeit von Kampagnen",
+    "q": "Wie viel darf ein Neukunde kosten?",
+    "lead": "Wir leiten eine Kostengrenze aus Deckungsbeitrag, Abschlussquote und gewünschtem Restbetrag ab.",
+    "scope": "1 Produktlinie, 2 Vertriebsschritte, 3 Szenarien",
+    "result": "Rechenmodell mit Kostengrenzen",
+    "inp": "Erlöse, variable Kosten und Vertriebsquoten",
+    "exc": "Steuerliche oder bilanzielle Beurteilung",
+    "rows": [
+      [
+        "Je Neukunde",
+        "500 € Beitrag vor Werbung − 200 € Zielrest = 300 €"
+      ],
+      [
+        "Vertrieb",
+        "Jede fünfte qualifizierte Anfrage wird zum Auftrag."
+      ],
+      [
+        "Grenze",
+        "300 € × 20 % = 60 € je qualifizierter Anfrage"
+      ]
+    ],
+    "faq": [
+      "Fließen Folgekäufe ein?",
+      "Nur soweit sie durch Ihre Daten gestützt sind. Wir zeigen eine separate Rechnung ohne Wiederkäufe."
+    ],
+    "focus": "Wirtschaftlichkeitsanalyse",
+    "role": "Geschäftsführung und Marketingleitung",
+    "kind": "metric",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Budget entscheiden",
+    "url": "/shop/wirtschaftlichkeit-von-kampagnen",
+    "price": "ab 625 €",
+    "alt": 48,
+    "when": "Kosten je Auftrag mangels Vertriebsstatus unklar sind",
+    "nxt": 50,
+    "context": "Ihr Team diskutiert den maximalen Preis pro Anfrage oder der Umsatz wächst ohne höheren Ergebnisbeitrag. Das Modell zeigt, welche Annahme die Kostengrenze am stärksten verändert.",
+    "chart": [
+      "Beitrag je Neukunde in €",
+      "Vor Werbung",
+      500,
+      "Zielrest",
+      200
+    ]
+  }
+]

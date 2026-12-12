@@ -1,0 +1,463 @@
+[
+  {
+    "i": 100,
+    "t": "Monatlicher Kampagnencheck",
+    "q": "Was hat sich seit der letzten Auswertung verändert?",
+    "lead": "Wir prüfen monatlich ein Konto und nennen die nächsten Aufgaben für Ihr Team.",
+    "scope": "1 Konto, 3 Kampagnen, 1 Prüfung pro Monat",
+    "result": "Monatsbefund mit priorisierter Aufgabenliste",
+    "inp": "Lesezugriff, Vormonatsdaten und Änderungsnotizen",
+    "exc": "Operative Eingriffe und tägliche Überwachung",
+    "rows": [
+      [
+        "Vormonat",
+        "18 qualifizierte Anfragen bei 1.800 €"
+      ],
+      [
+        "Aktuell",
+        "15 qualifizierte Anfragen bei 1.950 €"
+      ],
+      [
+        "Priorität",
+        "Kostenanstieg von 100 € auf 130 € je Anfrage nach Region auflösen."
+      ]
+    ],
+    "faq": [
+      "Wer setzt die Änderungen um?",
+      "Ihr Team erhält eine begründete Reihenfolge. Eine Umsetzung beauftragen Sie bei Bedarf separat."
+    ],
+    "focus": "Monatscheck",
+    "role": "Marketingteams mit laufendem Bedarf",
+    "kind": "metric",
+    "cad": "monatlich",
+    "term": "Startgespräch nach Vereinbarung",
+    "intent": "Betreuung finden",
+    "url": "/shop/monatlicher-kampagnencheck",
+    "price": "ab 375 €",
+    "alt": 109,
+    "when": "Sie die operative Arbeit komplett abgeben möchten",
+    "nxt": 10,
+    "context": "Ihr Team kann selbst optimieren, möchte aber jeden Monat eine externe Priorisierung. Auch vor regelmäßigen Budgetgesprächen liefert der Kurzbefund eine Gesprächsgrundlage.",
+    "chart": [
+      "Kosten je Anfrage in €",
+      "Vormonat",
+      100,
+      "Aktuell",
+      130
+    ]
+  },
+  {
+    "i": 101,
+    "t": "Unabhängige Agenturkontrolle",
+    "q": "Welche Frage gehört in den nächsten Agenturtermin?",
+    "lead": "Wir überprüfen monatlich, ob vereinbarte Maßnahmen nachweisbar sind und Entscheidungen tragen.",
+    "scope": "1 Agentur, 1 Bericht, 3 Prüffragen und 30 Minuten Besprechung je Monat",
+    "result": "Unabhängiger Monatskommentar mit Fragenliste",
+    "inp": "Vereinbarung, Monatsbericht und Antworten aus dem Vormonat",
+    "exc": "Steuerung der betreuenden Agentur",
+    "rows": [
+      [
+        "Zusage",
+        "Zwei Zielgruppen gegeneinander testen"
+      ],
+      [
+        "Nachweis",
+        "Nur die gemeinsame Klickrate steht im Report."
+      ],
+      [
+        "Frage",
+        "Wie viele qualifizierte Gespräche entfielen auf jede Gruppe?"
+      ]
+    ],
+    "faq": [
+      "Bleibt die Einschätzung unabhängig?",
+      "Wir trennen die Prüfung von Folgeaufträgen und legen offen, falls wir selbst an einer Maßnahme beteiligt waren."
+    ],
+    "focus": "Agenturkontrolle",
+    "role": "Geschäftsführung und Marketingleitung",
+    "kind": "table",
+    "cad": "monatlich",
+    "term": "Startgespräch nach Vereinbarung",
+    "intent": "Agentur beurteilen oder wechseln",
+    "url": "/shop/unabhaengige-agenturkontrolle",
+    "price": "ab 500 €",
+    "alt": 55,
+    "when": "Sie eine einmalige Quartalseinschätzung brauchen",
+    "nxt": 47,
+    "context": "Sie arbeiten mit einer Agentur und möchten Zusagen über mehrere Monate verfolgen. Die unabhängige Prüfung liefert konkrete Rückfragen für den nächsten Termin."
+  },
+  {
+    "i": 102,
+    "t": "Monatliches Performance-Reporting",
+    "q": "Welche Entscheidung ergibt sich aus dem letzten Monat?",
+    "lead": "Wir verbinden Kennzahlen mit einer persönlichen Einordnung für das Leitungsteam.",
+    "scope": "2 Kanäle, 1 kommentierter Monatsbericht, 1 Besprechung",
+    "result": "Monatsbericht und Entscheidungsliste",
+    "inp": "Datenzugriff, Zielwerte und abgeschlossene Vorperiode",
+    "exc": "Technischer Neubau der Datenquellen",
+    "rows": [
+      [
+        "Mai",
+        "40 Anfragen · 10 Angebote"
+      ],
+      [
+        "Juni",
+        "50 Anfragen · 10 Angebote"
+      ],
+      [
+        "Einordnung",
+        "Angebotsquote von 25 auf 20 % gefallen. Neue Quellen prüfen."
+      ]
+    ],
+    "faq": [
+      "Wie unterscheiden Sie Datenverzug von einem Rückgang?",
+      "Wir kennzeichnen vorläufige Werte und nehmen Nachmeldungen im Folgemonat auf."
+    ],
+    "focus": "Monatsbericht",
+    "role": "Marketingteams mit laufendem Bedarf",
+    "kind": "metric",
+    "cad": "monatlich",
+    "term": "Startgespräch nach Vereinbarung",
+    "intent": "Betreuung finden",
+    "url": "/shop/monatliches-performance-reporting",
+    "price": "ab 500 €",
+    "alt": 46,
+    "when": "Sie einen Bericht ohne laufende Kommentierung benötigen",
+    "nxt": 103,
+    "context": "Ihre Berichte enthalten viele Zahlen, aber wenig Einordnung. Für wiederkehrende Leitungssitzungen halten wir Veränderungen und Entscheidungen monatlich fest.",
+    "chart": [
+      "Angebotsquote in %",
+      "Mai",
+      25,
+      "Juni",
+      20
+    ]
+  },
+  {
+    "i": 103,
+    "t": "Monatliches Strategie-Sparring",
+    "q": "Welche Entscheidung wollen Sie bis zum nächsten Termin treffen?",
+    "lead": "Wir begleiten eine Fragestellung und prüfen, was aus dem letzten Beschluss geworden ist.",
+    "scope": "1 Vorbereitung, 60 Minuten Gespräch, 1 Notiz im Monat",
+    "result": "Fortgeschriebenes Entscheidungsprotokoll",
+    "inp": "Offene Fragen und Stand der vereinbarten Maßnahmen",
+    "exc": "Operative Projektführung",
+    "rows": [
+      [
+        "Mai",
+        "Pilotbudget für eine Region freigegeben"
+      ],
+      [
+        "Juni",
+        "Vier Angebote offen · keine vorzeitige Ausweitung"
+      ],
+      [
+        "Juli",
+        "Nach Abschluss der Angebote über zweite Region entscheiden"
+      ]
+    ],
+    "faq": [
+      "Wie geht es zwischen den Terminen weiter?",
+      "Die Notiz hält Verantwortliche und Fälligkeiten fest. Zusätzliche Abstimmung vereinbaren wir bei Bedarf."
+    ],
+    "focus": "Sparring",
+    "role": "Geschäftsführung und Marketingleitung",
+    "kind": "steps",
+    "cad": "monatlich",
+    "term": "Startgespräch nach Vereinbarung",
+    "intent": "Betreuung finden",
+    "url": "/shop/monatliches-strategie-sparring",
+    "price": "ab 250 €",
+    "alt": 60,
+    "when": "eine einzelne Entscheidung ansteht",
+    "nxt": 53,
+    "context": "Sie entscheiden laufend über Tests oder brauchen einen festen Termin für offene Prioritäten. Der nächste Austausch knüpft an den letzten Beschluss an."
+  },
+  {
+    "i": 104,
+    "t": "Wettbewerber monatlich beobachten",
+    "q": "Wann rechtfertigt eine Änderung beim Wettbewerb eine Reaktion?",
+    "lead": "Wir ordnen öffentliche Beobachtungen nach ihrer Bedeutung für Ihr Angebot ein.",
+    "scope": "3 Wettbewerber, je 2 Quellen, 1 Auswertung im Monat",
+    "result": "Kommentierter Marktüberblick mit Fundstellen",
+    "inp": "Anbieterliste, Beobachtungsthemen und eigene Prioritäten",
+    "exc": "Lückenlose Echtzeitbeobachtung",
+    "rows": [
+      [
+        "Anbieter A",
+        "Neue Farbe im Header · keine Maßnahme"
+      ],
+      [
+        "Anbieter B",
+        "Montage jetzt im Paketpreis enthalten"
+      ],
+      [
+        "Reaktion",
+        "Im eigenen Preisbeispiel Montage und Anfahrt sichtbar machen."
+      ]
+    ],
+    "faq": [
+      "Gibt es auch ohne Änderungen einen Bericht?",
+      "Wir nennen die geprüften Quellen und halten fest, wenn kein Handlungsbedarf erkennbar ist."
+    ],
+    "focus": "Marktbeobachtung",
+    "role": "Marketingteams mit laufendem Bedarf",
+    "kind": "table",
+    "cad": "monatlich",
+    "term": "Startgespräch nach Vereinbarung",
+    "intent": "Betreuung finden",
+    "url": "/shop/wettbewerber-monatlich-beobachten",
+    "price": "ab 500 €",
+    "alt": 89,
+    "when": "Ihr Team die Beobachtung selbst betreiben möchte",
+    "nxt": 54,
+    "context": "Sie wollen Preisänderungen im Markt einordnen oder beobachten einen neuen Anbieter. Wir unterscheiden Handlungsbedarf von Änderungen ohne geschäftliche Bedeutung."
+  },
+  {
+    "i": 105,
+    "t": "Regelmäßige Creative-Erstellung",
+    "q": "Wie bleibt genug neues Material für Ihre nächsten Tests verfügbar?",
+    "lead": "Wir planen und produzieren jeden Monat eine kleine Motivserie.",
+    "scope": "2 Motive, je 2 Formate, 1 gebündelte Feedbackrunde pro Monat",
+    "result": "Monatlicher Motivsatz mit Ausspielplan",
+    "inp": "Freigegebener Bildpool, Schwerpunkte und letzte Ergebnisse",
+    "exc": "Dreh, Mediabudget und Anzeigenschaltung",
+    "rows": [
+      [
+        "Woche 1",
+        "Produktvorteil und zwei Bildrichtungen auswählen"
+      ],
+      [
+        "Woche 2",
+        "Entwürfe gemeinsam prüfen und Korrekturen bündeln"
+      ],
+      [
+        "Woche 3",
+        "Vier Exporte mit Zuordnung zur Testgruppe liefern"
+      ]
+    ],
+    "faq": [
+      "Was passiert bei verspäteter Freigabe?",
+      "Wir aktualisieren den Produktionsplan und nennen den nächsten realistischen Auslieferungstermin."
+    ],
+    "focus": "Motivproduktion",
+    "role": "Marketingteams mit laufendem Bedarf",
+    "kind": "steps",
+    "cad": "monatlich",
+    "term": "Startgespräch nach Vereinbarung",
+    "intent": "Betreuung finden",
+    "url": "/shop/regelmaessige-creative-erstellung",
+    "price": "ab 875 €",
+    "alt": 77,
+    "when": "nur eine einzelne Aktion bevorsteht",
+    "nxt": 29,
+    "context": "Ihr Testplan braucht regelmäßig frische Motive oder wechselnde Angebote belasten das Grafikteam. Ein fester Rhythmus erleichtert die Freigabe."
+  },
+  {
+    "i": 106,
+    "t": "Tracking monatlich kontrollieren",
+    "q": "Funktioniert die Messung nach Website-Updates noch?",
+    "lead": "Wir wiederholen definierte Testwege und melden Abweichungen mit nachvollziehbarem Beleg.",
+    "scope": "1 Domain, 3 Ereignisse, 1 monatlicher Testlauf",
+    "result": "Prüfprotokoll mit Meldeweg",
+    "inp": "Testzugang, erwartete Ereignisse und technischer Kontakt",
+    "exc": "Rufbereitschaft und Fehlerbehebung",
+    "rows": [
+      [
+        "Anfrage",
+        "Test erfolgreich · genau eine Auslösung"
+      ],
+      [
+        "Download",
+        "Nach Update fehlt das Ereignis."
+      ],
+      [
+        "Meldung",
+        "Test-URL und Uhrzeit an die Webverantwortlichen geben."
+      ]
+    ],
+    "faq": [
+      "Fällt ein Fehler sofort auf?",
+      "Die Prüfung erfolgt monatlich. Engere Intervalle erfordern eine gesonderte Überwachung."
+    ],
+    "focus": "Messkontrolle",
+    "role": "Marketingteams mit laufendem Bedarf",
+    "kind": "steps",
+    "cad": "monatlich",
+    "term": "Startgespräch nach Vereinbarung",
+    "intent": "Betreuung finden",
+    "url": "/shop/tracking-monatlich-kontrollieren",
+    "price": "ab 375 €",
+    "alt": 33,
+    "when": "ein konkreter Fehler bereits eingegrenzt ist",
+    "nxt": 32,
+    "context": "Auf Ihrer Website erscheinen regelmäßig neue Formulare oder Änderungen werden von verschiedenen Teams eingespielt. Wiederholte Testfälle machen Abweichungen sichtbar."
+  },
+  {
+    "i": 107,
+    "t": "Werbebudget überwachen",
+    "q": "Reicht das Budget bis Monatsende?",
+    "lead": "Wir vergleichen den Verbrauch an vereinbarten Prüftagen mit dem Plan und melden Abweichungen.",
+    "scope": "2 Konten, werktäglicher Soll-Ist-Abgleich, 1 monatliche Plananpassung",
+    "result": "Budgetverlauf mit Warnschwelle und Zuständigkeit",
+    "inp": "Lesezugriffe, Monatslimits und Eskalationskontakt",
+    "exc": "Automatische Kürzung und Rund-um-die-Uhr-Bereitschaft",
+    "rows": [
+      [
+        "Tag 15 von 30",
+        "Plan 5.000 € · verbraucht 6.200 €"
+      ],
+      [
+        "Trend",
+        "Bei gleichem Tempo 12.400 € statt 10.000 €"
+      ],
+      [
+        "Meldung",
+        "Marketingleitung entscheidet, ob das Tageslimit angepasst wird."
+      ]
+    ],
+    "faq": [
+      "Verhindert der Service jede Überschreitung?",
+      "Verzögerte Daten und Ausgaben zwischen Prüfterminen bleiben möglich. Wir vereinbaren zusätzlich technische Grenzen."
+    ],
+    "focus": "Budgetüberwachung",
+    "role": "Marketingteams mit laufendem Bedarf",
+    "kind": "metric",
+    "cad": "monatlich",
+    "term": "Startgespräch nach Vereinbarung",
+    "intent": "Betreuung finden",
+    "url": "/shop/werbebudget-ueberwachen",
+    "price": "ab 500 €",
+    "alt": 50,
+    "when": "die monatlichen Limits erst festgelegt werden müssen",
+    "nxt": 109,
+    "context": "Mehrere Konten greifen auf einen gemeinsamen Rahmen zu oder der Verbrauch schwankt saisonal. Eine vereinbarte Warnschwelle gibt Ihrem Team Zeit zum Handeln.",
+    "chart": [
+      "Werbeausgaben in €",
+      "Plan",
+      5000,
+      "Ist",
+      6200
+    ]
+  },
+  {
+    "i": 108,
+    "t": "Marketing-Support im Kontingent",
+    "q": "Wie viel Unterstützung passt in einen Monat?",
+    "lead": "Wir reservieren ein Zeitbudget und dokumentieren den Verbrauch je Aufgabe.",
+    "scope": "5 Stunden pro Monat einschließlich Abstimmung und Dokumentation",
+    "result": "Stundenübersicht mit Restbudget",
+    "inp": "Priorisierte Aufgaben, vereinbarte Rollen und Freigabegrenze",
+    "exc": "Mehrarbeit ohne neue Abstimmung",
+    "rows": [
+      [
+        "Montag",
+        "Suchbegriffe prüfen · 2 Stunden"
+      ],
+      [
+        "Mittwoch",
+        "Briefing überarbeiten · 1,5 Stunden"
+      ],
+      [
+        "Freitag",
+        "Abstimmung und Dokumentation · 0,5 Stunden · 1 Stunde offen"
+      ]
+    ],
+    "faq": [
+      "Verfallen ungenutzte Stunden?",
+      "Die Übertragbarkeit vereinbaren wir ausdrücklich vor dem Start und weisen den Saldo zum Monatsende aus."
+    ],
+    "focus": "Stundenkontingent",
+    "role": "Marketingteams mit laufendem Bedarf",
+    "kind": "steps",
+    "cad": "monatlich",
+    "term": "Startgespräch nach Vereinbarung",
+    "intent": "Betreuung finden",
+    "url": "/shop/marketing-support-kontingent",
+    "price": "625 €",
+    "alt": 60,
+    "when": "eine einzelne Beratungsfrage ausreicht",
+    "nxt": 109,
+    "context": "Kleine Aufgaben bleiben liegen oder intern fehlt regelmäßig Kapazität für kurze Änderungen. Der laufende Stundensaldo zeigt, was noch in den Monat passt."
+  },
+  {
+    "i": 109,
+    "t": "Laufende Betreuung eines Werbekanals",
+    "q": "Wer kümmert sich nach dem Start um die Kampagne?",
+    "lead": "Wir steuern einen bestehenden Kanal im vereinbarten Rahmen und begründen die nächsten Eingriffe.",
+    "scope": "1 Kanal, 3 laufende Kampagnen, wöchentliche Prüfung, 1 Monatsgespräch",
+    "result": "Laufende Optimierung mit Änderungsjournal",
+    "inp": "Bearbeitungsrolle, schriftlicher Budgetrahmen und Zielwerte",
+    "exc": "Neuer Kanal, Werbeausgaben und Videoproduktion",
+    "rows": [
+      [
+        "Woche 1",
+        "Suchanfragen und Zielqualität einordnen"
+      ],
+      [
+        "Woche 2–3",
+        "Freigegebene Ausschlüsse ergänzen und Budgetanteile kontrollieren"
+      ],
+      [
+        "Monatsende",
+        "Änderungen und Kosten je Angebot im Gespräch auswerten"
+      ]
+    ],
+    "faq": [
+      "Welche Entscheidungen bleiben bei uns?",
+      "Höhere Gesamtbudgets, neue Kanäle und neue Leistungszusagen bleiben freigabepflichtig."
+    ],
+    "focus": "Kanalbetreuung",
+    "role": "Marketingteams mit laufendem Bedarf",
+    "kind": "steps",
+    "cad": "monatlich",
+    "term": "Startgespräch nach Vereinbarung",
+    "intent": "Betreuung finden",
+    "url": "/shop/einen-werbekanal-betreuen-lassen",
+    "price": "ab 1.250 €",
+    "alt": 100,
+    "when": "Ihr internes Team die Kampagnen selbst steuert",
+    "nxt": 102,
+    "context": "Ein Kanal läuft bereits, doch niemand steuert die laufenden Änderungen. Auch bei befristeten personellen Engpässen hilft ein klarer Verantwortungsrahmen."
+  },
+  {
+    "i": 110,
+    "t": "KI-Workflows betreuen",
+    "q": "Wer reagiert, wenn nach einem Update ein Arbeitsschritt ausfällt?",
+    "lead": "Wir prüfen den vereinbarten Ablauf und grenzen Wartung von Erweiterungen ab.",
+    "scope": "1 Workflow, 1 Monatsprüfung, bis zu 2 Stunden Fehlerbehebung je Monat",
+    "result": "Wartungsjournal mit Testlauf und Änderungsvorschlag",
+    "inp": "Testumgebung, Betriebsprotokolle und technische Ansprechperson",
+    "exc": "Neue Systemanbindungen und ständige Rufbereitschaft",
+    "rows": [
+      [
+        "Fehler",
+        "Quellsystem benennt ein Pflichtfeld um."
+      ],
+      [
+        "Wartung",
+        "Zuordnung anpassen und drei Musterfälle erneut prüfen."
+      ],
+      [
+        "Erweiterung",
+        "Zweite Sprache und zusätzliches CRM separat kalkulieren."
+      ]
+    ],
+    "faq": [
+      "Wie werden Änderungen abgesichert?",
+      "Wir dokumentieren den letzten funktionierenden Stand und prüfen den Rückweg vor der Freigabe."
+    ],
+    "focus": "Workflow-Wartung",
+    "role": "Marketingteams mit laufendem Bedarf",
+    "kind": "steps",
+    "cad": "monatlich",
+    "term": "Startgespräch nach Vereinbarung",
+    "intent": "Betreuung finden",
+    "url": "/shop/ki-workflows-betreuen",
+    "price": "ab 625 €",
+    "alt": 94,
+    "when": "ein neuer Ablauf erst aufgebaut werden soll",
+    "nxt": 97,
+    "context": "Ihr Prozess hängt von wechselnden Schnittstellen ab oder nach Modelländerungen passen die Ergebnisse nicht mehr. Wir prüfen bekannte Fälle vor der nächsten Freigabe."
+  }
+]

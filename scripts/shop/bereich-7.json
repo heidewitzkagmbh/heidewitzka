@@ -1,0 +1,562 @@
+[
+  {
+    "i": 86,
+    "t": "KI-Potenziale im Marketing",
+    "q": "Welche Aufgabe lohnt sich als erster KI-Versuch?",
+    "lead": "Wir vergleichen konkrete Anwendungsfälle Ihres Teams nach Nutzen, Datenlage und Fehlerrisiko.",
+    "scope": "1 Abteilung, 5 Aufgaben, 1 Auswahlgespräch",
+    "result": "Priorisierte Einsatzkarte mit Pilotvorschlag",
+    "inp": "Aufgabenliste, Zeitaufwände und interne Datenregeln",
+    "exc": "Technische Implementierung",
+    "rows": [
+      [
+        "Textvarianten",
+        "Häufig, klare Freigabe, kurze Rückmeldung"
+      ],
+      [
+        "Budgetentscheidungen",
+        "Hoher Fehlerschaden, geringe Prüfbarkeit"
+      ],
+      [
+        "Pilot",
+        "Entwürfe für Produkttexte mit redaktioneller Abnahme"
+      ]
+    ],
+    "faq": [
+      "Wie rechnen Sie die Zeitersparnis?",
+      "Wir ziehen Prüf- und Korrekturzeit ab und unterscheiden Schätzungen von gemessenen Pilotwerten."
+    ],
+    "focus": "KI-Potenzialanalyse",
+    "role": "Marketingleitung und Operations",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/ki-potenziale-im-marketing",
+    "price": "ab 750 €",
+    "alt": 97,
+    "when": "nur ein einzelner Prozess geprüft werden soll",
+    "nxt": 87,
+    "context": "Mehrere Teams wünschen sich KI-Unterstützung oder ein erstes Pilotbudget braucht eine Begründung. Wir wählen eine Aufgabe, deren Ergebnis überprüfbar ist."
+  },
+  {
+    "i": 87,
+    "t": "KI-Workshop für Marketingentscheider",
+    "q": "Worauf kann sich Ihr Führungsteam nach einem Vormittag einigen?",
+    "lead": "Wir erarbeiten einen prüfbaren Pilotauftrag mit klarer Zuständigkeit.",
+    "scope": "3 Stunden, bis zu 8 Personen, 1 Vorbereitungsgespräch",
+    "result": "Workshop und ausgefülltes Entscheidungsblatt",
+    "inp": "Teilnehmerrollen, zwei Praxisfälle und Richtlinien",
+    "exc": "Einführung neuer Software",
+    "rows": [
+      [
+        "09 Uhr",
+        "Aufgaben und Risiken aus zwei Teams vergleichen"
+      ],
+      [
+        "10 Uhr",
+        "Beispielprozess mit fiktiven Daten durchspielen"
+      ],
+      [
+        "11 Uhr",
+        "Pilot für vier Wochen beschließen, Korrekturzeit als Messgröße festlegen"
+      ]
+    ],
+    "faq": [
+      "Ist Technikwissen erforderlich?",
+      "Wir arbeiten an der Entscheidung über Einsatz, Kosten und Verantwortung. Fachliche Praxis reicht aus."
+    ],
+    "focus": "KI-Workshop",
+    "role": "Geschäftsführung und Marketingleitung",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "Halbtägig nach Terminabstimmung",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/ki-workshop-fuer-marketingentscheider",
+    "price": "ab 1.000 €",
+    "alt": 86,
+    "when": "zuerst eine Auswahl geeigneter Fälle nötig ist",
+    "nxt": 88,
+    "context": "Es gibt viele Ideen, aber keine gemeinsame Entscheidung über Grenzen oder Zuständigkeiten. Der Workshop führt von konkreten Fällen zu einem verantworteten Test."
+  },
+  {
+    "i": 88,
+    "t": "Individuellen KI-Workflow entwickeln",
+    "q": "Welche wiederkehrende Aufgabe kann Ihr Team kontrolliert abgeben?",
+    "lead": "Wir bauen einen abgegrenzten Ablauf mit Prüfschritt und nachvollziehbarem Ergebnis.",
+    "scope": "1 Prozess, 2 vorhandene Systeme, 1 Freigabestufe",
+    "result": "Testfähiger Ablauf und Betriebsanleitung",
+    "inp": "Musterfälle, technische Rollen und erlaubte Datenfelder",
+    "exc": "Produktivbetrieb und zusätzliche Schnittstellen",
+    "rows": [
+      [
+        "Eingang",
+        "Freigegebene Produktdaten aus der Artikelliste"
+      ],
+      [
+        "Entwurf",
+        "Text aus vorhandenen Eigenschaften, fehlende Maße markieren"
+      ],
+      [
+        "Freigabe",
+        "Redaktion prüft den Entwurf vor der Übernahme"
+      ]
+    ],
+    "faq": [
+      "Was passiert bei fehlenden Angaben?",
+      "Der Ablauf legt eine Rückfrage vor. Kritische Lücken führen zum Stopp."
+    ],
+    "focus": "KI-Workflow",
+    "role": "Marketingleitung und Operations",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "8–12 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/individuellen-ki-workflow-entwickeln",
+    "price": "ab 1.500 €",
+    "alt": 94,
+    "when": "es nur um einen regelbasierten Datentransfer geht",
+    "nxt": 110,
+    "context": "Eine wiederkehrende Aufgabe braucht redaktionelles Urteil oder ein Vorversuch soll in den Arbeitsalltag wechseln. Wir legen fest, an welcher Stelle ein Mensch entscheidet."
+  },
+  {
+    "i": 89,
+    "t": "Wettbewerbsbeobachtung automatisieren",
+    "q": "Welche Angebotsänderung ist Ihre Aufmerksamkeit wert?",
+    "lead": "Wir richten einen Vergleich ausgewählter öffentlicher Quellen mit Fundstelle und Änderungsnachweis ein.",
+    "scope": "3 zulässige Quellen, 1 Prüfrhythmus, 1 Berichtsvorlage",
+    "result": "Eingerichteter Vergleich mit Testmeldung",
+    "inp": "Öffentliche Seiten, erlaubte Abrufwege und relevante Kriterien",
+    "exc": "Laufende redaktionelle Bewertung",
+    "rows": [
+      [
+        "Quelle",
+        "example.org/tarif · Stand 4. Juni"
+      ],
+      [
+        "Änderung",
+        "Versandfrei ab 80 € statt bisher 60 €"
+      ],
+      [
+        "Einordnung",
+        "Bestellwerte zwischen 60 und 80 € im eigenen Shop prüfen"
+      ]
+    ],
+    "faq": [
+      "Wie vermeiden Sie Meldungen über Layoutänderungen?",
+      "Wir beobachten ausgewählte Angebotsmerkmale und testen bekannte Störfälle."
+    ],
+    "focus": "Wettbewerbsmonitoring",
+    "role": "Marketingleitung und Operations",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/wettbewerbsbeobachtung-automatisieren",
+    "price": "ab 1.000 €",
+    "alt": 104,
+    "when": "Sie eine laufende Einschätzung statt eines eigenen Systems wünschen",
+    "nxt": 110,
+    "context": "Ihr Team prüft dieselben Angebotsseiten jede Woche oder übersieht zwischen vielen Änderungen die relevante. Der Test trennt neue Inhalte von rein optischen Anpassungen."
+  },
+  {
+    "i": 90,
+    "t": "Kampagnenauswertung automatisieren",
+    "q": "Welche Auffälligkeit sollten Sie heute prüfen?",
+    "lead": "Wir verbinden eine Kennzahl mit einer Datenkontrolle und einer begründeten Rückfrage.",
+    "scope": "1 Werbequelle, 3 Prüfregeln, 1 Testbericht",
+    "result": "Prüfroutine mit kommentierten Abweichungen",
+    "inp": "Berichtszugriff, Mindestvolumen und Vergleichszeitraum",
+    "exc": "Automatische Änderung von Budgets",
+    "rows": [
+      [
+        "Signal",
+        "Anfragen fallen von 24 auf 8 pro Woche."
+      ],
+      [
+        "Datencheck",
+        "CRM meldet 22 Eingänge, Formular wurde ersetzt."
+      ],
+      [
+        "Empfehlung",
+        "Messung prüfen, Gebote vorerst unverändert lassen."
+      ]
+    ],
+    "faq": [
+      "Wie gehen Sie mit Feiertagen um?",
+      "Wir stimmen passende Vergleichstage ab und kennzeichnen Sonderaktionen separat."
+    ],
+    "focus": "Kampagnenauswertung",
+    "role": "Marketingleitung und Operations",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/kampagnenauswertung-automatisieren",
+    "price": "ab 1.125 €",
+    "alt": 100,
+    "when": "Sie monatlich eine persönliche Einschätzung wünschen",
+    "nxt": 110,
+    "context": "Ihr Team betreut mehrere Kampagnen oder reagiert häufig auf unvollständige Tageswerte. Die Routine stellt zuerst die Qualität der Ausgangsdaten auf die Probe."
+  },
+  {
+    "i": 91,
+    "t": "Anzeigenproduktion automatisieren",
+    "q": "Wie werden aus einem Produktkatalog prüfbare Anzeigenentwürfe?",
+    "lead": "Wir verbinden Datenfelder, Textvorgaben und Freigabe in einer wiederholbaren Produktion.",
+    "scope": "1 Datenquelle, 1 Vorlage, 20 Testartikel",
+    "result": "Erzeugungsablauf mit Qualitätsprotokoll",
+    "inp": "Produktdaten, Markensprache und Ausschlussregeln",
+    "exc": "Automatische Veröffentlichung",
+    "rows": [
+      [
+        "Eingabe",
+        "Artikel W8 · 80 cm · Farbe Eiche"
+      ],
+      [
+        "Entwurf",
+        "„Wandregal aus Eiche, 80 cm“"
+      ],
+      [
+        "Kontrolle",
+        "Material nicht belegt. Nur die bestätigte Farbangabe „Farbe Eiche“ verwenden."
+      ]
+    ],
+    "faq": [
+      "Wie verhindern Sie falsche Preisangaben?",
+      "Preise stammen aus dem freigegebenen Feld. Bei fehlender Aktualität halten wir die Ausgabe zurück."
+    ],
+    "focus": "Anzeigenproduktion",
+    "role": "Marketingleitung und Operations",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/anzeigenproduktion-automatisieren",
+    "price": "ab 1.250 €",
+    "alt": 96,
+    "when": "Sie fertige Werbemittel für eine einzelne Aktion benötigen",
+    "nxt": 110,
+    "context": "Viele ähnliche Produkte benötigen Anzeigenfassungen oder Preisänderungen verursachen manuelle Nacharbeit. Die Prüfliste macht fehlerhafte Felder vor der Freigabe sichtbar."
+  },
+  {
+    "i": 92,
+    "t": "Reporting-Prozesse automatisieren",
+    "q": "Was verhindert, dass aus einer fehlenden Datei ein falscher Bericht wird?",
+    "lead": "Wir bauen einen dokumentierten Datenfluss mit kontrolliertem Wiederanlauf.",
+    "scope": "2 Quellen, 1 Datenmodell, 3 Fehlerfälle",
+    "result": "Datenfluss mit Prüfprotokoll und Übergabe",
+    "inp": "Datenbeispiele, Zugriffsrollen und Zielstruktur",
+    "exc": "Betreuung nach der Übergabe",
+    "rows": [
+      [
+        "Einlesen",
+        "Kosten in EUR und Umsatzexport übernehmen"
+      ],
+      [
+        "Abbruch",
+        "Spalte „Währung“ fehlt im zweiten Export."
+      ],
+      [
+        "Wiederanlauf",
+        "Korrigierten Import einmalig verarbeiten und Summe prüfen."
+      ]
+    ],
+    "faq": [
+      "Bleiben alte Berichte verfügbar?",
+      "Wir definieren vorab Ablage und Versionierung. Ein neuer Lauf erhält eine eigene Prüfkennung."
+    ],
+    "focus": "Reporting-Prozess",
+    "role": "Marketingleitung und Operations",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "8–12 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/reporting-prozesse-automatisieren",
+    "price": "ab 1.500 €",
+    "alt": 46,
+    "when": "Sie nur einen vorhandenen Monatsbericht erzeugen möchten",
+    "nxt": 110,
+    "context": "Ein Quellsystem ändert regelmäßig sein Exportformat oder zwei Teams verwenden unterschiedliche Summen. Der Datenfluss muss im Fehlerfall nachvollziehbar stoppen."
+  },
+  {
+    "i": 93,
+    "t": "Marketing-Assistent entwickeln",
+    "q": "Wie findet Ihr Team eine belegbare Antwort im eigenen Material?",
+    "lead": "Wir erstellen einen Assistenten für einen konkreten Aufgabenbereich mit Quellenhinweisen.",
+    "scope": "1 Rolle, bis zu 10 Dokumente, 10 Testfragen",
+    "result": "Konfigurierter Assistent mit Abnahmetests",
+    "inp": "Freigegebene Dokumente, Rollen und Testumgebung",
+    "exc": "Unternehmensweite Einführung und laufende Datenpflege",
+    "rows": [
+      [
+        "Frage",
+        "„Dürfen wir bundesweite Lieferung versprechen?“"
+      ],
+      [
+        "Quelle",
+        "Versandhandbuch, Abschnitt 3 · Inseln auf Anfrage"
+      ],
+      [
+        "Antwort",
+        "„Lieferung aufs Festland. Inselzuschlag bitte anfragen.“"
+      ]
+    ],
+    "faq": [
+      "Was geschieht bei widersprüchlichen Quellen?",
+      "Der Test verlangt einen Hinweis auf den Konflikt und eine Rückfrage an die zuständige Person."
+    ],
+    "focus": "KI-Assistent",
+    "role": "Marketingleitung und Operations",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "8–12 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/marketing-assistent-entwickeln",
+    "price": "ab 1.500 €",
+    "alt": 95,
+    "when": "der Schwerpunkt allein auf Quellenrecherche liegt",
+    "nxt": 110,
+    "context": "Neue Mitarbeiter suchen lange nach Freigaben oder ein Vertriebsteam braucht verlässliche Antworten aus mehreren Dokumenten. Testfragen prüfen auch die Grenzen des Wissens."
+  },
+  {
+    "i": 94,
+    "t": "n8n-Workflow einrichten",
+    "q": "Wie landet eine freigegebene Aufgabe zuverlässig im richtigen System?",
+    "lead": "Wir verbinden zwei vorhandene Dienste und testen auch Fehlerfälle.",
+    "scope": "1 Auslöser, 2 Systeme, 1 Fehlerpfad",
+    "result": "Dokumentierter n8n-Ablauf mit Testdaten",
+    "inp": "n8n-Arbeitsbereich und eingerichtete Verbindungen",
+    "exc": "Hosting und Entwicklung eigener Schnittstellen",
+    "rows": [
+      [
+        "Auslöser",
+        "Briefing erhält den Status „geprüft“."
+      ],
+      [
+        "Verarbeitung",
+        "Projektaufgabe mit eindeutiger Vorgangsnummer anlegen."
+      ],
+      [
+        "Fehler",
+        "Bei Zeitüberschreitung erst vorhandene Nummer prüfen, dann wiederholen."
+      ]
+    ],
+    "faq": [
+      "Wer besitzt die Verbindungen?",
+      "Die Zugänge bleiben in Ihrer Umgebung. Ihr Administrator weist die benötigten Rollen zu."
+    ],
+    "focus": "n8n-Einrichtung",
+    "role": "Marketingleitung und Operations",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/n8n-workflow-einrichten",
+    "price": "ab 875 €",
+    "alt": 88,
+    "when": "inhaltliche Entscheidungen durch KI vorbereitet werden sollen",
+    "nxt": 110,
+    "context": "Ihr Team kopiert dieselbe Aufgabe zwischen zwei Systemen oder Wiederholungsversuche erzeugen doppelte Einträge. Wir testen den normalen und den unterbrochenen Ablauf."
+  },
+  {
+    "i": 95,
+    "t": "KI-Recherche einrichten",
+    "q": "Wie kommt eine belegte Aussage ins Briefing?",
+    "lead": "Wir entwickeln einen Rechercheweg, bei dem jede relevante Angabe auf eine prüfbare Quelle zurückführt.",
+    "scope": "1 Recherchefrage, 5 Quellen, 1 Musterdurchlauf",
+    "result": "Recherchevorlage und belegtes Musterbriefing",
+    "inp": "Themenrahmen, erlaubte Quellen und Prüfkriterien",
+    "exc": "Fortlaufende Nachrichtenredaktion",
+    "rows": [
+      [
+        "Frage",
+        "„Gilt der neue Tarif bereits für Bestandskunden?“"
+      ],
+      [
+        "Prüfung",
+        "Ankündigung und aktuelle Preisliste nennen verschiedene Termine."
+      ],
+      [
+        "Ergebnis",
+        "Nur Termin für Neukunden übernehmen, Bestand offenlassen."
+      ]
+    ],
+    "faq": [
+      "Wie behandeln Sie veraltete Quellen?",
+      "Wir halten Veröffentlichungsdatum und Abrufstand fest und priorisieren die aktuelle Primärquelle."
+    ],
+    "focus": "Rechercheprozess",
+    "role": "Marketingleitung und Operations",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/ki-recherche-einrichten",
+    "price": "ab 750 €",
+    "alt": 93,
+    "when": "das Wissen dauerhaft für Ihr Team abrufbar sein soll",
+    "nxt": 88,
+    "context": "Sie erstellen wiederkehrende Marktbriefings oder müssen Aussagen aus mehreren Veröffentlichungen abgleichen. Der Quellenweg bleibt für die Redaktion nachvollziehbar."
+  },
+  {
+    "i": 96,
+    "t": "Werbemittel mit KI produzieren",
+    "q": "Wie entwickelt Ihr Team aus einer Leitidee mehrere brauchbare Werbemittel?",
+    "lead": "Wir führen Text und Bild zusammen und kuratieren die Auswahl.",
+    "scope": "1 Leitidee, 3 Richtungen, 2 finale Kombinationen, 1 Feedbackrunde",
+    "result": "Auswahlbogen und zwei Text-Bild-Paare",
+    "inp": "Markenleitfaden, Produktmaterial und Rechteumfang",
+    "exc": "Aufbau einer dauerhaften Produktionssoftware",
+    "rows": [
+      [
+        "Idee",
+        "„Mehr Platz am Frühstückstisch“"
+      ],
+      [
+        "Variante A",
+        "Detail der klappbaren Kante · Nutzen schwer erkennbar"
+      ],
+      [
+        "Variante B",
+        "Gedeckter Tisch nach dem Ausklappen · Produktmaß prüfen"
+      ]
+    ],
+    "faq": [
+      "Können wir die Auswahl mitbestimmen?",
+      "Sie sehen die Richtungen vor der Ausarbeitung und geben die bevorzugte Bildidee frei."
+    ],
+    "focus": "Werbemittelproduktion",
+    "role": "Marketingleitung und Operations",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "5–8 Arbeitstage",
+    "intent": "Werbemittel entwickeln",
+    "url": "/shop/werbemittel-mit-ki-produzieren",
+    "price": "ab 1.000 €",
+    "alt": 91,
+    "when": "Sie viele Produkte nach identischen Regeln verarbeiten wollen",
+    "nxt": 105,
+    "context": "Eine Kampagne braucht mehrere kreative Richtungen, aber nur wenige finale Motive. Redaktionelle Auswahl und Markenprüfung stehen vor der Produktion weiterer Varianten."
+  },
+  {
+    "i": 97,
+    "t": "Marketingprozess auf Automatisierung prüfen",
+    "q": "An welcher Übergabe verliert Ihr Team Zeit?",
+    "lead": "Wir zerlegen einen wiederkehrenden Ablauf in einzelne Schritte und berechnen den möglichen Nettoeffekt.",
+    "scope": "1 Prozess, bis zu 8 Schritte, 1 Fachgespräch",
+    "result": "Prozesskarte mit Aufwandsschätzung",
+    "inp": "Ablaufbeschreibung, Häufigkeit und typische Fehler",
+    "exc": "Bau der Automatisierung",
+    "rows": [
+      [
+        "Heute",
+        "12 Berichte × 25 Minuten Übertragung → 300 Minuten"
+      ],
+      [
+        "Modell",
+        "12 × 8 Minuten Kontrolle + 24 Minuten Pflege → 120 Minuten"
+      ],
+      [
+        "Potenzial",
+        "3 Stunden im Monat vor einmaligem Einrichtungsaufwand"
+      ]
+    ],
+    "faq": [
+      "Muss KI Teil der Lösung sein?",
+      "Wir prüfen zuerst feste Regeln. Für eine eindeutige Feldübertragung genügt häufig eine klassische Schnittstelle."
+    ],
+    "focus": "Prozessprüfung",
+    "role": "Marketingleitung und Operations",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/marketingprozess-auf-automatisierung-pruefen",
+    "price": "ab 500 €",
+    "alt": 86,
+    "when": "mehrere Abteilungen verglichen werden sollen",
+    "nxt": 94,
+    "context": "Die monatliche Routinetätigkeit ist bekannt, der Automatisierungsaufwand aber unklar. Wir rechnen nach, wie viel Handarbeit nach Kontrolle und Wartung übrig bleibt."
+  },
+  {
+    "i": 98,
+    "t": "ChatGPT Ads Potenzialanalyse",
+    "q": "Ist ein Test für Ihr Angebot heute sinnvoll?",
+    "lead": "Wir prüfen, ob der Zielmarkt, der Zugang zum Werbekonto und die Messbarkeit für einen Pilotversuch ausreichen.",
+    "scope": "1 Markt, 1 Angebot, 3 Gesprächssituationen",
+    "result": "Testempfehlung mit Start- und Stoppkriterien",
+    "inp": "Zielmarkt, Angebotsseite, Testbudget und Kontostatus",
+    "exc": "Vermittlung eines garantierten Zugangs und Kampagnenstart",
+    "rows": [
+      [
+        "Markt",
+        "Deutschland · Zugang des konkreten Werbekontos offen"
+      ],
+      [
+        "Angebot",
+        "Planungssoftware für kleine Architekturbüros"
+      ],
+      [
+        "Votum",
+        "Pilot erst bei bestätigtem Zugang und messbarer Demo-Anfrage"
+      ]
+    ],
+    "faq": [
+      "Was erhalten wir ohne Freischaltung?",
+      "Sie bekommen die Eignungsbewertung und eine Liste der Voraussetzungen für einen späteren Test."
+    ],
+    "focus": "Eignungsprüfung",
+    "role": "Marketingleitung und Operations",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/chatgpt-ads-potenzialanalyse",
+    "price": "500 €",
+    "alt": 17,
+    "when": "Sie zunächst das klassische Suchbudget berechnen möchten",
+    "nxt": 50,
+    "context": "Sie wollen einen neuen Werbekanal einordnen oder müssen intern ein Pilotbudget begründen. Zugang, Angebot und Messziel werden vor jeder Investition getrennt bewertet."
+  },
+  {
+    "i": 99,
+    "t": "Sichtbarkeit in KI-Antworten prüfen",
+    "q": "Bei welchen Kundenfragen taucht Ihre Marke tatsächlich auf?",
+    "lead": "Wir dokumentieren Antworten und Quellen in einer wiederholbaren Stichprobe.",
+    "scope": "10 Fragen, 2 verfügbare Systeme, 1 Sprachraum",
+    "result": "Fragenprotokoll mit Quellen und Prüftermin",
+    "inp": "Markenvarianten, Zielland und typische Kaufentscheidungen",
+    "exc": "Garantie auf Nennung oder dauerhafte Rangposition",
+    "rows": [
+      [
+        "Frage",
+        "„Welche Anbieter montieren in Bonn?“ · Test am 6. Juni"
+      ],
+      [
+        "System A",
+        "Marke erwähnt · veraltete Standortseite als Quelle"
+      ],
+      [
+        "System B",
+        "Keine Nennung · Liefergebiet auf eigener Seite präzisieren"
+      ]
+    ],
+    "faq": [
+      "Ist das ein Marktanteil?",
+      "Die Stichprobe gilt nur für die dokumentierten Fragen und Zeitpunkte. Antworten können bei Wiederholung abweichen."
+    ],
+    "focus": "Sichtbarkeitsanalyse",
+    "role": "Marketingleitung und Operations",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Prozesse vereinfachen",
+    "url": "/shop/sichtbarkeit-in-ki-antworten-pruefen",
+    "price": "ab 750 €",
+    "alt": 54,
+    "when": "Sie die Positionierung Ihrer Anbieter direkt vergleichen möchten",
+    "nxt": 95,
+    "context": "Sie möchten wissen, wie Ihre Marke bei einer Kaufrecherche erscheint oder welche veraltete Quelle noch zitiert wird. Die Dokumentation macht einen späteren Vergleich möglich."
+  }
+]

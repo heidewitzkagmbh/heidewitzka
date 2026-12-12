@@ -1,0 +1,456 @@
+[
+  {
+    "i": 62,
+    "t": "Landingpage Quick Check",
+    "q": "Erkennt ein Besucher sofort, weshalb er bleiben sollte?",
+    "lead": "Wir kommentieren den ersten Bildschirm und schlagen eine einzelne Änderung vor.",
+    "scope": "1 URL, Desktop und Mobil, 1 Einstiegsbereich",
+    "result": "Kommentierte Ansicht mit Testidee",
+    "inp": "Zielseite, typische Einstiegsanzeige und Wunschaktion",
+    "exc": "Analyse der gesamten Seite",
+    "rows": [
+      [
+        "Oben",
+        "„Neue Perspektiven“ nennt weder Produkt noch Zielgruppe."
+      ],
+      [
+        "Im Blick",
+        "Bild verdrängt die Preisinformation."
+      ],
+      [
+        "Erster Test",
+        "„Werkstatt planen ab 20 m²“ über das Motiv setzen."
+      ]
+    ],
+    "faq": [
+      "Benötigen Sie Analysedaten?",
+      "Für die sichtbare Einstiegshürde genügt die Seite. Ihre tatsächliche Wirkung muss ein Test klären."
+    ],
+    "focus": "Schnellcheck",
+    "role": "Digitalteams",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Anfragen verbessern",
+    "url": "/shop/landingpage-quick-check",
+    "price": "250 €",
+    "alt": 63,
+    "when": "Sie die gesamte Seite bis zur Anfrage beurteilen lassen möchten",
+    "nxt": 67,
+    "context": "Vor einer Schaltung bleibt Zeit für genau eine Verbesserung. Auch beim Vergleich zweier Einstiege ist ein kurzer Blick auf den ersten Bildschirm sinnvoll."
+  },
+  {
+    "i": 63,
+    "t": "Landingpage-Audit",
+    "q": "Wo gerät der Weg zur Anfrage ins Stocken?",
+    "lead": "Wir prüfen das Zusammenspiel von Versprechen, Nachweisen, Formular und Bestätigung.",
+    "scope": "1 Seite, 2 Geräteklassen, 1 Kontaktweg",
+    "result": "Kommentierter Seitenbericht mit Prioritäten",
+    "inp": "URL, Besucherquelle und freigegebener Testweg",
+    "exc": "Programmierung und Live-Experimente",
+    "rows": [
+      [
+        "Hoch",
+        "Button verspricht Preis, führt aber in ein Kontaktformular."
+      ],
+      [
+        "Mittel",
+        "Liefergebiet erst unter den FAQ sichtbar"
+      ],
+      [
+        "Nächster Test",
+        "Erwartung vor dem Klick klären, vollständige Anfragen messen."
+      ]
+    ],
+    "faq": [
+      "Prüfen Sie geschützte Bereiche?",
+      "Mit einem freigegebenen Testzugang können wir den vereinbarten Ablauf einbeziehen."
+    ],
+    "focus": "Landingpage-Audit",
+    "role": "Digitalteams",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Anfragen verbessern",
+    "url": "/shop/landingpage-audit",
+    "price": "ab 750 €",
+    "alt": 64,
+    "when": "zuerst der größte messbare Abbruchpunkt bestimmt werden soll",
+    "nxt": 66,
+    "context": "Die Seite erhält passenden Traffic und trotzdem zu wenige Anfragen. Vor einer Neugestaltung hilft die Prioritätenliste, einzelne Probleme vom gesamten Seitenaufbau zu trennen."
+  },
+  {
+    "i": 64,
+    "t": "Conversion-Analyse",
+    "q": "An welcher Stelle verlieren Sie die meisten Interessenten?",
+    "lead": "Wir quantifizieren den Rückgang pro Schritt und trennen Befund und Vermutung.",
+    "scope": "1 Trichter, bis zu 5 Schritte, 2 Segmente",
+    "result": "Trichterbericht mit prüfbaren Hypothesen",
+    "inp": "Ereignisdaten und Definition der Schrittfolge",
+    "exc": "Korrektur der Datenerfassung",
+    "rows": [
+      [
+        "Einstieg",
+        "1.000 Besuche → 300 Formularstarts"
+      ],
+      [
+        "Abschluss",
+        "300 Starts → 60 Bestätigungen · 80 % Verlust"
+      ],
+      [
+        "Hypothese",
+        "Pflichtfelder auf Mobilgeräten überprüfen, Messfehler ausschließen."
+      ]
+    ],
+    "faq": [
+      "Ist ein Abbruch immer ein Problem?",
+      "Manche Nutzer recherchieren nur. Wir vergleichen Besuchsabsicht und wiederholte Einstiege."
+    ],
+    "focus": "Trichteranalyse",
+    "role": "Digitalteams",
+    "kind": "metric",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Anfragen verbessern",
+    "url": "/shop/conversion-analyse",
+    "price": "ab 625 €",
+    "alt": 32,
+    "when": "die entscheidenden Ereignisse noch fehlen",
+    "nxt": 68,
+    "context": "Viele Besucher beginnen einen Prozess und brechen ihn ab. Bei Unterschieden zwischen Zielgruppen oder Geräten zeigt die Schrittfolge, wo zuerst nachgemessen werden sollte.",
+    "chart": [
+      "Formulartrichter",
+      "Starts",
+      300,
+      "Abschlüsse",
+      60
+    ]
+  },
+  {
+    "i": 65,
+    "t": "Anzeige und Landingpage abgleichen",
+    "q": "Finden Besucher nach dem Klick das versprochene Angebot?",
+    "lead": "Wir verfolgen eine Botschaft von der Anzeige bis zur Handlung auf der Seite.",
+    "scope": "3 Anzeigen, 1 Zielseite, 1 Angebotsweg",
+    "result": "Gegenüberstellung mit Ersatzformulierungen",
+    "inp": "Anzeigenvorschauen und finale URL",
+    "exc": "Neugestaltung der kompletten Seite",
+    "rows": [
+      [
+        "Anzeige",
+        "„Preisliste für Händler herunterladen“"
+      ],
+      [
+        "Seitenkopf",
+        "„Willkommen bei unserem Vertrieb“"
+      ],
+      [
+        "Bessere Verbindung",
+        "„Händlerpreisliste anfordern“ in Anzeige und auf der Seite, jeweils mit Versandhinweis."
+      ]
+    ],
+    "faq": [
+      "Wo sollte sich der Text ändern?",
+      "Wir beginnen dort, wo die Erwartung zuerst abweicht. Das kann bereits die Anzeige sein."
+    ],
+    "focus": "Anzeigenabgleich",
+    "role": "Digitalteams",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Anfragen verbessern",
+    "url": "/shop/anzeige-und-landingpage-abgleichen",
+    "price": "375 €",
+    "alt": 11,
+    "when": "bereits das Anzeigenversprechen unklar ist",
+    "nxt": 67,
+    "context": "Klicks sind günstig, die Besucher verschwinden aber sofort. Das passiert auch, wenn mehrere Angebote auf dieselbe allgemeine Startseite führen."
+  },
+  {
+    "i": 66,
+    "t": "Landingpage konzipieren",
+    "q": "Wie viel Erklärung braucht Ihr Angebot vor der Anfrage?",
+    "lead": "Wir ordnen Aussagen, Belege und Kontaktpunkte zu einem kommentierten Seitenentwurf.",
+    "scope": "1 Angebot, bis 7 Abschnitte, 1 Korrekturschleife",
+    "result": "Wireframe für Desktop und Mobil",
+    "inp": "Angebot, Zielgruppe, Vertrauensbelege und Markenrahmen",
+    "exc": "Programmierung und fertige Bildproduktion",
+    "rows": [
+      [
+        "01 · Einstieg",
+        "„Probelauf für Ihre Fertigungslinie“ und Voraussetzungen"
+      ],
+      [
+        "02 · Beleg",
+        "Musterprotokoll mit drei Prüfwerten"
+      ],
+      [
+        "03 · Anfrage",
+        "Material und Menge auswählen, Rückruf anbieten"
+      ]
+    ],
+    "faq": [
+      "Kann unsere Agentur damit weiterarbeiten?",
+      "Der Entwurf enthält Aufgabe, Inhalt und gewünschte Funktion jedes Abschnitts."
+    ],
+    "focus": "Seitenkonzept",
+    "role": "Digitalteams",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Anfragen verbessern",
+    "url": "/shop/landingpage-konzipieren",
+    "price": "ab 750 €",
+    "alt": 69,
+    "when": "der Aufbau schon feststeht und umgesetzt werden soll",
+    "nxt": 67,
+    "context": "Ein neues Angebot braucht eine klare Argumentation oder eine bestehende Seite soll wesentlich kürzer werden. Der Entwurf dient als gemeinsames Briefing für Text und Entwicklung."
+  },
+  {
+    "i": 67,
+    "t": "Verkaufstexte überarbeiten",
+    "q": "Welche Frage bleibt beim Lesen unbeantwortet?",
+    "lead": "Wir ersetzen allgemeine Versprechen durch konkrete, belegbare Antworten.",
+    "scope": "1 Seite bis 800 Wörter, 1 Abstimmung",
+    "result": "Textfassung mit markierten Änderungen",
+    "inp": "Originaltext, Nutzenbelege und Sprachvorgaben",
+    "exc": "Recherche unbelegter Leistungsdaten",
+    "rows": [
+      [
+        "Vorher",
+        "„Individuelle Lösungen für Ihren Erfolg“"
+      ],
+      [
+        "Kundenfrage",
+        "Wer installiert das Gerät in der Filiale?"
+      ],
+      [
+        "Nachher",
+        "„Unser Montageteam richtet das Gerät vor Ladenöffnung ein.“"
+      ]
+    ],
+    "faq": [
+      "Ändern Sie auch die Überschriften?",
+      "Ja, wenn sie den folgenden Abschnitt nicht verständlich ankündigen. Neue Zusagen legen wir zur Prüfung vor."
+    ],
+    "focus": "Textüberarbeitung",
+    "role": "Digitalteams",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Anfragen verbessern",
+    "url": "/shop/verkaufstexte-ueberarbeiten",
+    "price": "ab 500 €",
+    "alt": 65,
+    "when": "sich Nutzer vom ersten Klick an etwas anderes versprechen",
+    "nxt": 68,
+    "context": "Vertrieb und Website beschreiben denselben Nutzen unterschiedlich oder ein zentrales Kaufargument steht zu weit unten. Die neue Fassung beantwortet konkrete Kundenfragen."
+  },
+  {
+    "i": 68,
+    "t": "A/B-Test-Varianten entwickeln",
+    "q": "Welche der beiden Einstiegsbotschaften führt zu besseren Anfragen?",
+    "lead": "Wir entwerfen ein vergleichbares Variantenpaar mit einer klaren Messregel.",
+    "scope": "1 Seitenelement, 2 Fassungen, 1 Testplan",
+    "result": "Variantenblatt mit Auswertungsregel",
+    "inp": "Ausgangsseite, Besuchszahlen und bisherige Abschlussquote",
+    "exc": "Einbau und Betrieb einer Testsoftware",
+    "rows": [
+      [
+        "A",
+        "„Beratung für Ihre neue Küche“"
+      ],
+      [
+        "B",
+        "„In 30 Minuten zum ersten Küchenplan“"
+      ],
+      [
+        "Messregel",
+        "Gebuchte Termine je Besuch bei identischem Bild und Formular vergleichen."
+      ]
+    ],
+    "faq": [
+      "Was tun bei geringem Traffic?",
+      "Wir weisen auf lange Laufzeiten hin und schlagen bei Bedarf einen qualitativen Verständnistest vor."
+    ],
+    "focus": "Testvarianten",
+    "role": "Digitalteams",
+    "kind": "ad",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Anfragen verbessern",
+    "url": "/shop/a-b-test-varianten-entwickeln",
+    "price": "ab 625 €",
+    "alt": 64,
+    "when": "noch keine belastbare Ausgangsmessung vorliegt",
+    "nxt": 69,
+    "context": "Ihr Team hat zwei plausible Erklärungen für eine schwache Seite oder möchte vor dem Umbau ein einzelnes Versprechen testen. Wir halten die Vergleichsbedingungen fest."
+  },
+  {
+    "i": 69,
+    "t": "Kampagnenlandingpage erstellen",
+    "q": "Braucht Ihre Kampagne eine eigene Zielseite?",
+    "lead": "Wir gestalten und bauen eine responsive Seite mit einem klaren Weg zur Anfrage.",
+    "scope": "1 Seite, bis 6 Abschnitte, 1 Standardformular, 1 Korrekturrunde",
+    "result": "Testfähige Seite mit Abnahmeprotokoll",
+    "inp": "CMS-Rolle, Markenmaterial, Texte und Formularziel",
+    "exc": "Hosting, neue Schnittstellen und laufende Wartung",
+    "rows": [
+      [
+        "Desktop",
+        "Terminangebot neben dem Musterplan"
+      ],
+      [
+        "Mobil",
+        "Angebot, Beleg und Kontakt in dieser Reihenfolge"
+      ],
+      [
+        "Abnahme",
+        "Fehlermeldungen, Testempfang und Bestätigung kontrollieren"
+      ]
+    ],
+    "faq": [
+      "Wann wird die Seite veröffentlicht?",
+      "Die Freigabe erfolgt nach Prüfung der Vorschau. Den Veröffentlichungstermin vereinbaren wir separat."
+    ],
+    "focus": "Landingpage",
+    "role": "Digitalteams",
+    "kind": "steps",
+    "cad": "einmalig",
+    "term": "8–12 Arbeitstage",
+    "intent": "Anfragen verbessern",
+    "url": "/shop/kampagnenlandingpage-erstellen",
+    "price": "ab 2.000 €",
+    "alt": 66,
+    "when": "die inhaltliche Reihenfolge noch offen ist",
+    "nxt": 32,
+    "context": "Eine Kampagne startet zu einem festen Termin oder die vorhandene Website bietet keinen passenden Anfrageweg. Vor dem Start sehen Sie eine prüfbare Fassung mit Formular."
+  },
+  {
+    "i": 70,
+    "t": "Kontaktformular prüfen",
+    "q": "Welche Felder erschweren eine Anfrage?",
+    "lead": "Wir testen Eingabe, Fehlermeldung und Bestätigung und markieren vermeidbare Hürden.",
+    "scope": "1 Formular, bis 12 Felder, 2 Geräteklassen",
+    "result": "Feldkommentar mit Prioritäten",
+    "inp": "Testformular und benötigte Vertriebsangaben",
+    "exc": "Änderungen an CRM und Website",
+    "rows": [
+      [
+        "Telefon",
+        "Pflichtfeld trotz gewünschtem E-Mail-Kontakt"
+      ],
+      [
+        "Fehler",
+        "Ungültige Eingabe löscht die Nachricht."
+      ],
+      [
+        "Vorschlag",
+        "Text erhalten, Fehler direkt am Feld erklären."
+      ]
+    ],
+    "faq": [
+      "Wird ein echter Lead erzeugt?",
+      "Wir arbeiten mit abgestimmten Testwegen. Ohne Freigabe endet die Prüfung vor dem Versand."
+    ],
+    "focus": "Formularprüfung",
+    "role": "Digitalteams",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "2–3 Arbeitstage",
+    "intent": "Anfragen verbessern",
+    "url": "/shop/kontaktformular-pruefen",
+    "price": "375 €",
+    "alt": 72,
+    "when": "sich die Probleme nur auf kleinen Bildschirmen zeigen",
+    "nxt": 68,
+    "context": "Interessenten scheitern an Pflichtfeldern oder melden Probleme nach einer Fehleingabe. Wir testen, welche Angaben der Vertrieb wirklich im ersten Schritt benötigt."
+  },
+  {
+    "i": 71,
+    "t": "Kaufabbrüche analysieren",
+    "q": "Wo verliert der Shop kaufbereite Besucher?",
+    "lead": "Wir vergleichen Ausstiege nach Bestellschritt und Endgerät mit den technischen Messpunkten.",
+    "scope": "1 Shop, bis zu 5 Schritte, Desktop und Mobil",
+    "result": "Abbruchmatrix mit priorisierten Gegenproben",
+    "inp": "Shopstatistik, Ereignisdaten und Testwarenkorb",
+    "exc": "Durchführung echter Bestellungen",
+    "rows": [
+      [
+        "Mobil",
+        "100 Warenkörbe → 40 beginnen die Zahlung."
+      ],
+      [
+        "Desktop",
+        "100 Warenkörbe → 70 beginnen die Zahlung."
+      ],
+      [
+        "Gegenprobe",
+        "Versandkosten und Zahlungsoptionen vor dem Bezahlen vergleichen."
+      ]
+    ],
+    "faq": [
+      "Sind verspätete Käufe berücksichtigt?",
+      "Wir klären das Beobachtungsfenster und kennzeichnen, wenn wiederkehrende Käufer nicht zugeordnet werden können."
+    ],
+    "focus": "Warenkorbanalyse",
+    "role": "E-Commerce-Leitung",
+    "kind": "metric",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Anfragen verbessern",
+    "url": "/shop/kaufabbrueche-analysieren",
+    "price": "ab 750 €",
+    "alt": 41,
+    "when": "Kaufwerte im Shop und im Bericht auseinanderlaufen",
+    "nxt": 72,
+    "context": "Der Umsatz bleibt trotz gefüllter Warenkörbe zurück oder eine neue Versandregel fällt mit sinkenden Käufen zusammen. Wir grenzen den betroffenen Schritt ein.",
+    "chart": [
+      "Begonnene Zahlungen je 100 Warenkörbe",
+      "Mobil",
+      40,
+      "Desktop",
+      70
+    ]
+  },
+  {
+    "i": 72,
+    "t": "Mobile-Conversion-Audit",
+    "q": "Ist die Anfrage mit dem Daumen zu Ende zu bringen?",
+    "lead": "Wir prüfen den mobilen Weg bei drei Breiten mit geöffneter Tastatur und Fehlereingaben.",
+    "scope": "1 Seite, 3 Ansichten, 1 Formular",
+    "result": "Mobiler Prüfpfad mit Bildkommentaren",
+    "inp": "Ziel-URL, wichtigste Geräte und Testberechtigung",
+    "exc": "Vollständiger Gerätelabortest",
+    "rows": [
+      [
+        "390 px",
+        "Angebotszeile bricht mitten im Preis um."
+      ],
+      [
+        "Tastatur",
+        "Feststehender Button überdeckt die Postleitzahl."
+      ],
+      [
+        "Abschluss",
+        "Fokus nach Fehler zum ersten ungültigen Feld führen."
+      ]
+    ],
+    "faq": [
+      "Prüfen Sie echte Geräte?",
+      "Wir kennzeichnen Simulationen und stimmen zusätzliche Gerätetests für auffällige Fälle separat ab."
+    ],
+    "focus": "Mobilprüfung",
+    "role": "Digitalteams",
+    "kind": "table",
+    "cad": "einmalig",
+    "term": "3–5 Arbeitstage",
+    "intent": "Anfragen verbessern",
+    "url": "/shop/mobile-conversion-audit",
+    "price": "ab 500 €",
+    "alt": 70,
+    "when": "Sie nur einzelne Formularfelder prüfen lassen möchten",
+    "nxt": 68,
+    "context": "Viele Besuche kommen vom Smartphone, Abschlüsse fast nur vom Desktop. Vor allem bei längeren Eingaben lohnt sich der Blick auf Tastatur, Fokus und sichtbare Fläche."
+  }
+]
