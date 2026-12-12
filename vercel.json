@@ -4,6 +4,9 @@
   "functions": {
     "api/internal.js": {
       "includeFiles": "api/_cockpit/**"
+    },
+    "api/news-briefing.js": {
+      "includeFiles": "api/_news/**"
     }
   },
   "rewrites": [
@@ -14,6 +17,10 @@
     {
       "source": "/intern",
       "destination": "/api/internal"
+    },
+    {
+      "source": "/intern/news-b",
+      "destination": "/api/news-briefing"
     },
     {
       "source": "/intern/:path*",
@@ -68,6 +75,11 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/api/_news/:path*",
+      "destination": "/intern/news-b",
+      "permanent": false
+    },
     {
       "source": "/:legacy(insights(?:\\.html)?)",
       "destination": "/blog",
