@@ -1,0 +1,107 @@
+/* Field Manual shares the site shell and type, with an editorial reading layout. */
+.field-manual {
+  --field-bg: #f3f5ef;
+  --field-line: #d3dad1;
+  --field-dark: #233b30;
+  --field-muted: #414e47;
+  background: #fff;
+}
+.field-manual .field-wrap { max-width: 1200px; }
+.field-manual .field-skip {
+  position: fixed; top: .75rem; left: .75rem; transform: translateY(-180%);
+  z-index: 80; padding: .65rem 1rem; color: #fff; background: #111; border-radius: .4rem;
+}
+.field-manual .field-skip:focus { transform: none; }
+.field-manual main a:focus-visible { outline: 2px solid #285139; outline-offset: 4px; }
+.field-hero {
+  background: var(--field-bg); border-bottom: 1px solid var(--field-line);
+  padding: clamp(42px, 8vw, 106px) 0 clamp(42px, 7vw, 85px);
+}
+.field-hero h1 {
+  margin: 0; max-width: 19ch; font-size: clamp(45px, 8vw, 112px);
+  line-height: .96; letter-spacing: -.06em; overflow-wrap: anywhere;
+}
+.field-detail-hero { padding-top: clamp(30px, 5vw, 62px); }
+.field-detail-hero h1 { font-size: clamp(37px, 6.7vw, 84px); line-height: 1.02; }
+.field-kicker {
+  margin: 0 0 14px; font-size: .79rem; letter-spacing: .13em; text-transform: uppercase;
+  font-weight: 700; color: var(--field-dark);
+}
+.field-lead {
+  margin: 22px 0 0; max-width: 37ch; font-size: clamp(20px, 2.8vw, 34px);
+  line-height: 1.24; color: var(--field-muted); text-wrap: pretty;
+}
+.field-back { font-size: .94rem; margin: 0 0 clamp(25px, 6vw, 60px); }
+.field-back a { text-decoration: underline; text-underline-offset: .25em; color: var(--field-dark); }
+.field-subtitle {
+  margin: 12px 0 0; font-size: clamp(17px, 2.4vw, 26px); line-height: 1.24;
+  font-weight: 650; color: var(--field-muted);
+}
+.field-question {
+  margin: 17px 0 0; font-size: clamp(16px, 1.8vw, 21px); line-height: 1.42; color: var(--field-muted);
+}
+.field-index-body { padding: clamp(28px, 5vw, 55px) 0 clamp(50px, 8vw, 94px); }
+.field-topics, .field-card-grid {
+  list-style: none; padding: 0; margin: 0;
+}
+.field-topics { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: clamp(28px, 4vw, 44px); }
+.field-topics a {
+  display: block; padding: .45rem .8rem; border: 1px solid var(--field-line); border-radius: 100px;
+  color: var(--field-dark); font-size: .91rem; font-weight: 600;
+}
+.field-topics a:hover { background: var(--field-bg); border-color: var(--field-dark); }
+.field-category {
+  display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 3.2fr);
+  align-items: start; gap: clamp(16px, 4vw, 55px); border-top: 1px solid var(--field-line);
+  padding: clamp(22px, 4vw, 38px) 0; scroll-margin-top: 105px;
+}
+.field-category h2 {
+  font-size: clamp(20px, 2vw, 26px); letter-spacing: -.025em; line-height: 1.1; color: var(--field-dark);
+}
+.field-card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.field-card {
+  position: relative; height: 100%; min-height: 139px; display: block; padding: 22px 44px 21px 22px;
+  border: 1px solid var(--field-line); border-radius: 15px; color: #111; background: #fff;
+}
+.field-card:hover { border-color: var(--field-dark); background: var(--field-bg); }
+.field-card h3 {
+  margin: 0 0 .45rem; font-size: clamp(22px, 2.6vw, 34px); line-height: 1.06;
+  letter-spacing: -.045em; overflow-wrap: anywhere; text-wrap: pretty;
+}
+.field-card p { margin: 0; font-size: .99rem; color: var(--field-muted); line-height: 1.38; }
+.field-card-arrow { position: absolute; right: 16px; top: 17px; color: var(--field-dark); font-size: 1.2rem; }
+.field-article {
+  max-width: 780px; padding: clamp(35px, 6vw, 66px) 0 clamp(48px, 8vw, 96px);
+  font-size: clamp(17px, 1.8vw, 20px); line-height: 1.54;
+}
+.field-article > section + section { margin-top: clamp(28px, 5vw, 48px); }
+.field-article h2 {
+  margin: 0 0 .66rem; font-size: clamp(24px, 3vw, 35px); letter-spacing: -.037em; line-height: 1.12;
+}
+.field-article p { margin: 0 0 .75rem; }
+.field-article p:last-child { margin-bottom: 0; }
+.field-short, .field-check {
+  border: 1px solid var(--field-line); border-radius: 16px;
+  padding: clamp(18px, 4vw, 32px); background: var(--field-bg);
+}
+.field-short h2, .field-check h2 { color: var(--field-dark); }
+.field-article ol { padding-left: 1.35em; }
+.field-article ol > li + li { margin-top: .6em; }
+.field-table-wrap { margin: 1rem 0; }
+.field-article table { border-collapse: collapse; width: 100%; font-size: clamp(.85rem, 1.8vw, 1.02rem); line-height: 1.3; }
+.field-article caption { text-align: left; font-weight: 700; margin-bottom: .45rem; color: var(--field-dark); }
+.field-article th, .field-article td { text-align: left; padding: .5em .55em; border-bottom: 1px solid var(--field-line); }
+.field-article th:first-child { width: 48%; overflow-wrap: anywhere; }
+.field-article td { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.field-article thead { background: var(--field-bg); }
+.field-related { border-top: 1px solid var(--field-line); padding-top: 27px; margin-top: 44px; display: grid; gap: 20px 32px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); font-size: .95em; }
+.field-related h2 { font-size: clamp(19px, 2vw, 23px); }
+.field-related ul { list-style: none; padding: 0; margin: 0; }
+.field-related li + li { margin-top: .35rem; }
+.field-related a { text-decoration: underline; text-underline-offset: .22em; color: var(--field-dark); }
+@media (max-width: 900px) { .field-category { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+  .field-manual .field-wrap, .field-manual .field-article { width: calc(100% - 34px); }
+  .field-card-grid, .field-related { grid-template-columns: 1fr; }
+  .field-card { min-height: 0; }
+}
