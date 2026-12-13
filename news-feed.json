@@ -1,5 +1,29 @@
 [
   {
+    "id": "microsoft-ads-preisrichtlinie-deutschland-vereinigtes-koenigreich",
+    "date": "2026-12",
+    "platform": "Microsoft Ads",
+    "topic": "Anzeigenrichtlinien und Preisangaben",
+    "status": "Laut Microsoft im Dezember aktualisiert · genauer Stichtag nicht genannt",
+    "title": "Microsoft Advertising aktualisiert Preisrichtlinie für Deutschland und das Vereinigte Königreich",
+    "summary": "Microsoft hat seine Preisrichtlinie für Anzeigen und Angebote aktualisiert, die sich an Verbraucher in Deutschland oder im Vereinigten Königreich richten. Der offizielle Änderungsverlauf nennt Dezember 2026, aber keinen genauen Stichtag. PPC News Feed berichtete am 13. Dezember darüber.",
+    "action": "Aktive Anzeigen und Angebote mit Preisangaben für beide Märkte filtern. Stichprobenartig Anzeigenpreis, Zielseite und Checkout abgleichen und bei Produktanzeigen prüfen, ob verpflichtende Kaufbedingungen vor dem Checkout klar erkennbar sind.",
+    "sources": [
+      {
+        "label": "Microsoft Advertising · Richtlinien-Änderungsverlauf",
+        "url": "https://help.ads.microsoft.com/?pnf=december-2026-pricing-policy-ffb3fcc7#apex/ads/en/60225/0-500"
+      },
+      {
+        "label": "Microsoft Advertising · Preisrichtlinie",
+        "url": "https://help.ads.microsoft.com/?pnf=december-2026-pricing-policy-ffb3fcc7#apex/ads/en/60381/-1"
+      },
+      {
+        "label": "PPC News Feed · Fachbericht vom 13. Dezember",
+        "url": "https://ppcnewsfeed.com/ppc-news/2026-12/microsoft-updates-pricing-policy-germany-uk/"
+      }
+    ]
+  },
+  {
     "id": "google-youtube-ads-mobiler-checkout-usa",
     "date": "2026-12-10",
     "platform": "Google Ads",
