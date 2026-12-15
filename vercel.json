@@ -9,7 +9,7 @@
       "includeFiles": "api/_news/**"
     },
     "api/shop.js": {
-      "includeFiles": "sitemap.xml"
+      "includeFiles": "api/_shop/sitemap.xml"
     }
   },
   "rewrites": [
@@ -94,6 +94,16 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/shop.html",
+      "destination": "/shop",
+      "permanent": true
+    },
+    {
+      "source": "/shop/:slug([a-z0-9-]+).html",
+      "destination": "/shop/:slug",
+      "permanent": true
+    },
     {
       "source": "/api/_shop/:path*",
       "destination": "/shop",
@@ -535,6 +545,6 @@
       "permanent": true
     }
   ],
-  "buildCommand": "node scripts/render-news.mjs && node scripts/render-shop.mjs && node scripts/generate-sitemap.mjs",
+  "buildCommand": "node scripts/render-news.mjs && node scripts/render-shop.mjs && node scripts/generate-sitemap.mjs && node scripts/stage-shop.mjs",
   "outputDirectory": "."
 }

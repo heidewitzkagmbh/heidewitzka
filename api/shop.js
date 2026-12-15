@@ -46,7 +46,7 @@ module.exports = async function handler(req, res) {
   try {
     const { overrides } = await readSettings();
     if (sitemap) {
-      const xml = readFileSync(join(process.cwd(), 'sitemap.xml'), 'utf8');
+      const xml = readFileSync(join(__dirname, '_shop', 'sitemap.xml'), 'utf8');
       return send(200, renderSitemap(xml, overrides), 'application/xml');
     }
     if (catalog) return send(200, renderCatalog(pages.catalog, products, overrides));
