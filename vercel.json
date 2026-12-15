@@ -7,6 +7,9 @@
     },
     "api/news-briefing.js": {
       "includeFiles": "api/_news/**"
+    },
+    "api/shop.js": {
+      "includeFiles": "sitemap.xml"
     }
   },
   "rewrites": [
@@ -21,6 +24,22 @@
     {
       "source": "/intern/news-b",
       "destination": "/api/news-briefing"
+    },
+    {
+      "source": "/intern/shop",
+      "destination": "/api/internal?view=shop"
+    },
+    {
+      "source": "/shop",
+      "destination": "/api/shop?shopPage=catalog"
+    },
+    {
+      "source": "/shop/:slug([a-z0-9-]+)",
+      "destination": "/api/shop?shopPage=product&slug=:slug"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/shop?shopPage=sitemap"
     },
     {
       "source": "/intern/:path*",
@@ -75,6 +94,11 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/api/_shop/:path*",
+      "destination": "/shop",
+      "permanent": false
+    },
     {
       "source": "/api/_news/:path*",
       "destination": "/intern/news-b",

@@ -2,25 +2,38 @@ const { randomUUID } = require('node:crypto');
 const { bookingMode, siteOrigin, schedule, blockedDates } = require('./_booking/audit-config');
 const { availableSlots, database, stripe, updateBooking } = require('./_booking/audit-services');
 const { listAuditSlots } = require('./_booking/audit-availability');
+const { berlinDay, effectiveSettings, readSettings } = require('./_shop/settings');
+const product = require('./_shop/catalog.json').find(entry => entry.slug === 'google-ads-audit');
 
-function calendarPreview() {
-  const [first] = listAuditSlots({
+function fromEarliestStart(slots, earliestStart) {
+  return earliestStart ? slots.filter(slot => berlinDay.format(new Date(slot.start)) >= earliestStart) : slots;
+}
+
+function calendarPreview(config) {
+  const slots = listAuditSlots({
     ...schedule, now: new Date(), busy: [], reservations: [], blockedDates: blockedDates()
   });
+  const [first] = fromEarliestStart(slots, config.earliestStart);
   return { start: first?.start ?? null };
 }
 
-async function offer() {
+async function offer(net) {
   const [price, tax] = await Promise.all([
     stripe('prices/' + encodeURIComponent(process.env.AUDIT_STRIPE_PRICE)),
     stripe('tax_rates/' + encodeURIComponent(process.env.AUDIT_STRIPE_TAX_RATE))
   ]);
   if (!price.active || price.type !== 'one_time' || price.currency !== 'eur' ||
-      price.unit_amount !== 95000 || price.tax_behavior === 'inclusive' ||
+      price.unit_amount !== product.baseCents || price.tax_behavior === 'inclusive' ||
       !tax.active || tax.inclusive || tax.country !== 'DE' || tax.percentage !== 19) {
     throw new Error('Invalid Audit price or tax configuration');
   }
-  return { net: price.unit_amount, total: Math.round(price.unit_amount * (1 + tax.percentage / 100)) };
+  const lineItem = net === price.unit_amount ? { 'line_items[0][price]': price.id } : {
+    'line_items[0][price_data][product]': price.product,
+    'line_items[0][price_data][currency]': 'eur',
+    'line_items[0][price_data][tax_behavior]': 'exclusive',
+    'line_items[0][price_data][unit_amount]': String(net)
+  };
+  return { net, total: Math.round(net * (100 + tax.percentage) / 100), lineItem };
 }
 
 async function releaseExpiredSessions() {
@@ -36,16 +49,17 @@ async function releaseExpiredSessions() {
   }));
 }
 
-async function startCheckout(body, origin, mode, send) {
+async function startCheckout(body, origin, mode, config, send) {
   if (!body || typeof body !== 'object' || typeof body.start !== 'string' ||
       typeof body.email !== 'string' || body.email.length > 254 ||
       !/^[^\s@,<>]+@[^\s@,<>]+\.[^\s@,<>]+$/.test(body.email) ||
       body.business !== true || !Number.isInteger(body.campaigns) || body.campaigns < 1) return send(400, { error: 'invalid' });
   if (body.campaigns > 15) return send(422, { error: 'scope' });
+  if (body.expectedNet !== undefined && body.expectedNet !== config.cents) return send(409, { error: 'price' });
 
   await releaseExpiredSessions();
-  const [slots, price] = await Promise.all([availableSlots(), offer()]);
-  const slot = slots.find(candidate => candidate.start === body.start);
+  const [slots, price] = await Promise.all([availableSlots(), offer(config.cents)]);
+  const slot = fromEarliestStart(slots, config.earliestStart).find(candidate => candidate.start === body.start);
   if (!slot) return send(409, { error: 'slot' });
 
   const id = randomUUID();
@@ -55,7 +69,7 @@ async function startCheckout(body, origin, mode, send) {
     locale: 'de',
     'adaptive_pricing[enabled]': 'false',
     'payment_method_types[0]': 'card',
-    'line_items[0][price]': process.env.AUDIT_STRIPE_PRICE,
+    ...price.lineItem,
     'line_items[0][tax_rates][0]': process.env.AUDIT_STRIPE_TAX_RATE,
     'line_items[0][quantity]': '1',
     'consent_collection[terms_of_service]': 'required',
@@ -105,10 +119,7 @@ module.exports = async function handler(req, res) {
     return send(405, { error: 'method' });
   }
   const mode = bookingMode();
-  if (!mode) {
-    if (req.method === 'POST') return send(503, { enabled: false });
-    return send(200, { enabled: false, preview: calendarPreview() });
-  }
+  if (!mode && req.method === 'POST') return send(503, { enabled: false });
   const origin = siteOrigin();
 
   try {
@@ -117,11 +128,10 @@ module.exports = async function handler(req, res) {
         return send(403, { error: 'origin' });
       }
       if (!/^application\/json(?:;|$)/i.test(req.headers['content-type'] ?? '')) return send(415, { error: 'type' });
-      return await startCheckout(req.body, origin, mode, send);
     }
 
     const session = new URL(req.url, origin).searchParams.get('session');
-    if (session !== null) {
+    if (mode && req.method === 'GET' && session !== null) {
       if (!/^cs_(test|live)_[A-Za-z0-9]+$/.test(session) || session.length > 255) return send(400, { error: 'invalid' });
       const [booking] = await database('audit_bookings', {
         stripe_session: 'eq.' + session,
@@ -135,9 +145,15 @@ module.exports = async function handler(req, res) {
       });
     }
 
+    const { overrides } = await readSettings();
+    const config = effectiveSettings(product, overrides);
+    if (!config.visible) return send(404, { enabled: false });
+    if (!mode) return send(200, { enabled: false, preview: calendarPreview(config) });
+    if (req.method === 'POST') return await startCheckout(req.body, origin, mode, config, send);
+
     await releaseExpiredSessions();
-    const [price, slots] = await Promise.all([offer(), availableSlots()]);
-    return send(200, { enabled: true, mode, price, slots });
+    const [{ net, total }, slots] = await Promise.all([offer(config.cents), availableSlots()]);
+    return send(200, { enabled: true, mode, price: { net, total }, slots: fromEarliestStart(slots, config.earliestStart) });
   } catch (error) {
     console.error('Audit booking provider unavailable', { method: req.method, status: error.status });
     return send(503, { error: 'unavailable' });

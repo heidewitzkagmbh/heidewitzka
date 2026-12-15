@@ -22,8 +22,8 @@ const match=(s,r)=>{const a=s.match(r);if(!a)throw Error('Missing shop component
 const nav=match(shop,/<div class="nav-wrap">[\s\S]*?<\/nav><\/div><\/div>/);
 const footer=match(shop,/<footer class="footer">[\s\S]*?<\/html>/);
 const contact=match(shop,/<section aria-label="Gespräch mit Tim Vogt"[\s\S]*?<\/section>/);
-const publicCss='<link rel="stylesheet" href="/shop-katalog.css?v=26-12-12a">';
-const scripts='<script src="/shop-katalog.js?v=26-12-12a" defer></script>';
+const publicCss='<link rel="stylesheet" href="/shop-katalog.css?v=26-12-15">';
+const scripts='<script src="/shop-katalog.js?v=26-12-15" defer></script>';
 const extras=[
  [1,'google-ads-audit','Kontoprüfung','Konto prüfen'],
  [1,'google-shopping-css','Shopping','Kampagnen starten oder verbessern'],
@@ -97,6 +97,7 @@ const pointers={
  101:['second-opinion-agenturreport','Für einen einzelnen Monatsreport genügt die einmalige Zweitmeinung.'],
  108:['marketing-unterstuetzung','Für gelegentliche Aufgaben bieten wir auch einzelne Stunden an.']
 };
+const related=(url,markup)=>`<!--shop-related:${url.slice(6)}-->${markup}<!--/shop-related-->`;
 function head(title,description,url){
  const t=esc(title+' | Heidewitzka'),d=esc(description);
  return `<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
@@ -125,8 +126,8 @@ function page(a){
  <p class="hw-limit">Unverbindliche Anfrage. Honorar, Umfang und Termin bestätigen wir vor der Beauftragung.</p></div>
  ${example(a)}</div>
  <section class="hw-soft hw-chapter"><div class="wrap hw-halves"><div><div class="hw-kicker">Ihre Entscheidung</div><h2>Wann passt die Leistung?</h2>
- <p>${esc(a.context)}</p><p>Wenn ${esc(a.when)}, passt das Angebot „${product(alt)}“.</p>
- ${more?`<p><a href="/shop/${more[0]}">${esc(more[1])}</a></p>`:''}</div>
+ <p>${esc(a.context)}</p>${related(alt.url,`<p>Wenn ${esc(a.when)}, passt das Angebot „${product(alt)}“.</p>`)}
+ ${more?related('/shop/'+more[0],`<p><a href="/shop/${more[0]}">${esc(more[1])}</a></p>`):''}</div>
  <div><div class="hw-kicker">${period}</div><h2>Was ist im Preis enthalten?</h2>
  <p><strong>${esc(a.scope)}.</strong> ${norm} Werbebudgets und externe Kosten wie Lizenzgebühren kommen gegebenenfalls hinzu.</p><p><strong>Außerhalb des beschriebenen Umfangs</strong><br>${esc(a.exc)}.</p></div></div></section>
  <section class="wrap hw-chapter"><div class="hw-kicker">Zusammenarbeit</div><h2>Von der Anfrage zur Übergabe</h2>
@@ -134,7 +135,7 @@ function page(a){
  <div><h3>02 · ${esc(a.focus)}</h3><p>${[7,11,12,17,31,86,87,97,98,99].includes(a.i)?'Wir vergleichen die Möglichkeiten und zeigen, welche Voraussetzungen für Ihren nächsten Schritt noch fehlen.':method[a.g]}</p></div>
  <div><h3>03 · Ergebnis</h3><p>${esc(a.result)}. Wir erläutern die nächsten Schritte und halten offene Fragen fest.</p></div></div></section>
  <section class="wrap hw-halves hw-chapter hw-qa"><div><div class="hw-kicker">Vor der Beauftragung</div><h2>Häufige Fragen</h2><p>Sie können das Ergebnis unabhängig von einem Folgeauftrag nutzen.</p>
- <a class="hw-next" href="${next.url}"><span class="hw-kicker">Bei weiterem Bedarf</span><strong>${esc(next.t)} →</strong><span>${esc(next.q)}</span></a></div>
+ ${related(next.url,`<a class="hw-next" href="${next.url}"><span class="hw-kicker">Bei weiterem Bedarf</span><strong>${esc(next.t)} →</strong><span>${esc(next.q)}</span></a>`)}</div>
  <div class="hw-questions">${faq(a)}</div></section>
  <section class="wrap hw-contact" id="gespraech" aria-label="Gespräch mit Tim Vogt"><img alt="Tim Vogt" width="230" height="170" loading="lazy" src="/assets/tim-vogt-portrait-rectangular.jpg"><div class="hw-contact-copy"><p>Schildern Sie mir Ihre Ausgangslage. Gemeinsam klären wir, was für „${name}“ bereits vorliegt und welche Schritte wir übernehmen.</p><p class="hw-contact-author">Tim Vogt – Heidewitzka GmbH</p></div>
  <div class="hw-contact-actions"><a href="${link}">Leistung anfragen <span aria-hidden="true">→</span></a><a href="/shop">Alle Leistungen <span aria-hidden="true">→</span></a></div></section>
@@ -151,7 +152,7 @@ for(const a of all){
   note:`<p class="hw-scope-note">${esc(a.scope)}</p>`,price:`<div class="hw-price">${esc(a.price)}<span>${a.cad} · netto</span></div>`});
 }
 if(new Set(cards.map(c=>c.url)).size!==cards.length||cards.length!==121)throw Error('Product URL collision');
-const card=c=>`<article class="hw-service shop-teaser hw-tone-${c.g}" id="${c.id}" data-cycle="${c.period}" data-need="${esc(c.intent)}" data-find="${esc(c.slug+' '+c.search)}">${c.refs}<div class="hw-kicker">${esc(c.tag)}</div>
+const card=c=>`<article class="hw-service shop-teaser hw-tone-${c.g}" id="${c.id}" data-shop-product="${c.slug}" data-cycle="${c.period}" data-need="${esc(c.intent)}" data-find="${esc(c.slug+' '+c.search)}">${c.refs}<div class="hw-kicker">${esc(c.tag)}</div>
  <h3>${c.title}</h3>${c.body}${c.note}${c.price}<a class="btn" href="${c.url}">Leistung ansehen <span aria-hidden="true">→</span></a></article>`;
 const first={1:['google-ads-audit','microsoft-ads-audit','google-ads-quick-check'],2:['meta-ads-audit','linkedin-ads-audit','linkedin-zielgruppenanalyse'],3:['tracking-check','conversion-tracking-reparieren','leadqualitaet-analysieren'],4:['strategie-sparring','second-opinion-agenturreport','werbebudget-check'],5:['landingpage-quick-check','landingpage-audit','kampagnenlandingpage-erstellen'],6:['google-ads-textpaket','social-ads-creative-paket','whitepaper-erstellen'],7:['chatgpt-ads-potenzialanalyse','chatgpt-ads-pilot','ki-potenziale-im-marketing'],8:['marketing-unterstuetzung','marketing-support-kontingent','unabhaengige-agenturkontrolle']};
 const groupsHTML=groups.slice(1).map((tag,i)=>{
@@ -200,8 +201,32 @@ function attach(slug,extra){
  }
 }
 const a=registry.get(60);
-attach('strategie-sparring',`<section class="wrap shop-extension hw-halves hw-tone-4" id="shop-ergaenzung"><div><div class="hw-kicker">Marketing-Sparring für Geschäftsführer</div><h2>${esc(a.q)}</h2><p>${esc(a.context)}</p><p>${esc(a.lead)}</p><p><strong>${esc(a.faq[0])}</strong><br>${esc(a.faq[1])}</p><p><a href="${href(a)}">Strategie-Sparring anfragen →</a></p><p>Für regelmäßige Entscheidungen bieten wir auch das Angebot „${product(registry.get(103))}“ an.</p></div>${example(a)}</section>`);
-attach('marketing-unterstuetzung',`<aside class="wrap shop-extension" id="shop-ergaenzung"><div class="hw-kicker">Regelmäßige Unterstützung</div><h2>Sie brauchen jeden Monat Zeit für mehrere Aufgaben?</h2><p>Alternativ zu einzelnen Stunden können Sie das Paket „${product(registry.get(108))}“ anfragen. Sie erhalten eine Übersicht über die verteilten Stunden und Ihr Restbudget.</p></aside>`);
+attach('strategie-sparring',`<section class="wrap shop-extension hw-halves hw-tone-4" id="shop-ergaenzung"><div><div class="hw-kicker">Marketing-Sparring für Geschäftsführer</div><h2>${esc(a.q)}</h2><p>${esc(a.context)}</p><p>${esc(a.lead)}</p><p><strong>${esc(a.faq[0])}</strong><br>${esc(a.faq[1])}</p><p><a href="${href(a)}">Strategie-Sparring anfragen →</a></p>${related(registry.get(103).url,`<p>Für regelmäßige Entscheidungen bieten wir auch das Angebot „${product(registry.get(103))}“ an.</p>`)}</div>${example(a)}</section>`);
+attach('marketing-unterstuetzung',`<aside class="wrap shop-extension" id="shop-ergaenzung">${related(registry.get(108).url,`<div class="hw-kicker">Regelmäßige Unterstützung</div><h2>Sie brauchen jeden Monat Zeit für mehrere Aufgaben?</h2><p>Alternativ zu einzelnen Stunden können Sie das Paket „${product(registry.get(108))}“ anfragen. Sie erhalten eine Übersicht über die verteilten Stunden und Ihr Restbudget.</p>`)}</aside>`);
 write('shop.html',catalog);
+
+// Package the same generated pages and prices for the storefront and the editor.
+const entities={'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"};
+const billing={einmalig:'einmalig',monatlich:'monatlich',stunde:'pro Stunde'};
+const legacy=new Set(extras.map(([,slug])=>slug));
+const editorProducts=cards.map(c=>{
+ const match=c.price.match(/^<div class="hw-price">(ab )?([\d.]+) €<span>/);
+ if(!match||!billing[c.period]) throw Error('Invalid editor price or billing model: '+c.slug);
+ return {
+  slug:c.slug,
+  title:c.title.replace(/&(?:amp|lt|gt|quot|#39);/g,entity=>entities[entity]),
+  group:names[c.g],
+  billing:billing[c.period],
+  prefix:match[1]||'',
+  baseCents:Number(match[2].replaceAll('.',''))*100,
+  baseLabel:match[2]+' €',
+  legacy:legacy.has(c.slug)
+ };
+});
+write('api/_shop/catalog.json',JSON.stringify(editorProducts));
+write('api/_shop/pages.json',JSON.stringify({
+ catalog,
+ details:Object.fromEntries(cards.map(c=>[c.slug,read(c.url.slice(1)+'.html')]))
+}));
 console.log('Shop: '+cards.length+' services, '+(all.length-1)+' new detail pages.');
 

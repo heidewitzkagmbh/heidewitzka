@@ -32,3 +32,10 @@
 @media print{@page{size:A4;margin:16mm}.hw-sample-only{print-color-adjust:exact;-webkit-print-color-adjust:exact}.hw-sample-only>body,.hw-sample-only :is(.nav-wrap,.footer,.hw-print,.hw-contact,.shop-trail),.hw-sample-only>div,.hw-sample-only main>:not(.hw-split):not(.shop-extension),.hw-sample-only .hw-split>:not(.hw-example),.hw-sample-only .shop-extension>:not(.hw-example){display:none!important}.hw-sample-only main :is(.hw-split,.shop-extension){display:block;width:100%;padding:0}.hw-sample-only .hw-example{break-inside:avoid}.hw-sample-only .hw-example:before{content:'.heidewitzka';font-size:28px;font-weight:700}.hw-sample-only .hw-example:after{content:'Illustrative Arbeitsprobe · Heidewitzka GmbH · www.heidewitzka.io';font-size:15px}}
 
 .hw-offer .hw-kicker a{text-decoration:underline;text-underline-offset:3px}
+
+.shop-availability {
+  margin: 8px 0 16px;
+  color: #145241;
+  font-weight: 700;
+}
+.shop-availability time { white-space: nowrap; }

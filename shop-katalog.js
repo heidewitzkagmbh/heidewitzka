@@ -51,8 +51,9 @@
    num+=n;
   });
   const all=sections.every(g=>g.opened);
-  count.textContent=num+(num===1?' Leistung':' Leistungen')+(filtered?' gefunden':' in '+sections.length+' Bereichen');
-  empty.hidden=num!==0;expand.hidden=filtered;
+  const areaCount=sections.length===1?'einem Bereich':sections.length+' Bereichen';
+  count.textContent=num+(num===1?' Leistung':' Leistungen')+(filtered?' gefunden':' in '+areaCount);
+  empty.hidden=num!==0;expand.hidden=filtered||sections.every(g=>g.items.length<=3);
   expand.textContent=all?'Auswahl kompakt anzeigen':'Alle '+num+' Leistungen anzeigen';
   expand.setAttribute('aria-expanded',String(all));
  };

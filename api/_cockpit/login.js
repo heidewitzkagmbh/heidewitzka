@@ -1,7 +1,8 @@
 'use strict';
 const form=document.querySelector('#login-form');
 const status=document.querySelector('#login-status');
-const destination=new URLSearchParams(location.search).get('next')==='news-b'?'/intern/news-b':'/intern'+location.search;
+const next=new URLSearchParams(location.search).get('next');
+const destination=next==='shop'?'/intern/shop':next==='news-b'?'/intern/news-b':'/intern'+location.search;
 fetch('/api/cockpit',{credentials:'same-origin',cache:'no-store'}).then(r=>r.json()).then(data=>{
   if(data.authenticated){location.replace(destination);return;}
   status.textContent=data.configured?'Der interne Zugang ist bereit.':'Der Zugang ist noch nicht eingerichtet.';

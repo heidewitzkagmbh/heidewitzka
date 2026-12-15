@@ -9,8 +9,10 @@
     dateStyle: 'full', timeStyle: 'short', timeZone: 'Europe/Berlin'
   });
   const money = new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' });
+  let expectedNet;
 
   function displayOffer(data) {
+    expectedNet = data.net;
     const price = document.getElementById('audit-price');
     const detail = document.createElement('span');
     detail.textContent = money.format(data.total / 100) + ' inkl. MwSt.';
@@ -101,7 +103,7 @@
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           start: fields.get('start'), email: fields.get('email').trim(),
-          campaigns: Number(fields.get('campaigns')), business: fields.has('business')
+          campaigns: Number(fields.get('campaigns')), business: fields.has('business'), expectedNet
         })
       });
       const result = await response.json();
@@ -114,6 +116,11 @@
       if (result.error === 'slot') {
         await loadSlots();
         status.textContent = 'Dieser Termin ist inzwischen belegt. Bitte wählen Sie einen anderen.';
+        return;
+      }
+      if (result.error === 'price') {
+        await loadSlots();
+        status.textContent = 'Das Honorar wurde aktualisiert. Bitte prüfen Sie den neuen Preis und wählen Sie erneut einen Termin.';
         return;
       }
       status.textContent = result.error === 'scope'

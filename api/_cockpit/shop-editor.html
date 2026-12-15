@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Shop-Editor · Heidewitzka</title>
+  <style nonce="__NONCE__">__CSS__</style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="/">.heidewitzka</a>
+      <nav aria-label="Interner Bereich"><a href="/intern">Agenturbüro</a><a href="/shop" target="_blank" rel="noopener">Shop ansehen ↗</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div>
+        <h1>Shop-Editor</h1>
+        <p>Verwalte Sichtbarkeit, Nettopreis und frühesten Projektstart deiner Angebote.</p>
+      </div>
+      <div class="stats" hidden>
+        <span><strong id="visible-count">0</strong> sichtbar</span>
+        <span><strong id="hidden-count">0</strong> ausgeblendet</span>
+      </div>
+    </div>
+    <div id="load-status" role="status">Die Angebote werden geladen …</div>
+    <section id="inventory" aria-label="Shop-Angebote" hidden>
+      <div class="filters">
+        <label>Angebot suchen<input id="search" type="search" placeholder="z. B. Tracking oder LinkedIn" maxlength="120"></label>
+        <label>Bereich<select id="group"><option value="">Alle Bereiche</option></select></label>
+        <label>Sichtbarkeit<select id="visibility"><option value="">Alle Angebote</option><option value="true">Sichtbar</option><option value="false">Ausgeblendet</option></select></label>
+      </div>
+      <div class="table-info">
+        <p id="result-count" role="status"></p>
+        <p>Änderungen werden beim Speichern im Shop wirksam.</p>
+      </div>
+      <div class="table-wrap">
+        <table aria-label="Angebote bearbeiten">
+          <thead><tr><th scope="col">Angebot</th><th scope="col">Sichtbarkeit</th><th scope="col">Nettopreis</th><th scope="col">Frühester Start <small>optional</small></th><th scope="col"><span class="sr-only">Aktion</span></th></tr></thead>
+          <tbody id="offers"></tbody>
+        </table>
+        <p id="empty" hidden>Für diese Filter wurden keine Angebote gefunden.</p>
+      </div>
+      <p id="save-status" class="sr-only" role="status"></p>
+    </section>
+  </main>
+  <template id="offer-row">
+    <tr>
+      <th scope="row"><a class="offer-link" target="_blank" rel="noopener"></a><span class="offer-name" hidden></span><small class="offer-group"></small></th>
+      <td><label class="switch"><input type="checkbox" class="offer-visible"><span class="switch-track" aria-hidden="true"></span><span class="switch-label"></span></label></td>
+      <td><label class="price"><span class="mobile-label">Nettopreis</span><span class="price-field"><span class="prefix" aria-hidden="true"></span><input class="offer-price" type="text" inputmode="decimal" maxlength="14"><span aria-hidden="true">€</span></span><small class="billing"></small></label></td>
+      <td><label class="date"><span class="mobile-label">Frühester Start</span><input class="offer-date" type="date" min="0001-01-01" max="9999-12-31"></label></td>
+      <td class="action"><button type="button" class="save" disabled>Speichern</button><small class="row-status"></small></td>
+    </tr>
+  </template>
+  <script nonce="__NONCE__">__SHOP_JS__</script>
+</body>
+</html>
