@@ -1,5 +1,41 @@
 [
   {
+    "id": "google-ads-japan-keywords-verschreibungspflichtige-arzneimittel",
+    "date": "2026-12-14",
+    "platform": "Google Ads",
+    "topic": "Keywords und Anzeigenrichtlinien",
+    "status": "Für Januar 2027 angekündigt · Keyword-Änderung für Japan",
+    "title": "Google Ads erweitert das Keyword-Targeting für zertifizierte Anbieter in Japan",
+    "summary": "Zertifizierte Online-Apotheken und Telemedizinanbieter in Japan sollen ab Januar 2027 Keywords mit Begriffen zu verschreibungspflichtigen Arzneimitteln verwenden dürfen. Google präzisiert zugleich die Richtlinie für rezeptfreie Arzneimittel und die zugehörigen Zertifizierungsregeln.",
+    "action": "Prüfe in Japan-Kampagnen die Google-Ads-Zertifizierung und markiere Keywords zu verschreibungspflichtigen Arzneimitteln für die Prüfung nach Inkrafttreten.",
+    "sources": [
+      {
+        "label": "Google Ads-Richtlinienhilfe · Ankündigung vom 14. Dezember",
+        "url": "https://support.google.com/adspolicy/answer/18876139?hl=en"
+      }
+    ]
+  },
+  {
+    "id": "google-merchant-center-bildverbesserung-automatische-aktivierung",
+    "date": "2026-12-14",
+    "platform": "Google Ads",
+    "topic": "Shopping und Produktbild-Optimierung",
+    "status": "Laut Fachbericht für benachrichtigte Konten ab 14. Januar 2027 angekündigt",
+    "title": "Google kündigt automatische Bildverbesserung für benachrichtigte Merchant-Center-Konten an",
+    "summary": "Eine am 14. Dezember im Fachbericht gezeigte Google-E-Mail nennt den 14. Januar 2027 als Termin für die automatische Aktivierung im benachrichtigten Konto. Merchant Center versucht, geeignete niedrig aufgelöste Produktbilder für Shopping zu verbessern. Die Hilfe dokumentiert einen schrittweisen Rollout der Hochskalierung.",
+    "action": "Prüfe in Merchant Center unter Produkte → Automatisierungen, ob die Bildverbesserung aktiviert ist. Ersetze verbleibende Produktbilder unter 500 × 500 Pixeln bis zum 31. Januar 2027.",
+    "sources": [
+      {
+        "label": "Search Engine Roundtable · Fachbericht vom 14. Dezember mit Google-Originalmail",
+        "url": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html"
+      },
+      {
+        "label": "Google Merchant Center-Hilfe · Automatische Bildverbesserungen",
+        "url": "https://support.google.com/merchants/answer/12724659?hl=en"
+      }
+    ]
+  },
+  {
     "id": "microsoft-ads-preisrichtlinie-deutschland-vereinigtes-koenigreich",
     "date": "2026-12",
     "platform": "Microsoft Ads",
