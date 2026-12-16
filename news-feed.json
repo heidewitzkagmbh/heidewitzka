@@ -1,5 +1,29 @@
 [
   {
+    "id": "google-ads-ai-max-kampagnenfilter-zielseiten-tracking",
+    "date": "2026-12-15",
+    "platform": "Google Ads",
+    "topic": "AI Max für Suchkampagnen und Zielseiten",
+    "status": "Rollout für die Woche ab 14. Dezember angekündigt",
+    "title": "Google Ads ergänzt AI Max um Kampagnenfilter und direkte Zielseitenlinks",
+    "summary": "Google rollt für AI Max Filter nach AI Max und Textanpassung aus. Berichte verlinken direkt auf die ausgewählten Zielseiten. Bei aktiver Erweiterung der finalen URL oder bei Seitenfeeds empfiehlt ein neuer Hinweis das Suffix der finalen URL. Text-Richtlinien greifen schneller.",
+    "action": "Filtere die Suchkampagnen nach AI Max und öffne im Suchbegriffsbericht eine automatisch gewählte Zielseite. Prüfe, ob die Seite lädt und die Tracking-Parameter ankommen.",
+    "sources": [
+      {
+        "label": "Google Ads-Hilfe · AI Max für Suchkampagnen einrichten",
+        "url": "https://support.google.com/google-ads/answer/15909989?hl=en-GB"
+      },
+      {
+        "label": "Google Ads Liaison · Ankündigung vom 15. Dezember",
+        "url": "https://www.linkedin.com/posts/ginnymarvin_googleads-ppc-aimax-share-7538649645636493314-ngh2/"
+      },
+      {
+        "label": "Search Engine Roundtable · Fachbericht vom 15. Dezember",
+        "url": "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html"
+      }
+    ]
+  },
+  {
     "id": "google-ads-japan-keywords-verschreibungspflichtige-arzneimittel",
     "date": "2026-12-14",
     "platform": "Google Ads",
