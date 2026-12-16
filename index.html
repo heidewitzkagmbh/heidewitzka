@@ -4,6 +4,8 @@
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96"/>
 <title>Performance Marketing &amp; KI im Marketing | Heidewitzka</title>
+<link href="/ask-ai.css" rel="stylesheet"/>
+<script src="/ask-ai.js" defer></script>
 <link href="/styles.css" rel="stylesheet"/><meta content="Heidewitzka verbindet Performance Marketing mit KI im Marketing, AI Operations und Agentic Marketing – von Paid Media bis zu automatisierten Marketing-Workflows." name="description"/><link href="https://www.heidewitzka.io/" rel="canonical"/><meta content="website" property="og:type"/><meta content="Heidewitzka" property="og:site_name"/><meta content="Heidewitzka – Performance Marketing + KI im Marketing" property="og:title"/><meta content="Heidewitzka verbindet Performance Marketing mit KI im Marketing, AI Operations und Agentic Marketing – von Paid Media bis zu automatisierten Marketing-Workflows." property="og:description"/><meta content="https://www.heidewitzka.io/" property="og:url"/><meta content="summary_large_image" name="twitter:card"/><meta content="Heidewitzka – Performance Marketing + KI im Marketing" name="twitter:title"/><meta content="Heidewitzka verbindet Performance Marketing mit KI im Marketing, AI Operations und Agentic Marketing – von Paid Media bis zu automatisierten Marketing-Workflows." name="twitter:description"/><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.heidewitzka.io/#organization","name":"Heidewitzka GmbH","url":"https://www.heidewitzka.io/"},{"@type":"WebSite","@id":"https://www.heidewitzka.io/#website","url":"https://www.heidewitzka.io/","name":"Heidewitzka","publisher":{"@id":"https://www.heidewitzka.io/#organization"}}]}</script><style>
 .google-contact-teaser{margin:32px auto 0;padding:18px;display:grid;grid-template-columns:230px minmax(0,1fr) 258px;align-items:center;gap:30px;background:#f4f5f7;border:1px solid #cec7b8;border-radius:20px}
 .google-contact-teaser>img{display:block;width:230px;height:144px;object-fit:cover;object-position:center 25%;border-radius:14px}
@@ -191,6 +193,31 @@
 <div><strong>Kanäle</strong><a href="/channels.html#search">Search Engines</a><a href="/channels.html#meta">Meta</a><a href="/channels.html#linkedin">LinkedIn</a><a href="/channels.html#pinterest">Pinterest</a><a href="/channels.html#youtube">YouTube</a></div>
 <div><strong>Mehr</strong><a href="/shop">Leistungen &amp; Preise</a><a href="/blog">Blog</a><a href="/wissen">Wissen – Field Manual</a><a href="/kontakt">Kontakt</a></div>
 </div>
+<section class="ask-ai" aria-labelledby="ask-ai-title" data-ask-ai>
+  <div class="ask-ai-header">
+    <div>
+      <h2 id="ask-ai-title">KI über Heidewitzka fragen</h2>
+      <p>Was bietet Heidewitzka an und passt das zu Ihrem Projekt?</p>
+    </div>
+    <form class="ask-ai-form" method="get" action="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">
+      <div class="ask-ai-actions">
+        <button type="submit" class="ask-ai-provider" aria-label="ChatGPT mit der vorbereiteten Frage öffnen (neuer Tab)">ChatGPT <span aria-hidden="true">↗</span></button>
+        <button type="submit" class="ask-ai-provider" formaction="https://claude.ai/new" aria-label="Claude mit der vorbereiteten Frage öffnen (neuer Tab)">Claude <span aria-hidden="true">↗</span></button>
+        <button type="submit" class="ask-ai-provider" formaction="https://grok.com/" aria-label="Grok mit der vorbereiteten Frage öffnen (neuer Tab)">Grok <span aria-hidden="true">↗</span></button>
+        <button type="button" class="ask-ai-provider" aria-controls="ask-ai-details" aria-expanded="false" data-ask-ai-gemini hidden>Gemini <span aria-hidden="true">↓</span></button>
+      </div>
+      <details class="ask-ai-details" id="ask-ai-details">
+        <summary>Vorbereitete Frage ansehen</summary>
+        <textarea id="ask-ai-question" name="q" rows="8" readonly aria-label="Vorbereitete Frage über Heidewitzka">Was bietet die Heidewitzka GmbH an und für welche Unternehmen, Agenturen und Projekte passt die Zusammenarbeit? Nutze als Quellen die öffentlichen Seiten https://www.heidewitzka.io/kampagnen, https://www.heidewitzka.io/performance, https://www.heidewitzka.io/ai und https://www.heidewitzka.io/kontakt. Erkläre kurz auf Deutsch, welche Unterstützung es bei Paid Media, Tracking, Reporting und KI-Workflows gibt und wie Heidewitzka mit kleinen Teams und Agenturpartnern zusammenarbeitet. Verlinke die verwendeten Quellen. Nenne Preise, Kundenreferenzen und Ergebnisse nur, wenn du sie in diesen Quellen belegen kannst. Falls du die Seiten nicht abrufen kannst, mach das deutlich und spekuliere nicht über das Angebot. Frag mich zum Schluss nach meinem Projektziel.</textarea>
+        <div class="ask-ai-copy">
+          <button type="button" class="ask-ai-provider" data-ask-ai-copy hidden>Frage kopieren</button>
+          <a class="ask-ai-provider" href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer" aria-label="Gemini öffnen (neuer Tab)">Gemini öffnen <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="ask-ai-status" role="status"></p>
+      </details>
+    </form>
+  </div>
+</section>
 </div><div class="wrap footer-login-row"><a class="footer-login" href="/intern">Login <span aria-hidden="true">↗</span></a></div><div class="wrap footer-legal-row"><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div></footer><script>(function(){const nav=document.querySelector('.site-nav'),btn=document.querySelector('.nav-toggle'),menu=document.querySelector('.nav-links');if(!nav||!btn||!menu)return;const close=()=>{nav.classList.remove('menu-open');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Menü öffnen');document.body.classList.remove('nav-open')};btn.addEventListener('click',()=>{const open=!nav.classList.contains('menu-open');nav.classList.toggle('menu-open',open);btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',open?'Menü schließen':'Menü öffnen');document.body.classList.toggle('nav-open',open)});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});window.addEventListener('resize',()=>{if(window.innerWidth>900)close()})})();</script>
 <script>
 (function(){
