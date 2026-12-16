@@ -2,7 +2,7 @@
 const form=document.querySelector('#login-form');
 const status=document.querySelector('#login-status');
 const next=new URLSearchParams(location.search).get('next');
-const destination=next==='shop'?'/intern/shop':next==='news-b'?'/intern/news-b':'/intern'+location.search;
+const destination=next==='shop'?'/intern/shop':'/intern'+location.search;
 fetch('/api/cockpit',{credentials:'same-origin',cache:'no-store'}).then(r=>r.json()).then(data=>{
   if(data.authenticated){location.replace(destination);return;}
   status.textContent=data.configured?'Der interne Zugang ist bereit.':'Der Zugang ist noch nicht eingerichtet.';

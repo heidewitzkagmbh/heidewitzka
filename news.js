@@ -1,16 +1,23 @@
-const platform = document.querySelector('#news-platform');
-const cards = [...document.querySelectorAll('.news-entry')];
-const status = document.querySelector('#news-status');
+'use strict';
 
-if (cards.length) {
-  platform.closest('.news-controls').hidden = false;
-  function filterNews() {
-    for (const card of cards) {
-      card.hidden = Boolean(platform.value && card.dataset.platform !== platform.value);
-    }
-    status.textContent = cards.some(card => !card.hidden)
-      ? '' : 'Für diese Plattform liegen noch keine Meldungen vor.';
+const panel = document.querySelector('#news-filter-panel');
+const filter = document.querySelector('#news-platform');
+const cards = [...document.querySelectorAll('.news-dispatch')];
+const count = document.querySelector('#news-count');
+const requestedPlatform = new URLSearchParams(location.search).get('plattform');
+
+function update() {
+  let visible = 0;
+  for (const card of cards) {
+    card.hidden = Boolean(filter.value && card.dataset.platform !== filter.value);
+    if (!card.hidden) visible++;
   }
-  platform.addEventListener('change', filterNews);
-  filterNews();
+  count.textContent = visible === 1 ? '1 Meldung' : `${visible} Meldungen`;
 }
+
+if (requestedPlatform && [...filter.options].some(option => option.value === requestedPlatform)) {
+  filter.value = requestedPlatform;
+}
+panel.hidden = false;
+filter.addEventListener('change', update);
+update();

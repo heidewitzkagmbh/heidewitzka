@@ -41,6 +41,7 @@
   },
   {
     "id": "google-merchant-center-bildverbesserung-automatische-aktivierung",
+    "important": true,
     "date": "2026-12-14",
     "platform": "Google Ads",
     "topic": "Shopping und Produktbild-Optimierung",
@@ -61,6 +62,7 @@
   },
   {
     "id": "microsoft-ads-preisrichtlinie-deutschland-vereinigtes-koenigreich",
+    "important": true,
     "date": "2026-12",
     "platform": "Microsoft Ads",
     "topic": "Anzeigenrichtlinien und Preisangaben",
@@ -181,6 +183,7 @@
   },
   {
     "id": "google-pmax-zielseitenbilder-standard",
+    "important": true,
     "date": "2026-12-04",
     "platform": "Google Ads",
     "topic": "Performance Max und Asset-Optimierung",
@@ -201,6 +204,7 @@
   },
   {
     "id": "google-shopping-ads-pause-italien-dezember-2026",
+    "important": true,
     "date": "2026-12-03",
     "platform": "Google Ads",
     "topic": "Shopping-Platzierungen und Länder-Targeting",
@@ -378,6 +382,7 @@
   },
   {
     "id": "chatgpt-ads-ziel-cpa-cpc",
+    "important": true,
     "date": "2026-11-09",
     "platform": "ChatGPT Ads",
     "topic": "Gebotsstrategien",
@@ -515,6 +520,7 @@
   },
   {
     "id": "meta-stellt-manuelle-platzierungsausschlusse-bei-performance-kampagnen-um",
+    "important": true,
     "date": "2026-10-27",
     "platform": "Meta",
     "topic": "Platzierungen",

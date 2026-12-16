@@ -1,5 +1,29 @@
-// Redaktionelle B-Fassung, nach Meldungs-ID. Rollout und Quellen bleiben im gemeinsamen Feed.
+// Redaktionelle Einordnung nach Meldungs-ID. Rollout und Quellen stehen im News-Feed.
 module.exports = {
+  'google-ads-ai-max-kampagnenfilter-zielseiten-tracking': [
+    'Mit den neuen AI-Max-Berichten lassen sich Zielseiten und Tracking leichter prüfen',
+    'Wir öffnen vom Suchbegriffsbericht aus stichprobenartig die automatisch gewählten Zielseiten. Dabei gleichen wir die Suchabsicht ab und kontrollieren, ob die Tracking-Parameter auf der Zielseite ankommen.',
+    'Search-Teams mit AI Max, besonders bei automatischer Zielseitenauswahl oder Seitenfeeds.',
+    'route',
+  ],
+  'google-ads-japan-keywords-verschreibungspflichtige-arzneimittel': [
+    'Für zertifizierte Anbieter in Japan ändert sich, welche Keywords buchbar sind',
+    'Wir gleichen vor der Freigabe den Zertifizierungsstatus und die Keyword-Liste mit der aktualisierten Richtlinie ab.',
+    'Zertifizierte Online-Apotheken und Telemedizinanbieter mit Google-Ads-Kampagnen in Japan.',
+    'pin',
+  ],
+  'google-merchant-center-bildverbesserung-automatische-aktivierung': [
+    'Vor der automatischen Bildverbesserung prüfen wir die Produktfotos im Feed',
+    'Wir prüfen bei benachrichtigten Konten, welche Bilder betroffen sind. Für Bestseller und Produkte mit verbindlichen Bildvorgaben hinterlegen wir nach Möglichkeit hochauflösende Originale.',
+    'Shopping-Teams mit Merchant Center, vor allem bei älteren oder niedrig aufgelösten Produktfotos.',
+    'image',
+  ],
+  'microsoft-ads-preisrichtlinie-deutschland-vereinigtes-koenigreich': [
+    'Bei Microsoft Ads gleichen wir Anzeigenpreis, Shop und Checkout ab',
+    'Wir ziehen Stichproben aus aktiven Anzeigen und Produktangeboten. Dabei vergleichen wir den angegebenen Preis mit Zielseite und Checkout und prüfen, wann verpflichtende Kaufbedingungen sichtbar werden.',
+    'Händler und andere Werbetreibende mit Preisangaben für Verbraucher in Deutschland oder im Vereinigten Königreich.',
+    'brief',
+  ],
   'google-youtube-ads-mobiler-checkout-usa': [
     'Direktkauf auf YouTube lohnt einen US-Pilot mit Bestsellern',
     'Wir starten mit wenigen berechtigten Produkten in Demand Gen oder Performance Max. Soweit das Reporting es zulässt, vergleichen wir Käufe und Umsatz mit dem bisherigen Weg über den Shop.',

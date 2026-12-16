@@ -221,70 +221,9 @@
   padding-top: 0;
   border-top: 0;
 }
-.campaign-news-panel {
-  padding: clamp(20px, 3vw, 36px);
-  border: 1px solid #aebfa9;
-  border-radius: 24px;
-  background: #edf4eb;
-  color: #172719;
-}
-.campaign-news-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  column-gap: 24px;
-  row-gap: 8px;
-  margin-bottom: 12px;
-}
-.campaign-news-header h2 {
-  margin: 0;
-  font-size: clamp(1.5rem, 3vw, 2rem);
-}
-.campaign-news-panel .campaign-news-all {
-  color: inherit;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: .2em;
-}
-.campaign-news-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: clamp(20px, 4vw, 48px);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.campaign-news-list li {
-  border-top: 1px solid #cad7c7;
-}
-.campaign-news-list a {
-  display: block;
-  padding: 9px 0;
-  color: inherit;
-  line-height: 1.4;
-}
-.campaign-news-list a:hover {
-  text-decoration: underline;
-  text-underline-offset: .2em;
-}
-.campaign-news-panel a:focus-visible {
-  outline: 2px solid #172719;
-  outline-offset: 3px;
-}
-.campaign-news-list a span {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  overflow: hidden;
-  overflow-wrap: anywhere;
-}
-@media (max-width: 700px) {
-  .campaign-news-list { grid-template-columns: minmax(0, 1fr); }
-}
 </style><link rel="stylesheet" href="/analytics-consent.css"><script defer src="/analytics-consent.js"></script><link rel="stylesheet" href="/assets/whitepaper-teaser.css?v=2">
 <script defer src="/assets/whitepaper-teaser.js?v=2"></script>
-</head><body class="hw-refined hw-campaigns">
+<link rel="stylesheet" href="/campaign-news-teaser.css?v=2"></head><body class="hw-refined hw-campaigns">
 <div class="nav-wrap"><div class="wrap"><nav class="site-nav">
 <a class="logo" href="/">heidewitzka</a>
 <button aria-controls="site-menu" aria-expanded="false" aria-label="Menü öffnen" class="nav-toggle" type="button"><span></span><span></span><span></span></button>
@@ -348,11 +287,19 @@
   <div class="wrap">
     <div class="campaign-news-panel">
       <div class="campaign-news-header">
-        <h2 id="campaign-news-title">PPC-Ads Neuigkeiten</h2>
-        <a class="campaign-news-all" href="/news">Alle Neuigkeiten <span aria-hidden="true">↗</span></a>
+        <h2 id="campaign-news-title">PPC-Newsbriefing</h2>
+        <a class="campaign-news-all" href="/news">Alle Meldungen <span aria-hidden="true">↗</span></a>
       </div>
       <ul class="campaign-news-list" role="list">
         <!-- campaign-news:start -->
+        <li><a href="/news#google-ads-ai-max-kampagnenfilter-zielseiten-tracking"><img class="news-platform-logo" src="/assets/news/google-ads.svg" width="20" height="20" alt=""><span class="campaign-news-headline"><span class="campaign-news-platform">Google Ads</span>Mit den neuen AI-Max-Berichten lassen sich Zielseiten und Tracking leichter prüfen</span></a></li>
+        <li><a href="/news#google-ads-japan-keywords-verschreibungspflichtige-arzneimittel"><img class="news-platform-logo" src="/assets/news/google-ads.svg" width="20" height="20" alt=""><span class="campaign-news-headline"><span class="campaign-news-platform">Google Ads</span>Für zertifizierte Anbieter in Japan ändert sich, welche Keywords buchbar sind</span></a></li>
+        <li><a href="/news#google-merchant-center-bildverbesserung-automatische-aktivierung"><img class="news-platform-logo" src="/assets/news/google-ads.svg" width="20" height="20" alt=""><span class="campaign-news-headline"><span class="campaign-news-platform">Google Ads</span>Vor der automatischen Bildverbesserung prüfen wir die Produktfotos im Feed</span><span class="news-priority"><span class="news-priority-icon" aria-hidden="true">!</span> Wichtig</span></a></li>
+        <li><a href="/news#google-youtube-ads-mobiler-checkout-usa"><img class="news-platform-logo" src="/assets/news/google-ads.svg" width="20" height="20" alt=""><span class="campaign-news-headline"><span class="campaign-news-platform">Google Ads</span>Direktkauf auf YouTube lohnt einen US-Pilot mit Bestsellern</span></a></li>
+        <li><a href="/news#google-youtube-ctv-checkout-google-pay-usa"><img class="news-platform-logo" src="/assets/news/google-ads.svg" width="20" height="20" alt=""><span class="campaign-news-headline"><span class="campaign-news-platform">Google Ads</span>Ein Produkt, ein Spot, ein Kauf direkt am Fernseher</span></a></li>
+        <li><a href="/news#google-ads-prognosemaerkte-utah-ausschluss"><img class="news-platform-logo" src="/assets/news/google-ads.svg" width="20" height="20" alt=""><span class="campaign-news-headline"><span class="campaign-news-platform">Google Ads</span>Bei US-Kampagnen für Prognosemärkte muss Utah raus</span></a></li>
+        <li><a href="/news#google-kanalbericht-search-shopping-managerkonten"><img class="news-platform-logo" src="/assets/news/google-ads.svg" width="20" height="20" alt=""><span class="campaign-news-headline"><span class="campaign-news-platform">Google Ads</span>Search und Shopping: Jetzt lassen sich die Kanäle besser vergleichen</span></a></li>
+        <li><a href="/news#google-ai-brief-migration-text-richtlinien"><img class="news-platform-logo" src="/assets/news/google-ads.svg" width="20" height="20" alt=""><span class="campaign-news-headline"><span class="campaign-news-platform">Google Ads</span>Vor AI Brief sichern wir, was Google über die Marke sagen darf</span></a></li>
         <!-- campaign-news:end -->
       </ul>
     </div>

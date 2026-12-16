@@ -18,17 +18,9 @@ const frames = {
   target: '<circle cx="90" cy="52" r="31"/><circle cx="90" cy="52" r="20"/><circle class="accent" cx="90" cy="52" r="8"/><path d="m90 52 34-34m-12 0h12v12"/>',
   film: '<rect x="36" y="23" width="108" height="58" rx="8"/><path d="m79 37 25 15-25 15Z"/><path d="M46 35h8m-8 17h8m-8 17h8m72-34h8m-8 17h8m-8 17h8"/>',
 };
-const platforms = {
-  'Google Ads': 'sky',
-  'Microsoft Ads': 'blue',
-  'ChatGPT Ads': 'mint',
-  Meta: 'lavender',
-  Pinterest: 'rose',
-  TikTok: 'peach',
-};
-function graphic(platform, motif) {
+function graphic(motif) {
   const shape = Object.hasOwn(frames, motif) ? frames[motif] : frames.brief;
-  const color = Object.hasOwn(platforms, platform) ? platforms[platform] : 'mint';
-  return `<div class="vignette ${color}" aria-hidden="true"><svg viewBox="0 0 180 104" focusable="false"><path class="guide" d="M12 17h156M12 52h156M12 87h156M24 7v90m44-90v90m44-90v90m44-90v90"/><g class="motif">${shape}</g></svg></div>`;
+  return `<div class="news-vignette" aria-hidden="true"><svg viewBox="0 0 180 104" focusable="false"><path class="guide" d="M12 17h156M12 52h156M12 87h156M24 7v90m44-90v90m44-90v90m44-90v90"/><g class="motif">${shape}</g></svg></div>`;
 }
+
 module.exports = graphic;
