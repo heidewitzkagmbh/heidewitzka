@@ -33,6 +33,9 @@ const logo = value => platforms[value]?.logo
   ? `<img class="news-platform-logo" src="${platforms[value].logo}" width="20" height="20" alt="">`
   : '';
 const priority = '<span class="news-priority"><span class="news-priority-icon" aria-hidden="true">!</span> Wichtig</span>';
+const editorialCopy = entry => entry.editorial ?? editorial[entry.id] ?? [];
+const headline = entry => editorialCopy(entry)[0] ?? entry.title;
+const fragment = entry => `#${escape(encodeURIComponent(entry.id))}`;
 const externalArrow = '<span aria-hidden="true">↗</span>';
 
 function sourceLink(source) {
@@ -40,16 +43,31 @@ function sourceLink(source) {
   return `<li><a href="${escape(source.url)}">${escape(source.label)} ${externalArrow}</a></li>`;
 }
 
+function metadata(entry) {
+  return `<p class="news-meta"><span class="news-platform">${logo(entry.platform)}${escape(platformName(entry.platform))}</span> <time datetime="${escape(entry.date)}">${escape(displayDate(entry.date))}</time>${entry.important ? ` ${priority}` : ''}</p>`;
+}
+
+function featured(entry) {
+  if (!entry) return '';
+  return `        <div class="news-featured">
+          <div class="news-featured-copy">
+            ${metadata(entry)}
+            <h2>${escape(headline(entry))}</h2>
+          </div>
+          <a class="btn news-featured-link" href="${fragment(entry)}">Meldung lesen <span aria-hidden="true">↓</span></a>
+        </div>`;
+}
+
 function card(entry) {
-  const [headline = entry.title, use, market = entry.audience, motif = 'brief'] = entry.editorial ?? editorial[entry.id] ?? [];
+  const [, use, market = entry.audience, motif = 'brief'] = editorialCopy(entry);
   const sources = (entry.sources ?? []).map(sourceLink).join('');
-  return `<article id="${escape(entry.id)}" class="news-dispatch${entry.important ? ' news-dispatch-important' : ''}" data-platform="${escape(entry.platform)}">
+  return `<article id="${escape(entry.id)}" class="news-dispatch${entry.important ? ' news-dispatch-important' : ''}" data-platform="${escape(entry.platform)}" tabindex="-1">
   <header class="news-dispatch-head">
-    ${illustration(motif)}
     <div>
-      <p class="news-meta"><span class="news-platform">${logo(entry.platform)}${escape(platformName(entry.platform))}</span> <time datetime="${escape(entry.date)}">${escape(displayDate(entry.date))}</time>${entry.important ? ` ${priority}` : ''}</p>
-      <h3>${escape(headline)}</h3>
+      ${metadata(entry)}
+      <h3>${escape(headline(entry))}</h3>
     </div>
+    ${illustration(motif)}
   </header>
   <div class="news-dispatch-body">
     ${use || market ? `<dl class="news-decisions">
@@ -64,9 +82,8 @@ function card(entry) {
 }
 
 const headlines = entries.slice(0, 8).map(entry => {
-  const headline = (entry.editorial ?? editorial[entry.id])?.[0] ?? entry.title;
   const name = escape(platformName(entry.platform));
-  return `        <li><a href="/news#${escape(encodeURIComponent(entry.id))}">${logo(entry.platform)}<span class="campaign-news-headline"><span class="campaign-news-platform">${name}</span>${escape(headline)}</span>${entry.important ? priority : ''}</a></li>`;
+  return `        <li><a href="/news${fragment(entry)}">${logo(entry.platform)}<span class="campaign-news-headline"><span class="campaign-news-platform">${name}</span>${escape(headline(entry))}</span>${entry.important ? priority : ''}</a></li>`;
 }).join('\n');
 const options = [...new Set(entries.map(entry => entry.platform))]
   .sort((a, b) => platformName(a).localeCompare(platformName(b), 'de'))
@@ -85,6 +102,7 @@ function renderSection(page, name, content, indent = '') {
 
 let detailPage = fs.readFileSync('news.html', 'utf8');
 detailPage = renderSection(detailPage, 'news', entries.map(card).join('\n'));
+detailPage = renderSection(detailPage, 'news-featured', featured(entries.find(entry => entry.important)), '        ');
 detailPage = renderSection(detailPage, 'news-options', options, '          ');
 detailPage = renderSection(detailPage, 'news-edition', edition, '          ');
 const campaignPage = renderSection(fs.readFileSync('kampagnen.html', 'utf8'), 'campaign-news', headlines, '        ');
