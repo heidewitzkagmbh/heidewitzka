@@ -1,4 +1,4 @@
-// Kleine redaktionelle Vignetten, keine Produkt-Screenshots oder Leistungsdaten.
+// Redaktionelle Vignetten zu den Themen der Meldungen.
 const frames = {
   mobile: '<rect x="61" y="12" width="57" height="80" rx="10"/><path d="M75 26h29M80 79h18"/><path class="accent" d="m76 47 7 3 6 15h15l5-12H84"/><circle cx="92" cy="72" r="2"/><circle cx="103" cy="72" r="2"/><path d="m134 43 9 9-9 9m-15-9h24"/>',
   tv: '<rect x="32" y="20" width="116" height="58" rx="9"/><path d="M90 78v12m-25 0h50"/><path d="m62 37 19 12-19 12Z"/><rect class="accent" x="96" y="36" width="34" height="26" rx="5"/><path d="M97 44h32m-24 10h8"/>',
@@ -20,7 +20,7 @@ const frames = {
 };
 function graphic(motif) {
   const shape = Object.hasOwn(frames, motif) ? frames[motif] : frames.brief;
-  return `<div class="news-vignette" aria-hidden="true"><svg viewBox="0 0 180 104" focusable="false"><path class="guide" d="M12 17h156M12 52h156M12 87h156M24 7v90m44-90v90m44-90v90m44-90v90"/><g class="motif">${shape}</g></svg></div>`;
+  return `<div class="news-vignette" aria-hidden="true"><svg viewBox="0 0 180 104" focusable="false"><circle class="news-vignette-disc" cx="119" cy="50" r="42"/><g class="motif">${shape}</g></svg></div>`;
 }
 
 module.exports = graphic;

@@ -33,8 +33,6 @@ const logo = value => platforms[value]?.logo
   ? `<img class="news-platform-logo" src="${platforms[value].logo}" width="20" height="20" alt="">`
   : '';
 const priority = '<span class="news-priority"><span class="news-priority-icon" aria-hidden="true">!</span> Wichtig</span>';
-const editorialCopy = entry => entry.editorial ?? editorial[entry.id] ?? [];
-const headline = entry => editorialCopy(entry)[0] ?? entry.title;
 const fragment = entry => `#${escape(encodeURIComponent(entry.id))}`;
 const externalArrow = '<span aria-hidden="true">↗</span>';
 
@@ -52,29 +50,28 @@ function featured(entry) {
   return `        <div class="news-featured">
           <div class="news-featured-copy">
             ${metadata(entry)}
-            <h2>${escape(headline(entry))}</h2>
+            <h2>${escape(entry.title)}</h2>
           </div>
           <a class="btn news-featured-link" href="${fragment(entry)}">Meldung lesen <span aria-hidden="true">↓</span></a>
         </div>`;
 }
 
 function card(entry) {
-  const [, use, market = entry.audience, motif = 'brief'] = editorialCopy(entry);
+  // Inline editorial entries from existing feeds start with a legacy headline.
+  const [use, market = entry.audience, motif = 'brief'] = entry.editorial?.slice(1) ?? editorial[entry.id] ?? [];
   const sources = (entry.sources ?? []).map(sourceLink).join('');
   return `<article id="${escape(entry.id)}" class="news-dispatch${entry.important ? ' news-dispatch-important' : ''}" data-platform="${escape(entry.platform)}" tabindex="-1">
   <header class="news-dispatch-head">
-    <div>
-      ${metadata(entry)}
-      <h3>${escape(headline(entry))}</h3>
-    </div>
+    ${metadata(entry)}
+    <h3>${escape(entry.title)}</h3>
     ${illustration(motif)}
   </header>
   <div class="news-dispatch-body">
-    ${use || market ? `<dl class="news-decisions">
-      ${use ? `<div class="news-use"><dt>So setzt Heidewitzka das ein</dt><dd>${escape(use)}</dd></div>` : ''}
-      ${market ? `<div><dt>Für diesen Markt besonders relevant</dt><dd>${escape(market)}</dd></div>` : ''}
-    </dl>` : ''}
     <p class="news-fact"><strong>Was sich ändert</strong> ${escape(entry.summary)}</p>
+    ${use || market ? `<dl class="news-decisions">
+      ${use ? `<div class="news-use"><dt>So würde Heidewitzka das einsetzen</dt><dd>${escape(use)}</dd></div>` : ''}
+      ${market ? `<div class="news-market"><dt>Für diesen Markt besonders relevant</dt><dd>${escape(market)}</dd></div>` : ''}
+    </dl>` : ''}
     <p class="news-rollout"><strong>Stand der Meldung</strong> · ${escape(entry.status)}</p>
     ${sources ? `<ul class="news-sources" aria-label="Quellen" role="list">${sources}</ul>` : ''}
   </div>
@@ -83,7 +80,7 @@ function card(entry) {
 
 const headlines = entries.slice(0, 8).map(entry => {
   const name = escape(platformName(entry.platform));
-  return `        <li><a href="/news${fragment(entry)}">${logo(entry.platform)}<span class="campaign-news-headline"><span class="campaign-news-platform">${name}</span>${escape(headline(entry))}</span>${entry.important ? priority : ''}</a></li>`;
+  return `        <li><a href="/news${fragment(entry)}">${logo(entry.platform)}<span class="campaign-news-headline"><span class="campaign-news-platform">${name}</span>${escape(entry.title)}</span>${entry.important ? priority : ''}</a></li>`;
 }).join('\n');
 const options = [...new Set(entries.map(entry => entry.platform))]
   .sort((a, b) => platformName(a).localeCompare(platformName(b), 'de'))
