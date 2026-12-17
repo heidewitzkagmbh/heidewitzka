@@ -125,7 +125,7 @@
     'chatgpt-ads-aufbau':'ChatGPT Ads – Kampagnenaufbau', 'chatgpt-ads-betreuung':'ChatGPT Ads – Betreuung',
     'ki-sichtbarkeit-strategie':'Strategie für KI-Sichtbarkeit',
     'google-ads':'Google Ads', 'microsoft-ads':'Microsoft Ads & Bing Ads', 'meta-ads':'Meta & Instagram Ads',
-    'linkedin':'LinkedIn Ads', 'pinterest':'Pinterest Ads',
+    'linkedin':'LinkedIn Ads', 'pinterest':'Pinterest Ads', 'youtube':'YouTube Ads',
     'display-retargeting':'Display, Native Advertising & Retargeting',
     'chatgpt-ads':'ChatGPT Ads',
     'performance-radar':'Performance Radar', 'growth-navigator':'Growth Navigator',
