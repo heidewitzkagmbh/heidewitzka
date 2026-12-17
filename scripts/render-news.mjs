@@ -1,6 +1,5 @@
 import fs from 'node:fs';
 import editorial from './news/editorial.cjs';
-import illustration from './news/illustrations.cjs';
 
 const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -21,16 +20,16 @@ function displayDate(value) {
 const entries = JSON.parse(fs.readFileSync('news-feed.json', 'utf8'))
   .sort((a, b) => b.date.localeCompare(a.date));
 const platforms = {
-  'Google Ads': { logo: '/assets/news/google-ads.svg' },
-  'Microsoft Ads': { logo: '/assets/news/microsoft-ads.svg' },
+  'Google Ads': { logo: '/assets/news/google-ads.svg?v=2' },
+  'Microsoft Ads': { logo: '/assets/news/microsoft-ads.svg?v=2' },
   'ChatGPT Ads': { logo: '/assets/chatgpt-ads-icon.png' },
-  Meta: { name: 'Facebook & Instagram', logo: '/assets/news/meta.svg' },
-  Pinterest: { logo: '/assets/news/pinterest.svg' },
-  TikTok: { logo: '/assets/news/tiktok.svg' },
+  Meta: { name: 'Meta (Facebook & Instagram)', logo: '/assets/news/meta.svg?v=2' },
+  Pinterest: { logo: '/assets/news/pinterest.svg?v=2' },
+  TikTok: { logo: '/assets/news/tiktok.svg?v=2' },
 };
 const platformName = value => platforms[value]?.name ?? value;
-const logo = value => platforms[value]?.logo
-  ? `<img class="news-platform-logo" src="${platforms[value].logo}" width="20" height="20" alt="">`
+const logo = (value, size) => platforms[value]?.logo
+  ? `<img class="news-platform-logo" src="${platforms[value].logo}" width="${size}" height="${size}" alt="">`
   : '';
 const priority = '<span class="news-priority"><span class="news-priority-icon" aria-hidden="true">!</span> Wichtig</span>';
 const fragment = entry => `#${escape(encodeURIComponent(entry.id))}`;
@@ -42,7 +41,7 @@ function sourceLink(source) {
 }
 
 function metadata(entry) {
-  return `<p class="news-meta"><span class="news-platform">${logo(entry.platform)}${escape(platformName(entry.platform))}</span> <time datetime="${escape(entry.date)}">${escape(displayDate(entry.date))}</time>${entry.important ? ` ${priority}` : ''}</p>`;
+  return `<p class="news-meta"><span class="news-platform">${logo(entry.platform, 36)}${escape(platformName(entry.platform))}</span> <time datetime="${escape(entry.date)}">${escape(displayDate(entry.date))}</time>${entry.important ? ` ${priority}` : ''}</p>`;
 }
 
 function featured(entry) {
@@ -58,13 +57,12 @@ function featured(entry) {
 
 function card(entry) {
   // Inline editorial entries from existing feeds start with a legacy headline.
-  const [use, market = entry.audience, motif = 'brief'] = entry.editorial?.slice(1) ?? editorial[entry.id] ?? [];
+  const [use, market = entry.audience] = entry.editorial?.slice(1) ?? editorial[entry.id] ?? [];
   const sources = (entry.sources ?? []).map(sourceLink).join('');
   return `<article id="${escape(entry.id)}" class="news-dispatch${entry.important ? ' news-dispatch-important' : ''}" data-platform="${escape(entry.platform)}" tabindex="-1">
   <header class="news-dispatch-head">
     ${metadata(entry)}
     <h3>${escape(entry.title)}</h3>
-    ${illustration(motif)}
   </header>
   <div class="news-dispatch-body">
     <p class="news-fact"><strong>Was sich ändert</strong> ${escape(entry.summary)}</p>
@@ -80,7 +78,7 @@ function card(entry) {
 
 const headlines = entries.slice(0, 8).map(entry => {
   const name = escape(platformName(entry.platform));
-  return `        <li><a href="/news${fragment(entry)}">${logo(entry.platform)}<span class="campaign-news-headline"><span class="campaign-news-platform">${name}</span>${escape(entry.title)}</span>${entry.important ? priority : ''}</a></li>`;
+  return `        <li><a href="/news${fragment(entry)}">${logo(entry.platform, 26)}<span class="campaign-news-headline"><span class="campaign-news-platform">${name}</span>${escape(entry.title)}</span>${entry.important ? priority : ''}</a></li>`;
 }).join('\n');
 const options = [...new Set(entries.map(entry => entry.platform))]
   .sort((a, b) => platformName(a).localeCompare(platformName(b), 'de'))

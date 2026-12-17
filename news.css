@@ -102,20 +102,10 @@
 .news-dispatch-important { border-inline-start: 4px solid #4aefb0; }
 .news-dispatch:target { outline: 2px solid #24785b; outline-offset: 3px; }
 
-.news-dispatch-head {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas:
-    "meta vignette"
-    "title vignette";
-  align-items: start;
-  gap: 8px 18px;
-}
-
-.news-dispatch-head .news-meta { grid-area: meta; margin: 0; }
+.news-dispatch-head { display: grid; gap: 8px; }
+.news-dispatch-head .news-meta { margin: 0; }
 
 .news-dispatch h3 {
-  grid-area: title;
   --hw-subtitle-size: clamp(25px, 3vw, 38px);
   --hw-title-leading: 1.13;
   max-width: 46ch;
@@ -141,48 +131,10 @@
   color: var(--ink);
   font-weight: 700;
 }
-.news-platform .news-platform-logo { width: 22px; height: 22px; }
-
-.news-vignette {
-  grid-area: vignette;
-  align-self: start;
-  width: 112px;
-  overflow: hidden;
-  border-radius: 12px;
-  background: var(--vignette-paper, #dbf5e9);
-  color: var(--vignette-ink, #0b5744);
+.news-platform .news-platform-logo {
+  width: 36px;
+  height: 36px;
 }
-
-.news-dispatch[data-platform="Google Ads"] {
-  --vignette-paper: #deeaff;
-  --vignette-ink: #17438b;
-  --vignette-accent: #ffd05c;
-}
-.news-dispatch[data-platform="Microsoft Ads"] {
-  --vignette-paper: #d7efff;
-  --vignette-ink: #12485d;
-  --vignette-accent: #82dbb5;
-}
-.news-dispatch[data-platform="Meta"] {
-  --vignette-paper: #e5e3fc;
-  --vignette-ink: #46339b;
-  --vignette-accent: #a4c9ff;
-}
-.news-dispatch[data-platform="Pinterest"] {
-  --vignette-paper: #ffe4df;
-  --vignette-ink: #8d1639;
-  --vignette-accent: #ff9a97;
-}
-.news-dispatch[data-platform="TikTok"] {
-  --vignette-paper: #c9f4f3;
-  --vignette-ink: #184858;
-  --vignette-accent: #ff9bb6;
-}
-
-.news-vignette svg { display: block; width: 100%; }
-.news-vignette-disc { fill: var(--vignette-accent, #69d6af); opacity: .40; }
-.news-vignette .motif { fill: none; stroke: currentColor; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
-.news-vignette .accent { fill: var(--vignette-accent, #69d6af); }
 
 .news-dispatch-body { display: grid; gap: 12px; }
 .news-decisions {
@@ -228,14 +180,7 @@
 }
 
 @media (max-width: 500px) {
-  .news-dispatch-head {
-    grid-template-areas:
-      "meta vignette"
-      "title title";
-    align-items: center;
-    column-gap: 12px;
-  }
-  .news-vignette { width: 64px; }
+  .news-platform .news-platform-logo { width: 32px; height: 32px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

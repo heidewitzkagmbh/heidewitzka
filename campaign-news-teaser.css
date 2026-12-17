@@ -100,7 +100,7 @@
 
 .campaign-news-headline { flex: 1; overflow-wrap: anywhere; }
 .campaign-news-platform { display: block; color: var(--muted); font-size: .9rem; }
-.news-platform-logo { flex: 0 0 auto; width: 20px; height: 20px; object-fit: contain; }
+.news-platform-logo { flex: 0 0 auto; object-fit: contain; }
 .news-priority { display: inline-flex; align-items: center; gap: 5px; color: var(--ink); font-size: .9rem; font-weight: 700; }
 .news-priority-icon {
   display: inline-grid;
