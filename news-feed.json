@@ -1,5 +1,49 @@
 [
   {
+    "id": "google-ads-smart-bidding-exploration-shopping-gebotsportfolios",
+    "date": "2026-12-17",
+    "platform": "Google Ads",
+    "topic": "Shopping und Gebotsstrategien",
+    "status": "Laut Google-Mitteilung für betroffene Konten ab 18. Januar 2027 angekündigt",
+    "title": "Shopping-Kampagnen übernehmen Smart Bidding Exploration aus dem Gebotsportfolio",
+    "summary": "Laut einer von PPC News Feed abgebildeten Google-Mitteilung übernehmen Shopping-Kampagnen ab dem 18. Januar 2027 die Smart-Bidding-Exploration-Einstellungen ihres Gebotsportfolios, sofern die Funktion dort aktiv ist. Damit gilt auch die ROAS-Toleranz des Portfolios. Bei 200 % Ziel-ROAS und 10 % Toleranz ergibt sich ein effektives Ziel von 180 %.",
+    "action": "Öffne unter Tools → Gemeinsam genutzte Bibliothek → Gebotsstrategien die Portfolios mit aktiver Smart Bidding Exploration. Prüfe, welche Shopping-Kampagnen darin liegen und ob der effektive Ziel-ROAS zu ihrer Marge passt.",
+    "sources": [
+      {
+        "label": "PPC News Feed · Fachbericht vom 17. Dezember mit Google-Originalmitteilung",
+        "url": "https://ppcnewsfeed.com/ppc-news/2026-12/smart-bidding-exploration-to-affect-shopping-campaigns-2027/"
+      },
+      {
+        "label": "Google Ads-Hilfe · Einrichtung und bisheriger Funktionsumfang",
+        "url": "https://support.google.com/google-ads/answer/16294612"
+      },
+      {
+        "label": "Search Engine Land · Fachbericht vom 17. Dezember",
+        "url": "https://searchengineland.com/google-expands-smart-bidding-exploration-to-shopping-campaigns-504597"
+      }
+    ]
+  },
+  {
+    "id": "google-ads-data-manager-ladenverkaeufe-import",
+    "date": "2026-12-17",
+    "platform": "Google Ads",
+    "topic": "Offline-Conversions und Ladenverkäufe",
+    "status": "Laut Google für freigeschaltete Werbetreibende verfügbar",
+    "title": "Google Ads Data Manager importiert jetzt Ladenverkäufe",
+    "summary": "Freigeschaltete Werbetreibende können Transaktionen aus dem stationären Handel jetzt über mehr als 15 Konnektoren in den Google Ads Data Manager importieren. Der Data Manager kann Uploads nach Zeitplan ausführen und Kundendaten beim Import automatisch hashen.",
+    "action": "Prüfe, ob im Konto die Conversion-Aktion „Ladenverkäufe“ für Uploads freigeschaltet ist. Öffne anschließend Tools → Data Manager → Verbundene Produkte und prüfe, ob sich die Datenquelle für Ladenverkäufe anbinden lässt.",
+    "sources": [
+      {
+        "label": "Google Ads Data Manager · Produktmeldung vom 17. Dezember",
+        "url": "https://support.google.com/google-ads-data-manager/answer/19066677"
+      },
+      {
+        "label": "Google Ads-Hilfe · Uploadmethoden für Ladenverkäufe",
+        "url": "https://support.google.com/google-ads/answer/10018944"
+      }
+    ]
+  },
+  {
     "id": "google-ads-ai-max-kampagnenfilter-zielseiten-tracking",
     "date": "2026-12-15",
     "platform": "Google Ads",
