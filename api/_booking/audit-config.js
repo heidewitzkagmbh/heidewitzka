@@ -11,7 +11,6 @@ const schedule = {
 };
 
 const required = [
-  'AUDIT_SUPABASE_URL', 'AUDIT_SUPABASE_SERVICE_KEY',
   'AUDIT_STRIPE_KEY', 'AUDIT_STRIPE_WEBHOOK_SECRET', 'AUDIT_STRIPE_PRICE', 'AUDIT_STRIPE_TAX_RATE',
   'AUDIT_GOOGLE_CLIENT_ID', 'AUDIT_GOOGLE_CLIENT_SECRET', 'AUDIT_GOOGLE_REFRESH_TOKEN',
   'AUDIT_GOOGLE_CALENDAR_ID', 'AUDIT_ADS_ACCESS_EMAIL'
@@ -23,7 +22,9 @@ function bookingMode() {
   if (!['test', 'live'].includes(mode) || !stripePrefix.test(process.env.AUDIT_STRIPE_KEY ?? '')) return null;
   const production = process.env.VERCEL_ENV === 'production';
   if (production !== (mode === 'live')) return null;
-  return required.every(key => process.env[key]) ? mode : null;
+  const sheets = mode === 'test' && process.env.AUDIT_SHEETS_URL && process.env.AUDIT_SHEETS_TOKEN;
+  const database = sheets || (process.env.AUDIT_SUPABASE_URL && process.env.AUDIT_SUPABASE_SERVICE_KEY);
+  return database && required.every(key => process.env[key]) ? mode : null;
 }
 
 function siteOrigin() {

@@ -10,12 +10,12 @@ Kick-offs pro Woche, dienstags und donnerstags von 10 bis 12 und 14 bis 16 Uhr.
 
 1. In Supabase `setup/audit-bookings.sql` ausführen. Projekt-URL und Server-Schlüssel
    als `AUDIT_SUPABASE_URL` und `AUDIT_SUPABASE_SERVICE_KEY` in Vercel hinterlegen.
-   Für Test und Produktion separate Datenbanken verwenden. Der Server-Schlüssel
-   bleibt ausschließlich in Vercel.
+   Für den Test steht alternativ der unten beschriebene Google-Sheets-Speicher zur
+   Verfügung. Der Supabase-Schlüssel bleibt ausschließlich in Vercel.
 2. In Stripe einen einmaligen EUR-Preis über 950 € und einen exklusiven deutschen
    Steuersatz über 19 % konfigurieren. Preis-ID und Steuersatz-ID als
    `AUDIT_STRIPE_PRICE` und `AUDIT_STRIPE_TAX_RATE` setzen.
-   Stripe-Konto, Rechnungseinstellungen und Link zu den Buchungsbedingungen
+   Stripe-Konto und Link zu den Buchungsbedingungen
    im Dashboard vervollständigen. Den Server-Schlüssel als `AUDIT_STRIPE_KEY`
    setzen. Der Endpunkt `/api/audit-stripe-webhook` empfängt
    `checkout.session.completed` und `checkout.session.expired`.
@@ -32,6 +32,7 @@ Kick-offs pro Woche, dienstags und donnerstags von 10 bis 12 und 14 bis 16 Uhr.
 4. `AUDIT_ADS_ACCESS_EMAIL` ist die Adresse, die Kunden mit der Rolle „Nur lesen“
    in Google Ads einladen. Datenschutzseite, Buchungsbedingungen und Rechnung
    vor Freischaltung auf den tatsächlichen Anbieter- und Datenfluss abstimmen.
+   Die Rechnung wird manuell in sevdesk ausgestellt.
 5. Mit `AUDIT_BOOKING_MODE=test` außerhalb der Produktion einen vollständigen
    Checkout mit Testzugängen durchspielen. Bei geschützter Vercel-Vorschau den
    Test-Webhook über Stripe CLI lokal weiterleiten oder den Webhook-Zugriff für
@@ -47,3 +48,19 @@ fehlgeschlagene Einladung erneut den Stripe-Webhook zustellen. Bereits angelegte
 Kalenderevents verwenden dieselbe ID. Umbuchung, Storno und Erstattungen werden
 persönlich bearbeitet. Dabei die Reservierung in der Buchungsdatenbank und den
 Kalendereintrag abgleichen.
+
+## Google Sheets für die Stripe-Sandbox
+
+1. Eine private, leere Testtabelle im Heidewitzka-Google-Konto erstellen und über
+   **Erweiterungen → Apps Script** den Code aus `setup/audit-booking-sheets.gs` hinterlegen.
+2. In den Projekteinstellungen des Skripts `BOOKING_SHEET_ID` (ID der Testtabelle)
+   und `BOOKING_TOKEN` (zufälliger gemeinsamer Schlüssel mit mindestens 32 Zeichen) setzen.
+   `initializeReservations` als Eigentümer ausführen und die Tabellenberechtigung erteilen.
+3. Als Web-App bereitstellen, unter dem Konto des Eigentümers ausführen und den Zugriff
+   für externe Aufrufe ermöglichen. Der Endpunkt akzeptiert ausschließlich POST-Anfragen
+   mit dem gemeinsamen Schlüssel. Die Freigabe der Tabelle bleibt privat.
+4. In Vercel ausschließlich für Preview `AUDIT_SHEETS_URL` (Web-App-URL mit `/exec`)
+   und `AUDIT_SHEETS_TOKEN` (derselbe Schlüssel) hinterlegen.
+   Test-Webhook und übrige Variablen vervollständigen, dann Preview neu deployen.
+5. Reservierungszeilen im Testbetrieb ausschließlich über das Skript ändern, damit
+   die Sperre bei gleichzeitigen Zugriffen greift. Die Tabelle speichert keine E-Mail-Adressen.

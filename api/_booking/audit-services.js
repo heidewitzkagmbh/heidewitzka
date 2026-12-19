@@ -1,4 +1,5 @@
 const { schedule, blockedDates } = require('./audit-config');
+const { createBookingStore } = require('./audit-store');
 const { listAuditSlots } = require('./audit-availability');
 
 async function providerRequest(url, options = {}) {
@@ -35,6 +36,8 @@ function database(path, query, { method = 'GET', body } = {}) {
     body: body ? JSON.stringify(body) : undefined
   });
 }
+
+const bookingStore = createBookingStore(database);
 
 async function googleToken() {
   const result = await providerRequest('https://oauth2.googleapis.com/token', {
@@ -81,12 +84,7 @@ async function availableSlots(now = new Date()) {
   const until = new Date(now.getTime() + (schedule.daysAhead + 1) * 86_400_000);
   const [busy, bookings] = await Promise.all([
     freeBusy(now, until),
-    database('audit_bookings', {
-      status: 'in.(held,paid,confirmed)',
-      select: 'starts_at,ends_at',
-      starts_at: 'gte.' + new Date(now.getTime() - 7 * 86_400_000).toISOString(),
-      and: '(starts_at.lt.' + until.toISOString() + ')'
-    })
+    bookingStore.active(new Date(now.getTime() - 7 * 86_400_000).toISOString(), until.toISOString())
   ]);
   return listAuditSlots({
     ...schedule, now, busy,
@@ -95,12 +93,7 @@ async function availableSlots(now = new Date()) {
   });
 }
 
-function updateBooking(session, previous, status) {
-  return database('audit_bookings', { stripe_session: 'eq.' + session, status: 'in.(' + previous.join(',') + ')' }, {
-    method: 'PATCH',
-    body: { status }
-  });
-}
+const updateBooking = bookingStore.update;
 
 async function confirmBooking(session) {
   if (session.payment_status !== 'paid' || session.mode !== 'payment' || session.amount_total !== 113050 ||
@@ -129,4 +122,4 @@ async function confirmBooking(session) {
   await updateBooking(session.id, ['paid'], 'confirmed');
 }
 
-module.exports = { availableSlots, confirmBooking, database, stripe, updateBooking };
+module.exports = { availableSlots, confirmBooking, bookingStore, stripe, updateBooking };
