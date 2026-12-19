@@ -1,5 +1,25 @@
 [
   {
+    "id": "meta-muse-interests-anzeigenpersonalisierung",
+    "date": "2026-12-18",
+    "platform": "Meta",
+    "topic": "Anzeigenpersonalisierung auf Facebook und Instagram",
+    "status": "Angekündigt · Nutzung für Anzeigen frühestens ab 31. März 2027",
+    "title": "Meta plant, Muse-Interessen für Facebook- und Instagram-Anzeigen zu nutzen",
+    "summary": "Der optionale Muse-Connector „Interests“ fasst Interessen und Einkaufspräferenzen aus Gesprächen zusammen und kann sie mit verknüpften Meta-Profilen teilen. Meta will diese Zusammenfassungen frühestens ab dem 31. März 2027 für personalisierte Anzeigen nutzen. Einen Deutschland-Termin für den Connector nennt die Ankündigung nicht.",
+    "action": "Prüfe im Werbeanzeigenmanager bei laufenden Facebook- und Instagram-Kampagnen, welche Anzeigengruppen Advantage+ Audience nutzen und welche Zielgruppenausschlüsse gesetzt sind. Halte die Einstellungen für die Auswertung nach einem bestätigten Start fest.",
+    "sources": [
+      {
+        "label": "Muse · Offizielle Ankündigung vom 18. Dezember",
+        "url": "https://muse.ai/blog/muse-interests-connector"
+      },
+      {
+        "label": "Axios · Bericht zur Anzeigenpersonalisierung",
+        "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+      }
+    ]
+  },
+  {
     "id": "google-ads-smart-bidding-exploration-shopping-gebotsportfolios",
     "date": "2026-12-17",
     "platform": "Google Ads",
