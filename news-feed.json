@@ -1,5 +1,25 @@
 [
   {
+    "id": "microsoft-ads-australien-gluecksspiel-lotterien-januar-2027",
+    "date": "2026-12-19",
+    "platform": "Microsoft Ads",
+    "topic": "Anzeigenrichtlinien und Länder-Targeting",
+    "status": "Im Microsoft-Richtlinienverlauf für Januar 2027 geführt · Fachbericht vom 19. Dezember",
+    "title": "Microsoft Advertising beschränkt Glücksspielwerbung in Australien auf Lotterien",
+    "summary": "Microsoft führt Australien im Januar-2027-Änderungsverlauf mit einer verschärften Glücksspielrichtlinie. Lotterien bleiben von dem Verbot ausgenommen. PPC News Feed berichtete am 19. Dezember über die Änderung. Microsoft nennt im Änderungsverlauf den Monat Januar ohne konkreten Stichtag.",
+    "action": "Filtere die Standortausrichtung deiner Glücksspielkampagnen nach Australien. Prüfe, welche Anzeigen und Zielseiten dort andere Glücksspielangebote als Lotterien bewerben und deshalb aus der Australien-Ausspielung genommen werden müssen.",
+    "sources": [
+      {
+        "label": "Microsoft Advertising · Richtlinien-Änderungsverlauf, Januar 2027",
+        "url": "https://help.ads.microsoft.com/?pnf=january-2027-gambling-and-games-ee716fcb#apex/ads/en/60225/0-500"
+      },
+      {
+        "label": "PPC News Feed · Fachbericht vom 19. Dezember",
+        "url": "https://ppcnewsfeed.com/ppc-news/2026-12/gambling-policy-update-restricts-activities-in-australia/"
+      }
+    ]
+  },
+  {
     "id": "meta-muse-interests-anzeigenpersonalisierung",
     "date": "2026-12-18",
     "platform": "Meta",
