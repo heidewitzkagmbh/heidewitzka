@@ -1,5 +1,29 @@
 [
   {
+    "id": "chatgpt-ads-platzierungsrichtlinie-sensible-themen",
+    "date": "2026-12-21",
+    "platform": "ChatGPT Ads",
+    "topic": "Platzierungen und Markensicherheit",
+    "status": "Platzierungsrichtlinie am 21. Dezember 2026 präzisiert",
+    "title": "ChatGPT Ads präzisiert den Ausschluss sensibler Gesprächskontexte",
+    "summary": "OpenAI schließt Werbung neben sensiblen Gesundheits-, Rechts- und Finanzthemen laut aktualisierter Richtlinie auch dann aus, wenn die Frage allgemein formuliert ist oder keine betroffene Person nennt. Routinefragen wie die Abgabe einer Steuererklärung können nach den üblichen Platzierungsregeln weiterhin für Anzeigen infrage kommen.",
+    "action": "Öffne im Ads Manager bei thematisch betroffenen Anzeigengruppen die Kontexthinweise. Prüfe, ob sie den konkreten Nutzen des Angebots beschreiben und ob deine Reichweitenplanung sensible Gesprächskontexte als mögliche Platzierungen voraussetzt.",
+    "sources": [
+      {
+        "label": "OpenAI · Werberichtlinien, Fassung vom 21. Dezember",
+        "url": "https://openai.com/policies/ad-policies/"
+      },
+      {
+        "label": "OpenAI · Vorherige Fassung vom 20. November",
+        "url": "https://openai.com/policies/ad-policies/revisions/2026-11-20/"
+      },
+      {
+        "label": "OpenAI Help Center · Kontexthinweise für Anzeigengruppen",
+        "url": "https://help.openai.com/en/articles/20001521-writing-context-hints-for-chatgpt-ads"
+      }
+    ]
+  },
+  {
     "id": "microsoft-ads-australien-gluecksspiel-lotterien-januar-2027",
     "date": "2026-12-19",
     "platform": "Microsoft Ads",
