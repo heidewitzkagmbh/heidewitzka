@@ -1,5 +1,69 @@
 [
   {
+    "id": "google-ads-ki-agenten",
+    "important": true,
+    "date": "2026-12-24",
+    "platform": "Google Ads",
+    "topic": "KI-Agenten und automatisierter Kontozugriff",
+    "status": "Für Januar 2027 angekündigt. Einen genauen Stichtag nennt die Kundenmitteilung nicht. Stand 24. Dezember 2026.",
+    "title": "KI-Agenten in Google Ads – was ändert sich im Januar 2027?",
+    "summary": "Für Google Ads hat Google kein pauschales Verbot von KI-Agenten angekündigt. Auf anderen Werbeplattformen wie Display & Video 360 soll ab Januar 2027 schon das automatische Auslesen eines Berichts im Browser die ausdrückliche Erlaubnis von Google erfordern. Wer seine Werbeausgaben per KI überwacht, sollte deshalb auch bei reinen Lesezugriffen prüfen, wie der Agent an die Zahlen kommt.",
+    "details": [
+      {
+        "heading": "Welche Plattformen sind betroffen?",
+        "text": "Die Ankündigung in einer Kundenmail zu Display & Video 360 betrifft KI-Agenten, autonome Browser und Skripte, die eine Weboberfläche selbstständig bedienen. Die zugehörigen Plattformrichtlinien nennen Display & Video 360, Search Ads 360, Campaign Manager 360, Authorized Buyers sowie Google Ad Manager und Google Ad Manager 360. Google Ads steht nicht in dieser Aufzählung."
+      },
+      {
+        "heading": "Google Ad Manager oder Google Ads?",
+        "text": "Ein Verlag kann mit Google Ad Manager die Werbeplätze seiner Website vermarkten. Ein Unternehmen kann über Google Ads Anzeigen für seine Produkte schalten. Auch das Verwaltungskonto, mit dem eine Agentur mehrere Google-Ads-Konten betreut, gehört zu Google Ads. Die Abkürzung dafür ist MCC."
+      },
+      {
+        "heading": "Was bedeutet das für den täglichen Budgetcheck?",
+        "text": "Ihr KI-Agent meldet jeden Morgen, ob das Monatsbudget voraussichtlich reicht. Der Bericht sieht in allen drei folgenden Fällen gleich aus. Wie Sie den Zugriff bewerten sollten, hängt von der technischen Anbindung ab."
+      },
+      {
+        "heading": "1. Der Agent liest die Tabelle im Browser aus",
+        "text": "Der Agent öffnet Google Ads in einer angemeldeten Sitzung und übernimmt die Kosten aus der Kampagnenübersicht. Google schränkt das automatisierte Erfassen von Werbedaten bereits in seinen Nutzungsbedingungen ein. Ohne ausdrückliche Erlaubnis von Google würden wir diesen Weg meiden. Reine Leserechte begrenzen, was der Agent ändern kann. Sie klären nicht, ob er die Daten auf diesem Weg abrufen darf."
+      },
+      {
+        "heading": "2. Ein Drittanbieter verbindet die KI mit Google Ads",
+        "text": "Ein MCP-Server verbindet einen KI-Assistenten mit externen Werkzeugen. Die Auskunft „Wir verwenden die offizielle Google Ads API“ reicht für die Bewertung allein nicht aus. Google untersagt unter anderem Dienste, die lediglich den eigenen technischen Zugang an Dritte weiterreichen. Fragen Sie den Anbieter, über welches Google-Cloud-Projekt die Abfragen laufen und wem Google den Zugriff zuordnet."
+      },
+      {
+        "heading": "3. Ihr Unternehmen oder Ihre Agentur nutzt die Google Ads API direkt",
+        "text": "Die Entwicklerrichtlinien erlauben die eigene Automatisierung für genehmigte Zwecke. Das gilt auch für selbst betriebene Open-Source-Software mit eigenen Zugangsdaten. Betreut Ihre Agentur das Konto über ihren eigenen Entwicklerzugang, brauchen Sie für diesen Bericht kein zusätzliches Cloud-Projekt. Google stellt selbst einen MCP-Server mit einem reinen Lesemodus bereit."
+      }
+    ],
+    "action": "Klären Sie für Ihren Budgetbericht, wie die Kosten abgerufen werden, wem der API-Zugang zugeordnet ist und wer Änderungen freigeben darf.",
+    "editorial": [
+      "Budgetcheck mit KI",
+      "Für einen Budgetcheck würden wir die Kosten mit Leserechten über die Google Ads API abrufen. Bei einer drohenden Überschreitung erhält das Team eine Warnung mit der Hochrechnung. Über eine Änderung am Tagesbudget entscheidet die verantwortliche Person.",
+      "Agenturen und Marketingteams, die Berichte, Budgetwarnungen oder Kontoprüfungen automatisieren. Die angekündigte Änderung ist besonders relevant, wenn ein Tool dafür selbstständig die Weboberfläche bedient."
+    ],
+    "sources": [
+      {
+        "label": "PPC Land · Bericht zur Kundenmail für Display & Video 360",
+        "url": "https://ppc.land/google-to-ai-agents-hands-off-dv360-use-the-service-entrance/"
+      },
+      {
+        "label": "Google · Plattformrichtlinien und genannte Produkte",
+        "url": "https://support.google.com/platformspolicy/answer/3013851?hl=de"
+      },
+      {
+        "label": "Google · Nutzungsbedingungen für Werbeprogramme",
+        "url": "https://payments.google.com/payments/apis-secure/get_legal_document?ldi=352609"
+      },
+      {
+        "label": "Google Ads · Entwicklerrichtlinien für automatisierte Zugriffe",
+        "url": "https://support.google.com/adspolicy/answer/6169371?hl=de"
+      },
+      {
+        "label": "Google Ads · MCP-Server und Lesemodus",
+        "url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server?hl=de"
+      }
+    ]
+  },
+  {
     "id": "chatgpt-ads-platzierungsrichtlinie-sensible-themen",
     "date": "2026-12-21",
     "platform": "ChatGPT Ads",

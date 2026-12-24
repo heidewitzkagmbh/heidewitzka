@@ -58,6 +58,9 @@ function featured(entry) {
 function card(entry) {
   // Inline editorial entries from existing feeds start with a legacy headline.
   const [use, market = entry.audience] = entry.editorial?.slice(1) ?? editorial[entry.id] ?? [];
+  const details = (entry.details ?? []).map(({ heading, text }) =>
+    `\n    <p class="news-fact"><strong>${escape(heading)}</strong><br>${escape(text)}</p>`
+  ).join('');
   const sources = (entry.sources ?? []).map(sourceLink).join('');
   return `<article id="${escape(entry.id)}" class="news-dispatch${entry.important ? ' news-dispatch-important' : ''}" data-platform="${escape(entry.platform)}" tabindex="-1">
   <header class="news-dispatch-head">
@@ -65,7 +68,7 @@ function card(entry) {
     <h3>${escape(entry.title)}</h3>
   </header>
   <div class="news-dispatch-body">
-    <p class="news-fact"><strong>Was sich ändert</strong> ${escape(entry.summary)}</p>
+    <p class="news-fact"><strong>Was sich ändert</strong> ${escape(entry.summary)}</p>${details}
     ${use || market ? `<dl class="news-decisions">
       ${use ? `<div class="news-use"><dt>So würde Heidewitzka das einsetzen</dt><dd>${escape(use)}</dd></div>` : ''}
       ${market ? `<div class="news-market"><dt>Für diesen Markt besonders relevant</dt><dd>${escape(market)}</dd></div>` : ''}
